@@ -5,18 +5,18 @@ import ServicePageContent from '@/components/ServicePageContent'
 import { SITE } from '@/data/siteData'
 
 export const metadata = {
-  title: 'Flutter App Development Company in Bangalore | NNC Digital',
+  title: 'Flutter App Development Company in Bangalore',
   description:
-    'Top Flutter app development company in Bangalore offering Dart, cross-platform Android and iOS apps, and Flutter web development at fixed prices.',
+    'Flutter App Development Company in Bangalore offering custom Android, iOS and web apps. Hire Flutter developers with fixed pricing and full source code ownership.',
   alternates: {
     canonical: `${SITE.url}/flutter-app-development-company-in-bangalore`,
   },
   keywords:
-    'flutter app development company in bangalore, flutter developers bangalore, flutter app development services bangalore, dart app development bangalore, cross platform app development bangalore, hire flutter developers bangalore, flutter web development bangalore',
+    'Flutter App Development, Flutter App Development Services, Flutter Developers Bangalore, Hire Flutter Developers Bangalore, Flutter App Development Bangalore, Dart App Development Bangalore, Cross Platform App Development Bangalore, Flutter Web Development Bangalore, Flutter App Development Services Bangalore, Flutter App Developers, Custom Flutter App Development, Flutter Mobile App Development, Flutter App Development Cost in Bangalore',
   openGraph: {
-    title: 'Flutter App Development Company in Bangalore | NNC Digital',
+    title: 'Flutter App Development Company in Bangalore',
     description:
-      'Flutter app development company in Bangalore — Flutter developers, Dart development, cross platform apps, Flutter web development & hire Flutter developers. Fixed price.',
+      'Flutter App Development Company in Bangalore offering custom Android, iOS and web apps. Hire Flutter developers with fixed pricing and full source code ownership.',
     url: `${SITE.url}/flutter-app-development-company-in-bangalore`,
     type: 'website',
     images: [
@@ -31,9 +31,9 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     site: '@nncbengaluru',
-    title: 'Flutter App Development Company in Bangalore | NNC Digital',
+    title: 'Flutter App Development Company in Bangalorel',
     description:
-      'Flutter app development company in Bangalore — Dart, cross platform, Flutter web development & hire Flutter developers. Fixed price.',
+      'Flutter App Development Company in Bangalore offering custom Android, iOS and web apps. Hire Flutter developers with fixed pricing and full source code ownership.',
     images: [SITE.teamPhoto],
   },
 }
@@ -177,115 +177,120 @@ const faqSchema = {
 
 const data = {
   badge: 'Flutter App Development · Bangalore',
-  h1: 'Flutter App Development Company',
-  h1Accent: 'in Bangalore',
+  h1: 'Flutter App Development',
+  h1Accent: 'Company in Bangalore',
+  lead: 'Custom Flutter Apps for Android, iOS and Web',
   tagline:
-    'Top Flutter app development company in Bangalore — cross platform app development, Flutter developers, Flutter app development services, Dart app development, hire Flutter developers & Flutter web development. One codebase, all platforms. Fixed price.',
+    'Nakshatra Namaha Creations is a reliable Flutter App Development Company in Bangalore, offering custom Flutter app development services for startups, SMEs and enterprises.',
   desc:
-    'NNC Digital is a specialist Flutter app development company in Bangalore building cross platform Android, iOS and web applications from a single Dart codebase. From consumer Flutter apps and on-demand platforms to enterprise cross platform solutions and Flutter web applications — every Flutter project is built by our in-house Bangalore Flutter developers with full source code ownership, zero outsourcing and fixed-price delivery.',
+    'We build cross-platform Android, iOS and web applications using Flutter and Dart, including custom app development, UI/UX design, API integrations, Flutter web development and app store deployment. We deliver scalable mobile applications with fixed pricing, complete source code ownership and an experienced in-house development team.',
   stat1: '565+',
   stat1Label: 'Projects Delivered',
   serviceName: 'Flutter app development in Bangalore',
   h2Features: 'Flutter App Development Services in Bangalore',
+  featuresIntro:
+    'Nakshatra Namaha Creations is a professional Flutter App Development Company in Bangalore providing custom mobile and web application solutions. Our Flutter app development services include cross-platform development, dedicated developers, Dart programming, backend integration and app performance optimisation.',
   features: [
     {
-      h3: 'Flutter App Development Bangalore — Android & iOS',
-      desc: 'Cross platform Flutter app development for Bangalore businesses — one Dart codebase delivering native-quality Android and iOS apps simultaneously. Faster development, lower cost and consistent UI across both platforms.',
+      h3: 'Flutter App Development Bangalore - Android & iOS',
+      desc: 'Our Flutter App Development Bangalore services help businesses develop Android and iOS applications using a shared Dart codebase. We build responsive interfaces, reusable widgets and platform-specific functionality for a consistent mobile experience.',
     },
     {
       h3: 'Flutter Developers Bangalore',
-      desc: "Experienced Flutter developers in Bangalore — skilled in Dart, Flutter SDK, Riverpod/BLoC state management, custom widget development and Flutter's animation framework. Building production-grade apps since Flutter's stable release.",
+      desc: "Our experienced Flutter Developers Bangalore team works with Flutter SDK, Dart, Riverpod, BLoC, custom widgets and animation frameworks. We focus on clean architecture, maintainable code and reliable application performance.",
     },
     {
-      h3: 'Flutter App Development Services Bangalore',
-      desc: 'End-to-end Flutter app development services in Bangalore — requirements, UI/UX design, Flutter development, backend API integration, testing on real devices, Play Store and App Store submission and post-launch support.',
+      h3: ' Flutter App Development Services Bangalore',
+      desc: 'Our Flutter App Development Services Bangalore cover UI/UX design, application development, backend API integration, device testing, Play Store and App Store submission and post-launch support.',
     },
     {
       h3: 'Dart App Development Bangalore',
-      desc: "Dart-powered Flutter development in Bangalore — null-safe Dart with async/await for smooth API calls, Dart isolates for background processing and strong typing for maintainable, scalable Flutter codebases.",
+      desc: "Our Dart App Development Bangalore services use null-safe Dart, asynchronous programming and structured application architecture. We develop maintainable Flutter applications with efficient API communication and reusable business logic.",
     },
     {
       h3: 'Cross Platform App Development Bangalore',
-      desc: 'Cross platform app development in Bangalore using Flutter — build once, deploy to Android, iOS and web. Ideal for Bangalore startups and SMEs who need both platforms without the cost and time of two separate native builds.',
+      desc: 'Our Cross Platform App Development Bangalore services use Flutter to create Android, iOS and compatible web applications from a shared codebase. This approach simplifies updates and reduces duplicated development work across platforms.',
     },
     {
       h3: 'Hire Flutter Developers Bangalore',
-      desc: 'Hire dedicated Flutter developers in Bangalore from NNC — Dart and Flutter experts available on project or monthly retainer. In-house team, daily progress updates and consistent code quality with full IP ownership.',
+      desc: 'Looking to Hire Flutter Developers Bangalore? NNC provides dedicated Flutter app developers for project-based development and monthly retainer requirements. Our in-house team supports custom development, code reviews, regular progress updates and source code ownership.',
     },
     {
       h3: 'Flutter Web Development Bangalore',
-      desc: 'Flutter web development for Bangalore businesses — extend your Flutter mobile app to a responsive web application from the same codebase. Ideal for SaaS dashboards, admin panels and PWAs.',
+      desc: 'Our Flutter Web Development Bangalore services help businesses extend Flutter applications to responsive web platforms. We develop web applications for SaaS dashboards, admin panels and business management systems using Flutter\'s shared development architecture.',
     },
     {
-      h3: 'Flutter App Development Bangalore — State Management',
-      desc: 'Flutter apps built with production-ready state management in Bangalore — Riverpod, BLoC or Provider depending on app complexity. Clean architecture, separation of concerns and testable codebase from day one.',
+      h3: 'Flutter State Management',
+      desc: 'Our custom Flutter app development includes state management using Riverpod, BLoC and Provider based on application requirements. We follow structured coding practices to create testable components and maintainable application logic.',
     },
     {
-      h3: 'Flutter App Development Bangalore — Integrations',
-      desc: 'Flutter app integrations for Bangalore businesses — Razorpay, Stripe, Firebase (push notifications, analytics, Crashlytics), Google Maps, social login, SMS OTP, REST APIs and real-time features with WebSockets.',
+      h3: 'Flutter App API and Third-Party Integrations',
+      desc: 'Our Flutter mobile app development services include Razorpay, Stripe, Firebase, Google Maps, social login, SMS OTP, REST APIs and WebSocket integrations. We connect applications with backend systems and third-party services based on business requirements.',
     },
   ],
-  h2Why: 'Why Choose NNC as Your Flutter App Development Company in Bangalore?',
+  h2Why: 'Why Choose Our Flutter App Development Company in Bangalore?',
   why: [
     {
       n: '01',
-      h3: 'Bangalore headquarters — test on real devices',
-      body: 'NNC is headquartered in Bangalore at Prestige Shantiniketan, Whitefield. Visit us to test your Flutter app on real Android and iOS devices, review UI prototypes and meet the Dart developers building your application.',
+      h3: 'Bangalore-Based Flutter Development Team',
+      body: 'Our Flutter app developers work from our Bengaluru office, allowing clients to discuss requirements, review application interfaces and test apps on compatible Android and iOS devices.',
     },
     {
       n: '02',
-      h3: 'One codebase, both platforms — half the cost',
-      body: "Flutter's single codebase means Bangalore businesses get a fully functional Android and iOS app for significantly less than two separate native builds. Same quality, faster delivery, lower development and maintenance cost.",
+      h3: 'Cross-Platform Mobile App Development',
+      body: "We use Flutter and Dart to develop Android and iOS applications through a shared codebase, simplifying development and ongoing maintenance.",
     },
     {
       n: '03',
-      h3: 'In-house Flutter team — zero outsourcing',
-      body: 'Every Flutter developer, UI designer and QA engineer is a full-time NNC employee in Bangalore. Consistent team from brief to store launch — no freelancers, no offshore outsourcing.',
+      h3: 'In-House Flutter Developers',
+      body: 'Our Flutter App Development Company in Bangalore handles projects through an in-house team of developers, UI designers and QA specialists without outsourcing.',
     },
     {
       n: '04',
-      h3: 'Full stack — Flutter, backend, APIs, web',
-      body: 'NNC handles the complete Flutter app stack — UI/UX design, Flutter front-end, Node JS backend, REST APIs, database and DevOps. One team managing everything from mobile to web.',
+      h3: 'Complete Flutter App Development Solutions',
+      body: 'We provide UI/UX design, Flutter development, Node JS backend development, REST APIs, database integration and deployment services.',
     },
     {
       n: '05',
-      h3: 'Fixed price — fully scoped before development starts',
-      body: 'Every Flutter project is scoped in detail and priced upfront. No hourly billing, no scope creep charges. You know the exact cost, timeline and feature list before work begins.',
+      h3: 'Fixed Pricing and Project Scope',
+      body: 'Our Flutter App Development Company in Bangalore provides fixed-price quotations based on agreed features, integrations and development requirements.',
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
-      body: 'NNC has built Flutter apps for ecommerce, logistics, healthcare, fintech and enterprise clients across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
+      h3: 'Experience Across 565+ Projects',
+      body: 'With 565+ projects delivered and a 4.9-star Google rating, our team has experience developing digital solutions for ecommerce, logistics, healthcare, fintech and enterprise businesses.',
     },
   ],
   techStack: ['Flutter', 'Dart', 'Riverpod', 'BLoC', 'Firebase', 'REST APIs', 'Google Play Console', 'App Store Connect'],
-  h2Tech: 'Flutter Development Technology Stack',
-  h2Faq: 'Flutter App Development Company Bangalore — Frequently Asked Questions',
+  h2Tech: 'Flutter App Development Technology Stack',
+  h2Faq: 'Flutter App Development - Frequently Asked Questions',
   faqs: [
     {
-      q: 'Which is the best Flutter app development company in Bangalore?',
-      a: "NNC Digital is among Bangalore's top Flutter app development companies — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Cross platform Flutter apps for Android, iOS and web — all built in-house.",
+      q: 'Which is the best Flutter App Development Company in Bangalore?',
+      a: "Nakshatra Namaha Creations is a Flutter App Development Company in Bangalore providing custom Android, iOS and web applications, dedicated developers, API integrations and app deployment with fixed-price quotations.",
     },
     {
-      q: 'Do you build cross platform apps using Flutter in Bangalore?',
-      a: 'Yes. NNC builds cross platform Flutter apps in Bangalore — one Dart codebase delivering Android and iOS apps simultaneously. Faster, more affordable than two separate native builds.',
+      q: 'Do you develop cross-platform apps using Flutter?',
+      a: 'Yes. Our Flutter app development services support Android and iOS applications using a shared Dart codebase, with platform-specific adjustments where required.',
+    },
+    {
+      q: 'Can I hire dedicated Flutter developers from NNC?',
+      a: 'Yes. You can hire our Flutter App Developers for project-based development or monthly retainers, with regular progress updates and code reviews.',
     },
     {
       q: 'Do you offer Flutter web development in Bangalore?',
-      a: 'Yes. NNC provides Flutter web development in Bangalore — extending your Flutter mobile app to a responsive web app from the same codebase. Ideal for dashboards and PWAs.',
-    },
-    {
-      q: 'Can I hire Flutter developers from NNC in Bangalore?',
-      a: 'Yes. Hire dedicated Flutter developers in Bangalore from NNC — available on project or monthly retainer with daily reporting and full IP ownership.',
+      a: 'Yes. Our Flutter web development services include responsive web applications, SaaS dashboards, admin panels and business platforms.',
     },
     {
       q: 'How much does Flutter app development cost in Bangalore?',
-      a: 'Flutter apps for Android and iOS start from ₹45,000. Full Flutter apps with complex features and web start from ₹1,00,000. Fixed-price — no hourly billing.',
+      a: 'Flutter App Development Cost in Bangalore depends on application features, UI/UX design, integrations and backend requirements. We provide fixed-price quotations based on project scope.',
     },
     {
-      q: 'Do you have a Flutter development office in Bangalore?',
-      a: 'Yes. NNC is headquartered at Prestige Shantiniketan, Whitefield, Bangalore 560048. Visit us to test on real devices and meet the Flutter development team.',
+      q: 'How long does Flutter app development take?',
+      a: 'The timeline depends on application complexity, number of screens, integrations and testing requirements. Our team provides an estimated schedule after reviewing the project.',
     },
+    { q: 'Do you provide Flutter app maintenance and support?', a:'Yes. Our Flutter app development services include debugging, application updates, performance improvements and post-launch support based on agreed requirements.'},
+    { q: 'Do you have a Flutter development office in Bangalore?', a: 'Yes. Our Bengaluru head office is located at Darshan Plaza, 1st Floor, Channasandra, Bengaluru – 560 098. Clients can contact our team for consultations and project discussions.'}
   ],
 }
 

@@ -4,9 +4,10 @@ import { SeoKeywords, Footer, WaFloat } from '@/components/Sections'
 import AboutContent from './AboutContent'
 
 export const metadata = {
-  title: 'About NNC Digital Agency | Bangalore Since 2015',
-  description: 'Founded in 2015, NNC is a Bangalore-based digital agency with 35+ specialists on 565+ projects. Four offices across India. Zero outsourcing. Meet the team.',
-  alternates: { canonical: 'https://www.nakshatranamahacreations.com/about-us' },
+  title: 'About NNC Digital - Digital Agency in India',
+  description: 'Discover NNC Digital, a Bengaluru-based digital agency since 2015 with 35+ specialists, 565+ projects and offices across four cities.',
+  keywords: 'Digital Agency in India, Digital Agency in Bangalore, Full-Service Digital Agency, Website Development Company, Mobile App Development Company, Digital Marketing Agency, Custom CRM Development, SEO Company in Bangalore, Creative Agency in India, Web Development Agency, Video Production Company, Business Software Development, Digital Solutions Company',
+  alternates: { canonical: 'https://nakshatranamahacreations.com/about-us' },
 }
 
 export default function AboutPage() {

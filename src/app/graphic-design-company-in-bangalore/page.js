@@ -5,18 +5,16 @@ import ServicePageContent from '@/components/ServicePageContent'
 import { SITE } from '@/data/siteData'
 
 export const metadata = {
-  title: 'Graphic Design Company in Bangalore | Visual Design Solution',
-  description:
-    'Work with a graphic design company in Bangalore to create impactful branding and visuals, with NNC delivering designs that drive engagement and growth.',
+  title: 'Graphic Design Company in Bangalore | NNC',
+  description: 'NNC is a graphic design company in Bangalore offering logo design, branding, UI/UX, packaging and creative design services.',
   alternates: {
     canonical: `${SITE.url}/graphic-design-company-in-bangalore`,
   },
   keywords:
-    'graphic design company in bangalore, branding agency bangalore, logo design company bangalore, ui ux design company bangalore, brand identity agency bangalore, packaging design company bangalore, creative agency bangalore, brochure design bangalore, graphic designer bangalore',
+    'graphic design company in bangalore, graphic design services in bangalore, graphic design agency bangalore, logo design bangalore, logo design company bangalore, branding agency bangalore, brand identity design bangalore, ui ux design bangalore, ui ux design company bangalore, packaging design bangalore, creative agency bangalore, brochure design bangalore, social media design bangalore, presentation design bangalore, graphic designers in bangalore',
   openGraph: {
-    title: 'Graphic Design Company in Bangalore | Visual Design Solution',
-    description:
-      'Work with a graphic design company in Bangalore to create impactful branding and visuals, with NNC delivering designs that drive engagement and growth.',
+    title: 'Graphic Design Company in Bangalore | NNC',
+    description: 'NNC is a graphic design company in Bangalore offering logo design, branding, UI/UX, packaging and creative design services.',
     url: `${SITE.url}/graphic-design-company-in-bangalore`,
     type: 'website',
     images: [
@@ -31,9 +29,8 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     site: '@nncbengaluru',
-    title: 'Graphic Design Company in Bangalore | Visual Design Solution',
-    description:
-      'Work with a graphic design company in Bangalore to create impactful branding and visuals, with NNC delivering designs that drive engagement and growth.',
+    title: 'Graphic Design Company in Bangalore | NNC',
+    description: 'NNC is a graphic design company in Bangalore offering logo design, branding, UI/UX, packaging and creative design services.',
     images: [SITE.teamPhoto],
   },
 }
@@ -49,10 +46,10 @@ const schema = {
     telephone: SITE.phone,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '7th Floor, Magnolia, Prestige Shantiniketan',
+      streetAddress: 'Darshan Plaza, 1st Floor, Channasandra',
       addressLocality: 'Bangalore',
       addressRegion: 'Karnataka',
-      postalCode: '560048',
+      postalCode: '560098',
       addressCountry: 'IN',
     },
   },
@@ -73,24 +70,8 @@ const schema = {
     'Creative Agency',
   ],
   description:
-    'Graphic design company in Bangalore — logo design, brand identity, UI/UX design, packaging design, brochure design and creative design services for Bangalore businesses.',
+    'Graphic design company in Bangalore offering logo design, brand identity, UI/UX design, packaging design, brochure design and creative design services.',
   url: `${SITE.url}/graphic-design-company-in-bangalore`,
-  offers: [
-    {
-      '@type': 'Offer',
-      name: 'Logo & Brand Identity Design Bangalore',
-      price: '15000',
-      priceCurrency: 'INR',
-      description: 'Logo design, brand identity — logo, colour palette, typography and brand guidelines.',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Full Branding Package Bangalore',
-      price: '40000',
-      priceCurrency: 'INR',
-      description: 'Complete brand identity package — logo, brand guidelines, stationery, social media templates and marketing collateral.',
-    },
-  ],
 }
 
 const breadcrumb = {
@@ -102,12 +83,6 @@ const breadcrumb = {
     {
       '@type': 'ListItem',
       position: 3,
-      name: 'Digital Marketing Agency in Bangalore',
-      item: `${SITE.url}/digital-marketing-agency-in-bangalore`,
-    },
-    {
-      '@type': 'ListItem',
-      position: 4,
       name: 'Graphic Design Company in Bangalore',
       item: `${SITE.url}/graphic-design-company-in-bangalore`,
     },
@@ -123,23 +98,15 @@ const faqSchema = {
       name: 'Which is the best graphic design company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated graphic design companies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We provide logo design, brand identity, UI/UX design, packaging design and creative design services for Bangalore businesses.",
+        text: 'NNC Digital offers professional graphic design services in Bangalore, including logo design, brand identity, UI/UX, packaging and marketing creatives, handled by an in-house creative team.',
       },
     },
     {
       '@type': 'Question',
-      name: 'What graphic design services does NNC provide in Bangalore?',
+      name: 'Do you provide logo design in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'NNC Bangalore provides full graphic design services — logo design, brand identity design, brand guidelines, UI/UX design, packaging design, brochure design, social media creatives, presentation design and marketing collateral.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Do you provide logo design services in Bangalore?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes. NNC provides logo design for Bangalore businesses — original, scalable vector logos designed around your brand positioning. Every logo comes with colour variants, usage guidelines and source files in AI, EPS, SVG and PNG formats.',
+        text: 'Yes. NNC provides custom logo design services, including concept development, refinement and final files in AI, EPS, SVG and PNG formats.',
       },
     },
     {
@@ -147,15 +114,15 @@ const faqSchema = {
       name: 'Do you provide brand identity design in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC provides complete brand identity design for Bangalore companies — logo, colour palette, typography system, visual language, brand guidelines document, stationery design and social media templates. Everything a growing brand needs to present consistently across all touchpoints.',
+        text: 'Yes. Our brand identity services include logo design, colour palettes, typography, visual language, brand guidelines and design assets.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you provide UI/UX design services in Bangalore?',
+      name: 'Do you provide UI/UX design in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC provides UI/UX design for Bangalore businesses — user research, wireframing, Figma UI design, interactive prototypes and design handoff for web and mobile apps. Design that is both visually strong and conversion-focused.',
+        text: 'Yes. We offer UI/UX design for websites and mobile applications, including user research, wireframes, Figma designs, interactive prototypes and developer handoff.',
       },
     },
     {
@@ -163,7 +130,7 @@ const faqSchema = {
       name: 'How much does graphic design cost in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Logo design in Bangalore starts from ₹15,000. A full brand identity package starts from ₹40,000. UI/UX design for web or mobile is scoped based on the number of screens. All projects are fixed-price — no hourly billing.',
+        text: 'The cost depends on the type of design, project scope, number of concepts, revision rounds and final deliverables. NNC provides fixed-price project quotes upfront.',
       },
     },
     {
@@ -171,123 +138,80 @@ const faqSchema = {
       name: 'Do you have a graphic design office in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC Digital is headquartered at Prestige Shantiniketan, Whitefield, Bangalore 560048. Visit us to review design concepts, approve brand guidelines and meet the creative team working on your project.',
+        text: 'Yes. NNC Digital has its head office in Bengaluru at Darshan Plaza, 1st Floor, Channasandra, Bengaluru - 560 098.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you provide packaging and brochure design services?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. We provide packaging design for FMCG, food, beverage and consumer brands, along with brochures, company profiles, product catalogues and marketing collateral.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you provide social media and presentation design?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. Our creative services include Instagram posts, stories, LinkedIn creatives, Facebook advertisements, YouTube thumbnails, investor pitch decks and corporate presentations.',
       },
     },
   ],
 }
 
 const data = {
-  badge: 'Graphic Design · Bangalore',
+  badge: 'Graphic Design Company in Bangalore',
   h1: 'Graphic Design Company',
   h1Accent: 'in Bangalore',
-  tagline:
-    'Top graphic design company in Bangalore — logo design, branding agency, brand identity design, UI UX design, packaging design, creative agency & graphic design services. Fixed price.',
-  desc:
-    'NNC Digital is a full-service graphic design company in Bangalore creating logos, brand identities, UI/UX designs, packaging designs and marketing collateral for startups, SMEs and enterprises. Every design project is handled by our in-house Bangalore creative team — from concept and strategy to final delivery — with zero outsourcing and fixed-price projects that cover the complete scope upfront.',
+  lead: 'Creative Designs That Build Strong Brands',
+  tagline: 'Looking for a reliable Graphic Design Company in Bangalore? NNC Digital provides professional graphic design services, including logo design, brand identity, UI/UX design, packaging design and marketing creatives for startups, SMEs and enterprises.',
+  desc: 'Our in-house Bangalore creative team handles every project from concept and brand strategy to final design delivery. With fixed pricing, zero outsourcing and a complete range of creative services, we help businesses build consistent and recognisable brand identities.',
   stat1: '565+',
   stat1Label: 'Projects Delivered',
-  serviceName: 'graphic design in Bangalore',
-  h2Features: 'Graphic Design Services in Bangalore',
+  trustPoints: [
+    'PageSpeed 90+ Guaranteed',
+    'Source Code Yours',
+    'Fixed Price',
+    'Zero Outsourcing',
+  ],
+  serviceName: 'graphic design',
+  h2Features: "What's Included - Graphic Design Services in Bangalore",
+  featuresIntro: 'NNC offers complete graphic design and branding solutions delivered by permanent in-house specialists, covering digital, print and business communication requirements.',
   features: [
-    {
-      h3: 'Logo Design Company Bangalore',
-      desc: 'Original logo design for Bangalore businesses — concept exploration, refinement and final delivery in all formats (AI, EPS, SVG, PNG). Logos designed to work across digital, print and signage at any scale.',
-    },
-    {
-      h3: 'Branding Agency Bangalore',
-      desc: 'Full branding services for Bangalore companies — brand strategy, visual identity, brand voice and messaging framework. Branding that differentiates your business and creates lasting recognition with your target audience.',
-    },
-    {
-      h3: 'Brand Identity Agency Bangalore',
-      desc: 'Complete brand identity design for Bangalore brands — logo, colour palette, typography, visual language, brand guidelines document and asset library. Everything needed to present your brand consistently across all channels.',
-    },
-    {
-      h3: 'UI UX Design Company Bangalore',
-      desc: 'UI/UX design for Bangalore web and mobile products — user research, information architecture, wireframes, Figma UI design, interactive prototypes and developer handoff. Design that converts visitors into customers.',
-    },
-    {
-      h3: 'Packaging Design Company Bangalore',
-      desc: 'Packaging design for Bangalore FMCG, food, beverage and consumer brands — structural dielines, surface design, typography and print-ready artwork. Packaging that stands out on shelf and builds brand equity.',
-    },
-    {
-      h3: 'Creative Agency Bangalore',
-      desc: 'Creative design services for Bangalore businesses — campaign concepts, advertising creatives, social media design, digital banners, OOH designs and integrated creative campaigns across all formats and channels.',
-    },
-    {
-      h3: 'Brochure Design Bangalore',
-      desc: 'Brochure and marketing collateral design for Bangalore companies — company profiles, product catalogues, service brochures, presentation decks and sales kits. Print-ready files with professional layout and typography.',
-    },
-    {
-      h3: 'Social Media Design Bangalore',
-      desc: 'Social media graphic design for Bangalore brands — Instagram post templates, story designs, LinkedIn creatives, Facebook ad designs and YouTube thumbnails. Consistent visual identity across all social platforms.',
-    },
-    {
-      h3: 'Presentation Design Bangalore',
-      desc: 'Presentation design for Bangalore businesses — investor pitch decks, sales presentations, corporate PowerPoint and Keynote design. Data visualisation, infographics and slide layouts that communicate clearly and impress.',
-    },
+    { h3: 'Logo Design Company Bangalore', desc: 'Get original logo designs for your business, from concept exploration and refinement to final delivery. We provide AI, EPS, SVG and PNG formats for digital platforms, print and signage.' },
+    { h3: 'Branding Agency Bangalore', desc: 'Build a recognisable brand with professional branding services, including brand strategy, visual identity, brand voice and messaging frameworks that connect with your target audience.' },
+    { h3: 'Brand Identity Agency Bangalore', desc: 'Create a consistent brand identity with custom logos, colour palettes, typography, visual language, brand guidelines and design assets for all communication channels.' },
+    { h3: 'UI UX Design Company Bangalore', desc: 'We provide UI/UX design for websites and mobile applications, covering user research, information architecture, wireframes, Figma designs, interactive prototypes and developer handoff.' },
+    { h3: 'Packaging Design Company Bangalore', desc: 'Our packaging design services cover FMCG, food, beverage and consumer brands, including structural dielines, surface design, typography and print-ready artwork.' },
+    { h3: 'Creative Agency Bangalore', desc: 'Get creative design solutions for advertising campaigns, social media, digital banners, outdoor advertising and integrated marketing campaigns across multiple formats.' },
+    { h3: 'Brochure Design Bangalore', desc: 'We design professional company profiles, product catalogues, service brochures, presentation decks and sales kits with print-ready layouts and typography.' },
+    { h3: 'Social Media Design Bangalore', desc: 'Create consistent social media graphics for Instagram, Facebook, LinkedIn and YouTube, including post templates, stories, advertising creatives and thumbnails.' },
+    { h3: 'Presentation Design Bangalore', desc: 'Make business communication more effective with professionally designed investor pitch decks, sales presentations, corporate PowerPoint and Keynote slides, infographics and data visualisations.' },
   ],
   h2Why: 'Why Choose NNC as Your Graphic Design Company in Bangalore?',
+  whyIntro: 'NNC Digital combines creative strategy, experienced in-house designers and multiple design capabilities to deliver professional graphic design solutions for businesses.',
   why: [
-    {
-      n: '01',
-      h3: 'Bangalore headquarters — review designs in person',
-      body: 'NNC is headquartered at Prestige Shantiniketan, Whitefield, Bangalore. Visit us to review logo concepts, approve brand guidelines and meet the creative team working on your project.',
-    },
-    {
-      n: '02',
-      h3: 'In-house creative team — zero outsourcing',
-      body: 'Every graphic designer, brand strategist and UI/UX designer is a full-time NNC employee in Bangalore. Consistent creative team from brief to final delivery — no freelancers, no offshore outsourcing.',
-    },
-    {
-      n: '03',
-      h3: 'Strategy-led design — not just aesthetics',
-      body: 'NNC starts every design project with brand strategy. Understanding your audience, competitors and positioning before opening Figma or Illustrator. Design that works commercially, not just visually.',
-    },
-    {
-      n: '04',
-      h3: 'All design disciplines — one studio',
-      body: 'NNC covers every design discipline under one roof — graphic design, brand identity, UI/UX, packaging, print, digital and motion. One creative partner for all your Bangalore design needs.',
-    },
-    {
-      n: '05',
-      h3: 'Fixed price — fully scoped before design starts',
-      body: 'Every design project is scoped and priced upfront — number of concepts, revision rounds and final deliverables. No hourly billing, no surprise charges after the first concept is presented.',
-    },
-    {
-      n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
-      body: 'NNC has delivered graphic design for startups, FMCG brands, SaaS companies, healthcare providers and enterprises across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
-    },
+    { n: '01', h3: 'Bangalore Headquarters - Review Designs in Person', body: 'Visit our Bengaluru head office to discuss logo concepts, review brand guidelines and meet the creative team handling your graphic design project.' },
+    { n: '02', h3: 'In-house Creative Team - Zero Outsourcing', body: 'Our graphic designers, brand strategists and UI/UX designers are full-time NNC employees. Your project is handled by the same in-house team from initial briefing to final delivery.' },
+    { n: '03', h3: 'Strategy-led Design - Beyond Aesthetics', body: 'We understand your target audience, competitors and brand positioning before starting the design process. Our focus is on creating designs that support your business objectives.' },
+    { n: '04', h3: 'All Design Disciplines Under One Roof', body: 'From graphic design and brand identity to UI/UX, packaging, print and digital creatives, NNC provides multiple creative services through one in-house team.' },
+    { n: '05', h3: 'Fixed Price - Clear Project Scope', body: 'Every graphic design project is scoped and priced upfront, covering concepts, revision rounds and final deliverables without unexpected charges.' },
+    { n: '06', h3: '565+ Projects Delivered - 4.9★ Google Rating', body: 'NNC has delivered creative projects for startups, FMCG brands, SaaS companies, healthcare providers and enterprises, backed by a 4.9★ Google rating.' },
   ],
   techStack: ['Figma', 'Adobe Illustrator', 'Adobe Photoshop', 'Adobe InDesign', 'After Effects', 'Canva Pro', 'Adobe XD', 'Sketch'],
   h2Tech: 'Graphic Design Tools & Software',
-  h2Faq: 'Graphic Design Company Bangalore — Frequently Asked Questions',
+  techIntro: 'Our creative team uses professional design tools to create branding assets, digital creatives, user interfaces and print-ready designs.',
+  h2Faq: 'Graphic Design Company in Bangalore - Frequently Asked Questions',
   faqs: [
-    {
-      q: 'Which is the best graphic design company in Bangalore?',
-      a: "NNC Digital is among Bangalore's top graphic design companies — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Logo design, brand identity, UI/UX, packaging and creative design — all in-house.",
-    },
-    {
-      q: 'Do you provide logo design in Bangalore?',
-      a: 'Yes. NNC provides logo design for Bangalore businesses — original vector logos with all format deliverables (AI, EPS, SVG, PNG) and usage guidelines.',
-    },
-    {
-      q: 'Do you provide brand identity design in Bangalore?',
-      a: 'Yes. NNC provides complete brand identity design — logo, colour palette, typography, brand guidelines and marketing collateral for Bangalore brands.',
-    },
-    {
-      q: 'Do you provide UI/UX design in Bangalore?',
-      a: 'Yes. NNC provides UI/UX design for Bangalore web and mobile products — wireframes, Figma UI design, prototypes and developer handoff.',
-    },
-    {
-      q: 'How much does graphic design cost in Bangalore?',
-      a: 'Logo design starts from ₹15,000. Full brand identity packages start from ₹40,000. All fixed-price — no hourly billing.',
-    },
-    {
-      q: 'Do you have a graphic design office in Bangalore?',
-      a: 'Yes. NNC is headquartered at Prestige Shantiniketan, Whitefield, Bangalore 560048. Visit us to review design concepts and meet the creative team.',
-    },
+    { q: 'Which is the best graphic design company in Bangalore?', a: 'NNC Digital offers professional graphic design services in Bangalore, including logo design, brand identity, UI/UX, packaging and marketing creatives, handled by an in-house creative team.' },
+    { q: 'Do you provide logo design in Bangalore?', a: 'Yes. NNC provides custom logo design services, including concept development, refinement and final files in AI, EPS, SVG and PNG formats.' },
+    { q: 'Do you provide brand identity design in Bangalore?', a: 'Yes. Our brand identity services include logo design, colour palettes, typography, visual language, brand guidelines and design assets.' },
+    { q: 'Do you provide UI/UX design in Bangalore?', a: 'Yes. We offer UI/UX design for websites and mobile applications, including user research, wireframes, Figma designs, interactive prototypes and developer handoff.' },
+    { q: 'How much does graphic design cost in Bangalore?', a: 'The cost depends on the type of design, project scope, number of concepts, revision rounds and final deliverables. NNC provides fixed-price project quotes upfront.' },
+    { q: 'Do you have a graphic design office in Bangalore?', a: 'Yes. NNC Digital has its head office in Bengaluru at Darshan Plaza, 1st Floor, Channasandra, Bengaluru - 560 098.' },
+    { q: 'Do you provide packaging and brochure design services?', a: 'Yes. We provide packaging design for FMCG, food, beverage and consumer brands, along with brochures, company profiles, product catalogues and marketing collateral.' },
+    { q: 'Do you provide social media and presentation design?', a: 'Yes. Our creative services include Instagram posts, stories, LinkedIn creatives, Facebook advertisements, YouTube thumbnails, investor pitch decks and corporate presentations.' },
   ],
 }
 

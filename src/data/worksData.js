@@ -7,6 +7,8 @@
 
 export const WORKS = [
   // ── Website Development ──
+  { name: "House of Gnanrudh", type: 'E-commerce Website', category: 'Website Development', industry: 'E-commerce', tech: ['Next JS', 'CMS', 'SEO'], result: 'Page 1 Google in 90 days', resultColor: '#059669', logo: '/assets/hog-logo.png', url: 'https://houseofgnanrudh.com/' },
+  { name: "Harborone", type: 'Book Keeping', category: 'Website Development', industry: 'Finance', tech: ['Next JS', 'CMS', 'SEO'], result: '2× more lead enquiries', resultColor: '#059669', logo: '', url: 'https://harborone.si/' },
   { name: "Techcultz Lab", type: 'Career Training Website', category: 'Website Development', industry: 'Education', tech: ['Next JS', 'CMS', 'SEO'], result: '3× more lead enquiries', resultColor: '#059669', logo: '', url: 'https://techcultzlab.com/' },
   { name: "Orosent", type: 'E-commerce Website', category: 'Website Development', industry: 'E-commerce', tech: ['Next JS', 'CMS', 'SEO'], result: 'Page 1 Google in 90 days', resultColor: '#059669', logo: '/assets/orosent-logo.svg', url: 'https://orosent.com/' },
   { name: "Amec Technology", type: 'Powertrain, Energy & Mobility Solutions Website', category: 'Website Development', industry: 'Industrial', tech: ['Next JS', 'CMS', 'SEO'], result: '2× qualified B2B leads', resultColor: '#059669', logo: '/assets/amec-logo.jpeg', url: 'https://www.amectechnology.com/' },

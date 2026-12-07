@@ -14,7 +14,7 @@ function Svg({ d, size = 16, color = 'currentColor', sw = 1.8 }) {
   )
 }
 
-function ServiceIllustration({ badge = '', stat1, stat1Label, image }) {
+function ServiceIllustration({ badge = '', stat1, stat1Label, image, statsHeading }) {
   const b = badge.toLowerCase()
 
   // Pick illustration based on service type — specific checks first
@@ -451,6 +451,12 @@ function ServiceIllustration({ badge = '', stat1, stat1Label, image }) {
         )}
       </div>
 
+      {statsHeading && (
+        <h3 style={{ fontSize: 16, fontWeight: 600, color: 'rgba(255,255,255,.85)', lineHeight: 1.35, margin: '0 0 14px' }}>
+          {statsHeading}
+        </h3>
+      )}
+
       {/* Stats row */}
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, marginBottom: 16 }}>
         {[
@@ -670,6 +676,21 @@ export default function ServicePageContent({ data, customHero = false, showCTA =
                   <span style={{ color: '#2196F3' }}>{data.h1Accent}</span>
                 </h1>
 
+                {data.lead && (
+                  <p
+                    style={{
+                      fontSize: 'clamp(18px,2vw,22px)',
+                      color: '#9ec7ff',
+                      fontWeight: 600,
+                      lineHeight: 1.35,
+                      marginBottom: 14,
+                      maxWidth: 560,
+                    }}
+                  >
+                    {data.lead}
+                  </p>
+                )}
+
                 <p
                   style={{
                     fontSize: 16,
@@ -739,7 +760,7 @@ export default function ServicePageContent({ data, customHero = false, showCTA =
                     }}
                   >
                     <Svg
-                      d="M22 16.92v3a2 2 0 01-2.18 2..."
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
                       size={13}
                       color="currentColor"
                       sw={2}
@@ -750,12 +771,12 @@ export default function ServicePageContent({ data, customHero = false, showCTA =
 
                 {/* FEATURES */}
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14 }}>
-                  {[
+                  {(data.trustPoints || [
                     'PageSpeed 90+ Guaranteed',
                     'Source Code Yours',
                     'Fixed Price',
                     'Zero Outsourcing',
-                  ].map((t) => (
+                  ]).map((t) => (
                     <div
                       key={t}
                       style={{
@@ -793,6 +814,7 @@ export default function ServicePageContent({ data, customHero = false, showCTA =
                   stat1={data.stat1}
                   stat1Label={data.stat1Label}
                   image={data.heroImage}
+                  statsHeading={data.statsHeading}
                 />
               </div>
             </div>
@@ -814,7 +836,7 @@ export default function ServicePageContent({ data, customHero = false, showCTA =
             </div>
             <div className="col-lg-7 d-flex align-items-end">
               <p style={{ fontSize: 16, color: '#6B7A99', lineHeight: 1.74 }}>
-                Every project from NNC includes these capabilities delivered by permanent in-house specialists with no outsourcing and no compromises.
+                {data.featuresIntro || 'As a trusted Corporate Website Development Company in Bangalore, we offer end-to-end website design and development services tailored to your business goals. From responsive layouts and SEO optimisation to content management and lead generation, we build professional websites that support your digital presence.'}
               </p>
             </div>
           </div>
@@ -849,7 +871,7 @@ export default function ServicePageContent({ data, customHero = false, showCTA =
             </div>
             <div className="col-lg-6 d-flex align-items-end">
               <p style={{ fontSize: 15.5, color: 'rgba(255,255,255,.42)', lineHeight: 1.7 }}>
-                These are the reasons businesses across India choose NNC Digital over other agencies and freelancers.
+                {data.whyIntro || 'Choosing the right website development partner helps your business establish a professional online presence. Nakshatra Namaha Creations combines custom web development, modern design, and technical expertise to create corporate websites that meet your business requirements.'}
               </p>
             </div>
           </div>
@@ -874,8 +896,8 @@ export default function ServicePageContent({ data, customHero = false, showCTA =
             <h2 style={{ fontSize: 'clamp(22px,3vw,32px)', fontWeight: 800, color: '#0B1F4B', letterSpacing: '-.04em', marginBottom: 10 }}>
               {data.h2Tech}
             </h2>
-            <p style={{ fontSize: 15, color: '#6B7A99', maxWidth: 480, margin: '0 auto' }}>
-              Industry-standard tools chosen for performance, scalability and long-term maintainability.
+            <p style={{ fontSize: 15, color: '#6B7A99', maxWidth: 620, margin: '0 auto' }}>
+             {data.techIntro || 'We use modern web development technologies to build secure, responsive, and scalable business websites. Our technology stack supports custom functionality, effective content management, SEO optimisation, and reliable website performance.'}
             </p>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, justifyContent: 'center' }}>

@@ -49,6 +49,10 @@ const PROB_DOTS = ['#60b7fa', '#0ea5e9', '#10b981', '#f59e0b', '#f97316', '#93d0
 export default function LandingContent({ page }) {
   const router = useRouter()
   const { service, location, keyword, faqs } = page
+  const c = page.content || {}
+  const deliverables = c.deliverables || service.deliverables
+  const differentiators = c.differentiators || DIFFERENTIATORS
+  const processSteps = c.processSteps || PROCESS_STEPS
   const [form, setForm] = useState({ name: '', phone: '', email: '', message: '' })
   const [status, setStatus] = useState({ sending: false, ok: false, err: '' })
   const [hp, setHp] = useState('')            // honeypot — bots fill this, humans don't
@@ -202,18 +206,18 @@ export default function LandingContent({ page }) {
             {`${LANDING_COMPANY.stats.googleRating}★ on Google · ${LANDING_COMPANY.stats.websites} websites since ${LANDING_COMPANY.foundedYear}`}
           </span>
           <h1 className="lp-h1">
-            {`Best ${service.name} Company in `}
-            <span className="lp-accent">{location.name}</span>
+            {c.heroH1Primary ? `${c.heroH1Primary} ` : `Best ${service.name} Company in `}
+            <span className="lp-accent">{c.heroH1Accent || location.name}</span>
           </h1>
-          <p className="lp-hero-lead">Websites that actually grow your business.</p>
+          <p className="lp-hero-lead">{c.heroLead || 'Websites That Help Your Business Grow.'}</p>
           <p className="lp-hero-sub">
-            {`Looking for the ${keyword}? ${service.summary} You own the code, and every site ships with a PageSpeed 90+ guarantee in writing.`}
+            {c.heroSub || `Looking for the ${keyword}? Nakshatra Namaha Creations provides ${service.summary} As a professional Website Development Company in Bangalore, we build responsive, SEO-friendly websites using React JS and Next.js, backed by a written PageSpeed 90+ guarantee and complete source code ownership.`}
           </p>
           <div className="lp-hero-cta">
             <a href="#lp-quote" className="lp-btn lp-btn-primary">Get a free quote →</a>
             <a href="#lp-work" className="lp-btn lp-btn-ghost">✦ See our work</a>
           </div>
-          <p className="lp-hero-note">In house team · You own the code · PageSpeed 90+ guaranteed</p>
+          <p className="lp-hero-note">{c.heroNote || 'In house team · You own the code · PageSpeed 90+ guaranteed'}</p>
           <div className="lp-hero-stats">
             {HERO_STATS.map(([v, l]) => (
               <div className="lp-stat" key={l}>
@@ -229,10 +233,11 @@ export default function LandingContent({ page }) {
       <section className="lp-section lp-section-white" id="lp-work">
         <div className="lp-container">
           <div className="lp-eyebrow">What we build</div>
-          <h2 className="lp-h2">{`What the ${keyword} builds`}</h2>
-          <p className="lp-sub">{service.summary}</p>
+          {/* <h2 className="lp-h2">{`What the ${keyword} builds`}</h2> */}
+          <h2 className="lp-h2">{c.deliverablesHeading || 'Website Development Services in Bangalore'}</h2>
+          <p className="lp-sub">{c.deliverablesSub || 'As an experienced Website Development Company in Bangalore, we provide custom website solutions for startups, SMEs and enterprises.'}</p>
           <div className="lp-grid">
-            {service.deliverables.map((d, i) => (
+            {deliverables.map((d, i) => (
               <div className="lp-card" key={d.title}>
                 <span className={`lp-card-icon ${GRADS[i % GRADS.length]}`}>◆</span>
                 <h3 className="lp-card-title">{d.title}</h3>
@@ -283,10 +288,10 @@ export default function LandingContent({ page }) {
       <section className="lp-section lp-section-light">
         <div className="lp-container">
           <div className="lp-eyebrow">Why Nakshatra Namaha Creations</div>
-          <h2 className="lp-h2">{`Why we're the ${keyword}`}</h2>
-          <p className="lp-sub">The things most agencies leave vague, we put in writing.</p>
+          <h2 className="lp-h2">{c.differentiatorsHeading || 'Why Choose Nakshatra Namaha Creations?'}</h2>
+          <p className="lp-sub">{c.differentiatorsSub || 'Choosing the right Website Development Company in Bangalore helps ensure reliable development, performance and transparent project delivery.'}</p>
           <div className="lp-grid">
-            {DIFFERENTIATORS.map((d, i) => (
+            {differentiators.map((d, i) => (
               <div className="lp-card" key={d.title}>
                 <span className={`lp-card-icon ${GRADS[i % GRADS.length]}`}>✓</span>
                 <h3 className="lp-card-title">{d.title}</h3>
@@ -301,10 +306,10 @@ export default function LandingContent({ page }) {
       <section className="lp-section lp-section-white">
         <div className="lp-container">
           <div className="lp-eyebrow">How we work</div>
-          <h2 className="lp-h2">From idea to launch in four clear steps</h2>
-          <p className="lp-sub">{`How the ${keyword} takes you from idea to launch, with no mystery and no scope creep.`}</p>
+          <h2 className="lp-h2">{c.processHeading || 'Our Website Development Process'}</h2>
+          <p className="lp-sub">{c.processSub || 'Our Website Development Company in Bangalore follows four structured stages.'}</p>
           <div className="lp-grid lp-grid-4">
-            {PROCESS_STEPS.map((s, i) => (
+            {processSteps.map((s, i) => (
               <div className="lp-card" key={s.title}>
                 <span className={`lp-step-num ${GRADS[i % GRADS.length]}`}>{i + 1}</span>
                 <h3 className="lp-card-title">{s.title}</h3>
@@ -319,8 +324,8 @@ export default function LandingContent({ page }) {
       <section className="lp-section lp-section-light" id="lp-portfolio">
         <div className="lp-container">
           <div className="lp-eyebrow">Selected work</div>
-          <h2 className="lp-h2">{`A glimpse of our ${LANDING_COMPANY.stats.websites} websites`}</h2>
-          <p className="lp-sub">{`See why we are called the ${keyword}. Animated experiences, ecommerce, landing pages, corporate sites, web apps and mobile apps — each one owned outright by the client.`}</p>
+          <h2 className="lp-h2">{c.portfolioHeading || `A glimpse of our ${LANDING_COMPANY.stats.websites} websites`}</h2>
+          <p className="lp-sub">{c.portfolioSub || `See why we are called the ${keyword}. Animated experiences, ecommerce, landing pages, corporate sites, web apps and mobile apps — each one owned outright by the client.`}</p>
           {!serviceCat && (
             <div className="lp-tabs">
               {PORTFOLIO_CATEGORIES.map((c) => (
@@ -429,10 +434,10 @@ export default function LandingContent({ page }) {
                 {`Work with the ${keyword}`}
               </h2>
               <p style={{ textAlign: 'left', margin: '18px 0 0', maxWidth: '46ch' }} className="lp-sub">
-                {`Tell us what you need built in ${location.name} and we will get back to you with a clear scope and timeline.`}
+                {c.ctaSub || 'Looking for professional Website Development Services in Bangalore? Nakshatra Namaha Creations builds custom, responsive websites and web applications tailored to your business.'}
               </p>
               <ul className="lp-cta-points">
-                {['Free, no obligation quote', 'You own all the source code', 'PageSpeed 90+ guaranteed in writing', 'One in house team, no outsourcing'].map((p) => (
+                {(c.ctaPoints || ['Free website development consultation', 'Written PageSpeed 90+ guarantee', 'Complete source code ownership', 'Fixed pricing and agreed timelines', 'Experienced in-house development team']).map((p) => (
                   <li key={p}><span className="lp-cta-check">✓</span>{p}</li>
                 ))}
               </ul>
@@ -444,8 +449,8 @@ export default function LandingContent({ page }) {
 
             <div className="lp-cta-card">
               <form onSubmit={submit}>
-                <h3>Get a free quote</h3>
-                <p>Takes under a minute. No obligation.</p>
+                <h3>{c.ctaFormTitle || 'Get a Free Website Development Quote'}</h3>
+                <p>{c.ctaFormSub || 'Share your business website, ecommerce or web application requirements for a clear proposal.'}</p>
 
                 {/* honeypot: hidden from users, catches bots */}
                 <input

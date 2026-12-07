@@ -5,18 +5,18 @@ import ServicePageContent from '@/components/ServicePageContent'
 import { SITE } from '@/data/siteData'
 
 export const metadata = {
-  title: 'Mobile App Development Company in Mumbai | Business Apps',
+  title: 'Mobile App Development Company in Mumbai | NNC',
   description:
-    'Choose a mobile app development company in Mumbai to build scalable Android and iOS apps, with NNC delivering high performance and user friendly solutions.',
+    'Mobile App Development Company in Mumbai offering custom Android, iOS, Flutter and React Native apps. Fixed pricing, in-house team and source code ownership.',
   alternates: {
     canonical: `${SITE.url}/mobile-app-development-company-in-mumbai`,
   },
   keywords:
-    'mobile app development company in mumbai, app development company in mumbai, mobile app developers in mumbai, best mobile app development company mumbai, top app development company mumbai, app developers in mumbai, mobile application development mumbai, custom mobile app development mumbai, enterprise mobile app development mumbai, on demand app development mumbai, hire mobile app developers mumbai, app development services mumbai, startup app development mumbai, mvp app development mumbai, app development agency mumbai',
+    'Mobile App Development Mumbai, Mobile App Development Services in Mumbai, Custom Mobile App Development Mumbai, React Native App Development Mumbai, Flutter App Development Mumbai, On Demand App Development Mumbai, Enterprise Mobile App Development Mumbai, Startup App Development Mumbai, MVP App Development Mumbai, Ecommerce Mobile App Development Mumbai, iOS and Android App Development Mumbai, Hire Mobile App Developers Mumbai, Cross Platform App Development Mumbai, Mobile App Developers in Mumbai, Mobile App Development Cost in Mumbai',
   openGraph: {
-    title: 'Mobile App Development Company in Mumbai | Business Apps',
+    title: 'Mobile App Development Company in Mumbai | NNC',
     description:
-      'Choose a mobile app development company in Mumbai to build scalable Android and iOS apps, with NNC delivering high performance and user friendly solutions.',
+      'Mobile App Development Company in Mumbai offering custom Android, iOS, Flutter and React Native apps. Fixed pricing, in-house team and source code ownership.',
     url: `${SITE.url}/mobile-app-development-company-in-mumbai`,
     type: 'website',
     images: [
@@ -31,9 +31,9 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     site: '@nncbengaluru',
-    title: 'Mobile App Development Company in Mumbai | Business Apps',
+    title: 'Mobile App Development Company in Mumbai | NNC',
     description:
-      'Choose a mobile app development company in Mumbai to build scalable Android and iOS apps, with NNC delivering high performance and user friendly solutions.',
+      'Mobile App Development Company in Mumbai offering custom Android, iOS, Flutter and React Native apps. Fixed pricing, in-house team and source code ownership.',
     images: [SITE.teamPhoto],
   },
 }
@@ -124,10 +124,10 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Which is the best mobile app development company in Mumbai?',
+      name: 'Which is the best Mobile App Development Company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated mobile app development companies — 100+ apps delivered, 4.9★ Google rating, branch office in Thane West. We build iOS and Android apps on React Native and Flutter with weekly APK/TestFlight builds so you track progress throughout development.",
+        text: "Nakshatra Namaha Creations is a Mobile App Development Company in Mumbai offering custom Android and iOS applications, React Native, Flutter, startup MVPs and enterprise solutions. We provide fixed-price quotations, source code ownership and in-house development services.",
       },
     },
     {
@@ -135,55 +135,55 @@ const faqSchema = {
       name: 'How much does mobile app development cost in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A startup MVP app starts from ₹75,000. A full-featured business app is typically ₹1,50,000–₹2,50,000. Enterprise mobile platforms are scoped individually. All projects are fixed-price — no hourly billing, no surprise invoices. Visit our Thane West office for a free consultation.',
+        text: 'Mobile App Development Cost in Mumbai depends on application features, UI/UX design, backend integrations and development complexity. Nakshatra Namaha Creations provides fixed-price quotations based on your project requirements.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you build React Native and Flutter apps in Mumbai?',
+      name: 'How long does it take to develop a mobile app in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC builds both React Native and Flutter apps in Mumbai. React Native suits businesses that want a large JavaScript ecosystem and code sharing with a React web app. Flutter delivers more precise UI control. Our Mumbai team will recommend the right framework after reviewing your requirements.',
+        text: 'Development timelines depend on application complexity, features and integrations. A focused startup MVP may have a shorter development cycle than a large enterprise application. Our team provides an estimated timeline after reviewing the project scope.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Can you build on-demand and enterprise apps for Mumbai businesses?',
+      name: 'Do you develop React Native and Flutter apps in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC has built on-demand service apps, delivery apps, booking platforms and enterprise mobile applications for Mumbai clients across logistics, healthcare, retail and financial services. Each app is built from scratch by our in-house team — zero outsourcing.',
+        text: 'Yes. We develop cross-platform Android and iOS applications using React Native and Flutter. Our services include custom UI design, API integration, backend development, testing and deployment.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you help Mumbai startups build MVP apps?',
+      name: 'Can I hire dedicated mobile app developers from NNC?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC offers MVP app development for Mumbai startups — a focused build of your core feature set, ready for Play Store and App Store submission within 6–8 weeks. Fixed scope, fixed price. Ideal for validating your product before raising funding.',
+        text: 'Yes. NNC offers MVP app development for Mumbai startups — a focused build of your core feature set, ready for Play Store and App Store submission within 6–8 weeks. Fixed scope, fixed price. Ideal for validating your product before raising funding.Yes. NNC provides dedicated mobile app developers for project-based development and retainer requirements. Our team supports custom applications, integrations, testing and maintenance based on agreed project terms.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Will you handle Play Store and App Store submission in Mumbai?',
+      name: 'Do you handle Play Store and App Store submissions?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes — completely. NNC manages the full submission process including store listing, screenshots, metadata, review responses and release management on both Google Play Store and Apple App Store.',
+        text: 'Yes. We assist with application builds, code signing, store listings, screenshots, metadata and submission to Google Play and the Apple App Store. Final publication depends on the respective app store\'s review process.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Can I hire dedicated mobile app developers in Mumbai?',
+      name: 'Do you provide mobile app maintenance and support?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. You can hire dedicated mobile app developers from NNC Mumbai on a project or retainer basis. All developers are full-time NNC employees — not freelancers or outsourced contractors. You can meet them at our Thane West office.',
+        text: 'Yes. Our mobile app development services include debugging, performance improvements, application updates and post-launch support based on agreed maintenance requirements.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you have an office in Mumbai?',
+      name: 'Do you have a mobile app development office in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC Digital has a branch office at Lodha Signet, Kolshet Road, Thane West, Mumbai – 400 607. You can visit us to discuss your app project, review prototypes and meet the development team.',
+        text: 'Yes. Our Mumbai branch office is located at Lodha Signet, Kolshet Road, Thane West, Mumbai - 400607. Clients across Mumbai, Thane and Navi Mumbai can contact our team for app development consultations and project discussions.',
       },
     },
   ],
@@ -193,100 +193,103 @@ const data = {
   badge: 'Mobile App Development · Mumbai',
   h1: 'Mobile App Development',
   h1Accent: 'Company in Mumbai',
+  lead: 'Custom Android & iOS Mobile Apps for Startups and Enterprises',
   tagline:
-    'Custom iOS & Android app development in Mumbai — React Native, Flutter, on-demand apps, enterprise platforms, startup MVPs and ecommerce app development. Weekly builds. Branch office in Thane West. Fixed price.',
+    'Nakshatra Namaha Creations is a reliable Mobile App Development Company in Mumbai, offering custom mobile app development services for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai.',
   desc:
-    'NNC Digital is a full-service mobile app development company in Mumbai building custom iOS and Android applications for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. From MVP app development and startup app development to on-demand app development and enterprise mobile platforms — every app is built by our in-house team using React Native and Flutter. Zero outsourcing, weekly APK/TestFlight builds and complete source code ownership on delivery. Our branch office in Thane West means you can meet the developers in person.',
+    'We develop Android and iOS applications using React Native and Flutter, including custom app development, startup MVPs, on-demand applications, ecommerce apps and enterprise mobile solutions. We deliver scalable mobile applications with fixed pricing, source code ownership, regular APK/TestFlight builds and an experienced in-house team.',
   stat1: '100+',
   stat1Label: 'Mobile Apps Delivered',
   serviceName: 'mobile app development in Mumbai',
   h2Features: 'Complete Mobile App Development Services in Mumbai',
+  featuresIntro:
+    'Nakshatra Namaha Creations is a professional Mobile App Development Company in Mumbai offering custom Android and iOS application development for businesses. Our Mobile App Development Services in Mumbai include cross-platform development, on-demand apps, startup MVPs, enterprise applications and app store deployment.',
   features: [
     {
       h3: 'Custom Mobile App Development Mumbai',
-      desc: 'Fully bespoke iOS and Android apps built from scratch — no templates, no off-the-shelf frameworks. Every screen, flow and feature is designed and coded to your exact business requirements.',
+      desc: 'Our Custom Mobile App Development Mumbai services deliver tailored Android and iOS applications with business-specific features, responsive interfaces and API integrations. We develop applications based on your requirements, from initial design to testing and deployment.',
     },
     {
       h3: 'React Native App Development Mumbai',
-      desc: 'Cross-platform React Native apps that run natively on both iOS and Android from a single codebase. Faster delivery, lower cost and a shared JavaScript codebase if you also have a React web app.',
+      desc: 'Our React Native App Development Mumbai services use a shared JavaScript codebase to build Android and iOS applications. We create reusable components, responsive interfaces and scalable mobile solutions that simplify development and maintenance.',
     },
     {
       h3: 'Flutter App Development Mumbai',
-      desc: 'Flutter apps with pixel-perfect UI, 60fps animations and native performance on Android and iOS. Ideal for Mumbai businesses that need a visually distinctive app experience across both platforms.',
+      desc: 'Our Flutter App Development Mumbai services use Flutter and Dart to create cross-platform Android and iOS applications. We develop responsive mobile interfaces, custom widgets and animations for consistent user experiences.',
     },
     {
       h3: 'On Demand App Development Mumbai',
-      desc: 'On-demand service apps — delivery, booking, home services, logistics and marketplace apps — with real-time tracking, push notifications, payment gateway integration and driver/provider dashboards.',
+      desc: 'Our On Demand App Development Mumbai services include mobile apps for delivery, home services, logistics and service marketplaces. Features include service booking, real-time tracking, payment integration, push notifications and provider dashboards.',
     },
     {
       h3: 'Enterprise Mobile App Development Mumbai',
-      desc: 'Enterprise-grade mobile platforms with role-based access control, ERP/CRM integration, offline capability, multi-location support and enterprise-level security — built for Mumbai corporates and large businesses.',
+      desc: 'Our Enterprise Mobile App Development Mumbai services help businesses manage internal workflows and operations. We develop applications with role-based access, CRM/ERP integration, offline functionality, multi-location support and security controls.',
     },
     {
-      h3: 'Startup App Development & MVP Mumbai',
-      desc: 'MVP app development for Mumbai startups — a focused build of your core feature set delivered in 6–8 weeks, ready for Play Store and App Store submission and investor demos.',
+      h3: 'Startup App Development Mumbai',
+      desc: 'Our Startup App Development Mumbai services help founders turn business ideas into functional mobile applications. We also provide MVP App Development Mumbai services focused on essential features, user experience, testing and preparing applications for initial launch.',
     },
     {
       h3: 'Ecommerce Mobile App Development Mumbai',
-      desc: 'Ecommerce apps connected to your web store backend — shared inventory, product catalogue, Razorpay/UPI checkout, order tracking and push notification campaigns for Mumbai D2C and retail brands.',
+      desc: 'Our Ecommerce Mobile App Development Mumbai services include shopping apps with product catalogues, inventory synchronisation, Razorpay/UPI payments and order tracking. We develop mobile shopping applications for D2C brands, retailers and online businesses.',
     },
     {
-      h3: 'iOS & Android App Development Mumbai',
-      desc: 'Native and cross-platform iOS and Android apps — full Play Store and App Store submission, ASO (App Store Optimisation), store listing management and post-launch update releases.',
+      h3: 'iOS and Android App Development Mumbai',
+      desc: 'Our iOS and Android App Development Mumbai services cover native and cross-platform mobile applications. We provide app development, testing, App Store Optimisation (ASO), Play Store and App Store submission support, and post-launch updates.',
     },
     {
       h3: 'Hire Mobile App Developers Mumbai',
-      desc: 'Hire dedicated mobile app developers from NNC Mumbai on a project or retainer basis. All developers are full-time employees — not freelancers. Meet them at our Thane West branch office.',
+      desc: 'Looking to Hire Mobile App Developers Mumbai? NNC provides dedicated mobile developers for project-based and retainer requirements. Our in-house team supports React Native, Flutter, backend development, testing and ongoing application updates.',
     },
   ],
-  h2Why: 'Why Choose NNC as Your Mobile App Development Company in Mumbai?',
+  h2Why: 'Why Choose Our Mobile App Development Company in Mumbai?',
   why: [
     {
       n: '01',
-      h3: 'Mumbai branch office — meet the team in Thane West',
-      body: 'NNC has a branch office at Lodha Signet, Thane West, Mumbai. You can visit, review app prototypes on device and meet the React Native and Flutter developers building your application — no remote-only relationships.',
+      h3: 'Mumbai Branch Office in Thane West',
+      body: 'Our Mumbai branch office is located at Lodha Signet, Thane West, allowing clients to arrange in-person project discussions and review application requirements. We serve businesses across Mumbai, Thane and Navi Mumbai.',
     },
     {
       n: '02',
-      h3: 'Weekly APK & TestFlight builds — full visibility',
-      body: 'Every week you receive a working build on Android (APK) and iOS (TestFlight). You see exactly what is being built at every stage — not just a final handover after months of silence.',
+      h3: 'Regular APK and TestFlight Builds',
+      body: 'We provide weekly APK and TestFlight builds during development, allowing clients to test application features and review progress on compatible Android and iOS devices.',
     },
     {
       n: '03',
-      h3: 'React Native & Flutter — both in-house',
-      body: 'NNC has dedicated React Native and Flutter specialists in-house. No switching agencies based on framework. We recommend the right technology for your app after reviewing your requirements and existing tech stack.',
+      h3: 'React Native and Flutter Expertise',
+      body: 'Our Cross Platform App Development Mumbai services use React Native and Flutter to build Android and iOS applications with shared codebases. We recommend suitable technologies based on application features, performance requirements and project scope.',
     },
     {
       n: '04',
-      h3: 'Fixed price — no hourly billing surprises',
-      body: 'Every app project is scoped and priced upfront — MVP, business app or enterprise platform. No hourly billing, no scope creep invoices, no surprise charges for Play Store submission or payment gateway setup.',
+      h3: 'Fixed Pricing and Project Scope',
+      body: 'Our Mobile App Development Company in Mumbai provides fixed-price quotations based on agreed features, integrations and development requirements. Clients receive a defined project scope and timeline before development begins.',
     },
     {
       n: '05',
-      h3: '35+ in-house specialists — zero outsourcing',
-      body: 'Every mobile developer, UI designer and QA engineer is a full-time NNC employee. When you hire NNC Mumbai you hire NNC — not a middleman managing freelancers in another city.',
+      h3: 'Experienced In-House Developers',
+      body: 'With 35+ in-house specialists, our team manages mobile app design, development and testing without outsourcing Our Mobile App Developers in Mumbai service connects businesses with NNC\'s in-house development expertise and Mumbai branch-office support..',
     },
     {
       n: '06',
-      h3: '100+ apps delivered — startups to enterprises',
-      body: 'NNC has delivered 100+ mobile apps for on-demand services, ecommerce, healthcare, logistics, fintech and enterprise clients. Mumbai startups through to large corporates. 4.9★ on Google.',
+      h3: 'Experience Across 100+ Mobile Applications',
+      body: 'Our team has delivered 100+ mobile apps for ecommerce, healthcare, logistics, fintech, on-demand services and enterprise businesses. We focus on developing maintainable applications with reliable functionality and user-friendly interfaces.',
     },
   ],
   techStack: ['React Native', 'Flutter', 'Node JS', 'MongoDB', 'Firebase', 'Razorpay', 'AWS', 'Fastlane'],
-  h2Tech: 'Mobile App Technology Stack',
-  h2Faq: 'Mobile App Development Mumbai — Frequently Asked Questions',
+  h2Tech: 'Mobile App Development Technology Stack',
+  h2Faq: 'Mobile App Development Mumbai - Frequently Asked Questions',
   faqs: [
     {
-      q: 'Which is the best mobile app development company in Mumbai?',
-      a: "NNC Digital is among Mumbai's top-rated app development companies — 100+ apps delivered, 4.9★ Google rating, branch office in Thane West. We build iOS and Android apps using React Native and Flutter. Weekly builds, fixed price, zero outsourcing.",
+      q: 'Which is the best Mobile App Development Company in Mumbai?',
+      a: "Nakshatra Namaha Creations is a Mobile App Development Company in Mumbai offering custom Android and iOS applications, React Native, Flutter, startup MVPs and enterprise solutions. We provide fixed-price quotations, source code ownership and in-house development services.",
     },
     {
-      q: 'How much does app development cost in Mumbai?',
-      a: 'A startup MVP app starts from ₹75,000. A full-featured business app typically costs ₹1,50,000–₹2,50,000. Enterprise mobile platforms are scoped individually. All projects are fixed-price — no hourly billing, no surprise invoices.',
+      q: 'How much does mobile app development cost in Mumbai?',
+      a: 'Mobile App Development Cost in Mumbai depends on application features, UI/UX design, backend integrations and development complexity. Nakshatra Namaha Creations provides fixed-price quotations based on your project requirements.',
     },
     {
-      q: 'How long does it take to build a mobile app in Mumbai?',
-      a: 'An MVP app takes 6–8 weeks. A full business app takes 10–14 weeks. Enterprise platforms take 14–24 weeks. Every timeline is agreed in writing before development begins.',
+      q: 'How long does it take to develop a mobile app in Mumbai?',
+      a: 'Development timelines depend on application complexity, features and integrations. A focused startup MVP may have a shorter development cycle than a large enterprise application. Our team provides an estimated timeline after reviewing the project scope.',
     },
     {
       q: 'Do you build React Native and Flutter apps in Mumbai?',

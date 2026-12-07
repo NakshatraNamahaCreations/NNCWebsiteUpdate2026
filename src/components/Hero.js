@@ -27,11 +27,9 @@ export default function Hero() {
               <Link href="/website-development-company-in-bangalore" style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.3)' }}>custom website development</Link>,{' '}
               <Link href="/mobile-app-development-company-in-bangalore" style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.3)' }}>mobile app development</Link>,{' '}
               <Link href="/custom-crm-development" style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.3)' }}>CRM software</Link>,{' '}
-              <Link href="/digital-marketing-agency-in-bangalore" style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.3)' }}>digital marketing</Link> and creative services.
+              <Link href="/digital-marketing-agency-in-bangalore" style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.3)' }}>digital marketing, SEO </Link> and creative services.
               <br /><br />
-              Our in-house team builds corporate websites, e-commerce platforms, mobile applications and custom business software. We also provide website design and development, SEO and digital marketing services across Bengaluru, Mumbai, Mysuru and Hyderabad.
-              <br /><br />
-              With <strong>565+ projects delivered</strong>, <strong>fixed pricing</strong> and <strong>zero outsourcing</strong>, we help businesses achieve their digital goals.
+              Our in-house team delivers corporate websites, e-commerce platforms and custom business software across Bengaluru, Mumbai, Mysuru and Hyderabad, with 565+ projects, fixed pricing and zero outsourcing.
             </p>
 
             <div className="hero-btns d-flex flex-wrap gap-3 mb-4">

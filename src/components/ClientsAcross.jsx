@@ -13,14 +13,14 @@ import {
 } from 'react-icons/fa'
 
 const clients = [
-  { icon: FaRocket, title: 'Startups & SMEs' },
-  { icon: FaShoppingCart, title: 'E-commerce Brands' },
-  { icon: FaBuilding, title: 'Real Estate Companies' },
-  { icon: FaHeartbeat, title: 'Healthcare & Diagnostics' },
-  { icon: FaGraduationCap, title: 'Education & Training' },
-  { icon: FaPlane, title: 'Hospitality & Travel' },
-  { icon: FaLaptopCode, title: 'IT & Tech Enterprises' },
-  { icon: FaIndustry, title: 'Manufacturing & Industrial' },
+  { icon: FaRocket, title: 'Startups & SMEs', desc: 'Affordable, scalable business websites designed to help startups and small businesses establish credibility, showcase services, and generate customer enquiries.' },
+  { icon: FaShoppingCart, title: 'E-commerce Brands', desc: 'Professional e-commerce website development with product showcases, brand storytelling, enquiry options, and integrated online shopping capabilities.' },
+  { icon: FaBuilding, title: 'Real Estate Companies', desc: 'Responsive real estate business websites featuring property listings, project portfolios, location details, and lead generation forms.' },
+  { icon: FaHeartbeat, title: 'Healthcare & Diagnostics', desc: 'User-friendly healthcare websites for hospitals, clinics, and diagnostic centres with service information, doctor profiles, and appointment enquiries.' },
+  { icon: FaGraduationCap, title: 'Education & Training', desc: 'Custom educational websites for schools, colleges, coaching centres, and training institutes with course details, admission information, and enquiry forms.' },
+  { icon: FaPlane, title: 'Hospitality & Travel', desc: 'Attractive hospitality websites for hotels, resorts, travel agencies, and tourism businesses with service showcases, booking enquiries, and responsive designs.' },
+  { icon: FaLaptopCode, title: 'IT & Technology Companies', desc: 'Modern B2B website development for IT companies, SaaS businesses, software providers, and technology enterprises to highlight services, solutions, and technical expertise.' },
+  { icon: FaIndustry, title: 'Manufacturing & Industrial Businesses', desc: 'Corporate websites for manufacturing companies featuring product catalogues, industrial solutions, company profiles, certifications, and B2B enquiry forms.' },
 ]
 
 export default function ClientsAcross() {
@@ -62,11 +62,27 @@ export default function ClientsAcross() {
             fontSize: 'clamp(28px,4vw,40px)',
             fontWeight: 800,
             color: '#0b1f4d',
-            marginBottom: 60,
+            marginBottom: 20,
           }}
         >
-          We Serve Clients Across
+         Corporate & Business Website Solutions for Different Industries
         </motion.h2>
+
+        <motion.p
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.1 }}
+          style={{
+            textAlign: 'center',
+            fontSize: 'clamp(15px,1.4vw,17px)',
+            lineHeight: 1.65,
+            color: '#4a5a7a',
+            maxWidth: 820,
+            margin: '0 auto 60px',
+          }}
+        >
+          We provide professional business website development services for companies across multiple industries. Our custom corporate web design solutions focus on industry-specific functionality, brand identity, user experience, and customer engagement.
+        </motion.p>
 
         {/* Grid */}
         <div
@@ -156,10 +172,26 @@ export default function ClientsAcross() {
                     textAlign: 'center',
                     position: 'relative',
                     zIndex: 2,
+                    marginBottom: 10,
                   }}
                 >
                   {item.title}
                 </motion.h4>
+
+                {/* DESC */}
+                <p
+                  style={{
+                    color: '#4a5a7a',
+                    fontSize: 13,
+                    lineHeight: 1.55,
+                    textAlign: 'center',
+                    margin: 0,
+                    position: 'relative',
+                    zIndex: 2,
+                  }}
+                >
+                  {item.desc}
+                </p>
 
                 {/* BORDER GLOW */}
                 <motion.div

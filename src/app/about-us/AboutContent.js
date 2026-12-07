@@ -16,7 +16,7 @@ const TEAM_ROW2 = [
   { name: 'Yogesh PV',   role: 'Sr Full Stack Developer', bg: '#2DD4BF', photo: '/team-25.jpg' },
   { name: 'Suman Raj',   role: 'Sr Full Stack Developer', bg: '#7C3AED', photo: '/team-10.jpg' },
   { name: 'Kavana NP',   role: 'Sr Website Developer',    bg: '#D97706', photo: '/team-15.jpg' },
-  { name: 'Jyanth P',    role: 'Sr Flutter Developer',    bg: '#F97316' ,photo: '/team-20.jpg'},
+  { name: 'Jayanth P',    role: 'Sr Flutter Developer',    bg: '#F97316' ,photo: '/team-20.jpg'},
 ]
 // Row 3 Team
 const TEAM_ROW3 = [
@@ -28,30 +28,32 @@ const TEAM_ROW3 = [
 ]
 
 const TIMELINE = [
-  { year: '2015', badge: 'Founded', title: 'NNC founded in Bengaluru', body: 'Nakshatra Namaha Creations was established in Bengaluru with a clear mission to make professional digital solutions accessible to every growing Indian business.' },
-  { year: '2017', badge: 'Expansion', title: 'First 100 projects delivered', body: 'Within two years, NNC delivered over 100 client projects. Client referrals became the primary source of new business.' },
-  { year: '2019', badge: 'New services', title: 'Mobile app & video studio launched', body: 'NNC launched in-house mobile app development (React Native & Flutter) and a full video production studio.' },
-  { year: '2021', badge: 'Growth', title: 'Mysuru & Hyderabad offices open', body: 'NNC expanded with new offices in Mysuru and Hyderabad. The team grew to 25+ members.' },
-  { year: '2023', badge: 'Mumbai', title: 'Mumbai branch opens 4 cities', body: "NNC's Mumbai (Thane West) office completed the 4-city footprint. International projects commenced." },
-  { year: '2025', badge: 'Today', title: '565+ projects. Expanding globally.', body: 'NNC has delivered 565+ digital projects and is expanding its international client base.' },
+  { year: '2015', badge: 'Founded', title: 'NNC Founded in Bengaluru', body: 'Nakshatra Namaha Creations was established in Bengaluru with a mission to make professional digital solutions accessible to growing Indian businesses.' },
+  { year: '2017', badge: 'Expansion', title: 'First 100 Projects Delivered', body: 'Within two years, NNC completed its first 100 projects, with client referrals becoming a major source of new business.' },
+  { year: '2019', badge: 'New services', title: 'Mobile App & Video Studio Launched', body: 'NNC expanded its services with in-house mobile app development using React Native and Flutter, along with a dedicated video production studio.' },
+  { year: '2021', badge: 'Growth', title: 'Mysuru & Hyderabad Offices Opened', body: 'NNC expanded into Mysuru and Hyderabad, growing its team to more than 25 members.' },
+  { year: '2023', badge: 'Mumbai', title: 'Mumbai Branch Opened', body: "The Mumbai branch in Thane West completed NNC's presence across four cities. The company also began taking on international projects." },
+  { year: '2025', badge: 'Today', title: '565+ Projects Delivered', body: 'NNC reached 565+ delivered digital projects and continued expanding its international client base.' },
 ]
 
 const VALUES = [
-  { icon: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z', title: 'Full accountability', body: 'Every project has one accountable team and one contact. We do not outsource, sub-contract or pass your work to a third party.' },
-  { icon: 'M22 12h-4l-3 9L9 3l-3 9H2', title: 'Performance first', body: 'Every website we build scores 90+ on Core Web Vitals. Speed, mobile-first architecture and SEO are built in from the first line of code.' },
-  { icon: 'M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z', title: 'Radical transparency', body: 'You know the scope, timeline and price before we start. No surprise invoices, no scope creep. Weekly progress reports, always.' },
-  { icon: 'M3 3h18v14H3zM8 21h8M12 17v4', title: 'Source code ownership', body: 'Your IP is yours. Full source code transfers to you on completion. No lock-in, no monthly licence fees.' },
-  { icon: 'M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100 8 4 4 0 000-8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75', title: 'In-house, always', body: '35+ permanent, full-time specialists. Developers, designers, marketers, animators all under one roof.' },
-  { icon: 'M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2', title: 'Long-term thinking', body: 'We build for scalability, maintainability and growth. A site that breaks under load in a year is not a success.' },
+  { num: '01', icon: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z', title: 'Full Accountability', body: 'Every project has an accountable team and a dedicated point of contact. We do not outsource, subcontract or pass your work to third parties.' },
+  { num: '02', icon: 'M22 12h-4l-3 9L9 3l-3 9H2', title: 'Performance First', body: 'We target 90+ Core Web Vitals performance for websites, with speed, mobile-first architecture and SEO considered from the beginning of development.' },
+  { num: '03', icon: 'M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z', title: 'Radical Transparency', body: 'We define the project scope, timeline and pricing before starting. Clients receive weekly progress updates without unexpected invoices.' },
+  { num: '04', icon: 'M3 3h18v14H3zM8 21h8M12 17v4', title: 'Source Code Ownership', body: 'Your intellectual property belongs to you. We transfer the complete source code upon project completion, without vendor lock-in or mandatory monthly licence fees.' },
+  { num: '05', icon: 'M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100 8 4 4 0 000-8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75', title: 'In-house, Always', body: 'Our 35+ permanent specialists include developers, designers, marketers and animators working together under one roof.' },
+  { num: '06', icon: 'M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2', title: 'Long-term Thinking', body: 'We focus on scalability, maintainability and future growth, building digital platforms that support changing business requirements.' },
 ]
 
 const ABOUT_FAQS = [
-  { q: 'When was Nakshatra Namaha Creations founded?', a: 'NNC was founded in 2015 in Bengaluru. It has grown into a 35+ member in-house agency with four offices across India.' },
-  { q: 'How many projects has NNC delivered?', a: 'NNC has delivered 565+ digital projects since 2015 across website development, mobile apps, CRM, digital marketing, 2D animation and corporate video.' },
-  { q: 'Does NNC outsource its work?', a: 'Never. Every project is handled by our in-house team of 35+ permanent employees. We do not outsource.' },
-  { q: 'Where are NNC offices located?', a: 'Head office in Bengaluru (Channasandra), branch offices in Mysuru, Hyderabad and Mumbai (Thane West).' },
-  { q: 'What industries does NNC specialise in?', a: 'Hospitality, healthcare, real estate, education, e-commerce, legal, events, manufacturing, automobile and fitness.' },
-  { q: 'How can I join the NNC team?', a: 'Visit our Careers page or email info@nakshatranamahacreations.com.' },
+  { q: 'When was Nakshatra Namaha Creations founded?', a: 'Nakshatra Namaha Creations was founded in Bengaluru in 2015. It has grown into a full-service digital agency with 35+ in-house specialists and four offices.' },
+  { q: 'How many projects has NNC Digital delivered?', a: 'NNC Digital has delivered more than 565 projects for businesses across India and internationally, covering website development, mobile apps, CRM software, digital marketing and creative services.' },
+  { q: 'Does Nakshatra Namaha Creations outsource its work?', a: 'No. NNC has 35+ permanent, full-time specialists across development, design, marketing and production. Projects are handled by its in-house team.' },
+  { q: "Where are NNC Digital's offices located?", a: 'NNC has four offices in Bengaluru, Mumbai (Thane West), Mysuru and Hyderabad. Bengaluru is the company’s head office.' },
+  { q: 'What services does Nakshatra Namaha Creations provide?', a: 'NNC offers website development, mobile app development, custom CRM and software development, digital marketing, SEO, graphic design, branding and video production services.' },
+  { q: 'What industries does NNC specialise in?', a: 'NNC works with businesses across healthcare, real estate, e-commerce, education, finance, hospitality, logistics, events, fitness and manufacturing.' },
+  { q: 'What technologies does NNC use for website and mobile app development?', a: 'NNC uses React JS, Node JS, PostgreSQL and AWS for web and software development, along with React Native and Flutter for mobile application development.' },
+  { q: 'How can I join the NNC Digital team?', a: 'NNC has a permanent in-house team across development, design, marketing and production. Interested candidates can connect with the company regarding career opportunities via info@nakshatranamahacreations.com or our Careers page.' },
 ]
 
 function Ico({ d, size = 22, color = 'currentColor' }) {
@@ -209,12 +211,17 @@ export default function AboutContent() {
           <div className="row align-items-center g-5">
             <div className="col-lg-6">
               <div className="section-tag"><span className="tag-dot" />About Nakshatra Namaha Creations</div>
-              <h1 className="sec-h" style={{ marginBottom: 18 }}>
-                The team that builds<br /><span className="sky">digital India&apos;s</span> best business platforms.
+              <h1 className="sec-h" style={{ marginBottom: 14 }}>
+                About Nakshatra Namaha Creations<br /><span className="sky">A Digital Agency</span> in India
               </h1>
-              <p style={{ fontSize: 17, color: 'var(--ink3)', lineHeight: 1.72, maxWidth: 520, marginBottom: 36 }}>
-                Founded in <strong style={{ color: 'var(--ink2)' }}>Bengaluru in 2015</strong>, NNC is a full-stack digital agency with <strong style={{ color: 'var(--ink2)' }}>35+ in-house specialists</strong>, four city offices and <strong style={{ color: 'var(--ink2)' }}>565+ projects</strong> delivered for businesses across India and internationally.
+              <h2 style={{ fontSize: 'clamp(16px,2vw,20px)', fontWeight: 700, color: 'var(--ink2)', letterSpacing: '-.02em', lineHeight: 1.4, marginBottom: 18 }}>
+                The team that builds digital India&apos;s best business platforms.
+              </h2>
+              <p style={{ fontSize: 17, color: 'var(--ink3)', lineHeight: 1.72, maxWidth: 520, marginBottom: 20 }}>
+                Founded in <strong style={{ color: 'var(--ink2)' }}>Bengaluru in 2015</strong>, Nakshatra Namaha Creations is a full-service digital agency in India with <strong style={{ color: 'var(--ink2)' }}>35+ in-house specialists</strong>, four offices and <strong style={{ color: 'var(--ink2)' }}>565+ projects</strong> delivered across India and internationally.
               </p>
+              <p style={{ fontSize: 17, color: 'var(--ink3)', lineHeight: 1.72, maxWidth: 520, marginBottom: 36 }}>We offer website development, mobile app development, digital marketing, video production, custom CRM development, custom software and SEO services, delivering business-focused digital growth solutions with complete accountability and zero outsourcing.
+            </p>
               <div className="d-flex flex-wrap gap-3 mb-4">
                 <a href="#team" className="btn btn-sky fw-bold px-4 py-3 d-inline-flex align-items-center gap-2">Meet the team <Ico d="M5 12h14M12 5l7 7-7 7" size={15} color="#fff" /></a>
                 <a href="#founder" className="btn btn-outline-dark fw-semibold px-4 py-3 d-inline-flex align-items-center gap-2"><Ico d="M12 2a10 10 0 100 20 10 10 0 000-20zM12 8a3 3 0 100 6 3 3 0 000-6z" size={14} /> Founder&apos;s story</a>
@@ -282,7 +289,7 @@ export default function AboutContent() {
             <div className="col-lg-6">
               <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--sky)', marginBottom: 14 }}>The founder&apos;s story</div>
               <h2 style={{ fontSize: 'clamp(26px,3.2vw,44px)', fontWeight: 800, letterSpacing: '-.04em', lineHeight: 1.06, color: '#fff', marginBottom: 20 }}>
-                From a <span style={{ color: 'var(--sky)' }}>Bengaluru startup</span><br />to India&apos;s trusted<br />digital agency.
+                The Founder&apos;s Story — From a <span style={{ color: 'var(--sky)' }}>Bengaluru Startup</span> to India&apos;s Trusted Digital Agency
               </h2>
               <div style={{ borderLeft: '3px solid var(--sky)', padding: '20px 24px', background: 'rgba(33,150,243,.08)', borderRadius: '0 var(--r) var(--r) 0', marginBottom: 28 }}>
                 <p style={{ fontSize: 16, color: 'rgba(255,255,255,.75)', lineHeight: 1.75, marginBottom: 10 }}>
@@ -291,9 +298,9 @@ export default function AboutContent() {
                 <cite style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--sky)', fontStyle: 'normal' }}>Founder &amp; Managing Director, Nakshatra Namaha Creations</cite>
               </div>
               <div style={{ fontSize: 15, color: 'rgba(255,255,255,.5)', lineHeight: 1.78 }}>
-                <p style={{ marginBottom: 14 }}>In 2015, NNC was founded in Bengaluru with a single office, a small team and a clear conviction: every business deserves professional digital solutions built with care, accountability and real technical depth.</p>
-                <p style={{ marginBottom: 14 }}>What started as a website development practice grew into a full-stack digital agency as clients returned asking for mobile apps, CRM systems, marketing campaigns and video production.</p>
-                <p style={{ marginBottom: 0 }}>Today NNC operates from four cities with 35+ permanent team members and 565+ delivered projects. The founding principle has never changed.</p>
+                <p style={{ marginBottom: 14 }}>Founded in Bengaluru in 2015, NNC started with a single office, a small team and a clear belief: every business deserves professional digital solutions built with care, accountability and technical expertise.</p>
+                <p style={{ marginBottom: 14 }}>What began as a website development company gradually expanded into mobile app development, custom CRM software, digital marketing and video production as clients sought more digital services.</p>
+                <p style={{ marginBottom: 0 }}>Today, NNC operates across four cities with 35+ permanent specialists and 565+ completed projects, continuing the same commitment to quality and accountability.</p>
               </div>
             </div>
             <div className="col-lg-6">
@@ -320,7 +327,8 @@ export default function AboutContent() {
         <div style={{ maxWidth: 1220, margin: '0 auto', padding: '0 24px' }}>
           <div className="text-center mb-5 anim">
             <div className="section-tag" style={{ margin: '0 auto 12px' }}><span className="tag-dot" />What drives us</div>
-            <h2 className="sec-h">Our mission <span className="sky">&amp; vision</span></h2>
+            <h2 className="sec-h">Our Mission <span className="sky">&amp; Vision</span></h2>
+            <p className="sec-sub">Our mission and vision guide how we approach every digital project, build client relationships and deliver business solutions.</p>
           </div>
           <div className="row g-4">
             <div className="col-lg-6 anim">
@@ -360,7 +368,8 @@ export default function AboutContent() {
         <div style={{ maxWidth: 1220, margin: '0 auto', padding: '0 24px' }}>
           <div className="text-center mb-5 anim">
             <div className="section-tag" style={{ margin: '0 auto 12px' }}><span className="tag-dot" />Our journey</div>
-            <h2 className="sec-h">10 years of <span className="sky">building digital India.</span></h2>
+            <h2 className="sec-h">Our Journey - 10 Years of <span className="sky">Building Digital India</span></h2>
+            <p className="sec-sub">From a small Bengaluru startup to a full-service digital agency, NNC has grown through continuous development, new services and expanding client relationships.</p>
           </div>
           <div className="row g-4">
             {TIMELINE.map((t, i) => (
@@ -382,16 +391,18 @@ export default function AboutContent() {
         <div style={{ maxWidth: 1220, margin: '0 auto', padding: '0 24px' }}>
           <div className="text-center mb-5 anim">
             <div className="section-tag" style={{ margin: '0 auto 12px' }}><span className="tag-dot" />What we stand for</div>
-            <h2 className="sec-h">Six values that <span className="sky">guide every project</span></h2>
+            <h2 className="sec-h">Six Values That <span className="sky">Guide Every Project</span></h2>
+            <p className="sec-sub">Our company values influence how we develop websites, build software, manage creative projects and work with clients.</p>
           </div>
           <div className="row g-4">
             {VALUES.map((v, i) => (
               <div key={v.title} className="col-12 col-md-6 col-lg-4 anim" style={{ transitionDelay: `${i * .06}s` }}>
-                <div style={{ border: '1.5px solid var(--border)', borderRadius: 'var(--r)', padding: '32px 26px', background: '#fff', transition: 'all .2s', height: '100%' }}>
+                <div style={{ border: '1.5px solid var(--border)', borderRadius: 'var(--r)', padding: '32px 26px', background: '#fff', transition: 'all .2s', height: '100%', position: 'relative' }}>
+                  <div style={{ position: 'absolute', top: 20, right: 22, fontSize: 32, fontWeight: 800, color: 'var(--sky)', opacity: .18, letterSpacing: '-.04em', lineHeight: 1 }}>{v.num}</div>
                   <div style={{ width: 48, height: 48, borderRadius: 'var(--r)', background: 'var(--sky-pale)', border: '1.5px solid #BBDEFB', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: 18 }}>
                     <Ico d={v.icon} color="var(--sky)" />
                   </div>
-                  <h3 style={{ fontSize: 16, fontWeight: 700, color: 'var(--navy)', marginBottom: 8 }}>{v.title}</h3>
+                  <h3 style={{ fontSize: 16, fontWeight: 700, color: 'var(--navy)', marginBottom: 8 }}>{v.num}. {v.title}</h3>
                   <p style={{ fontSize: 13.5, color: 'var(--ink3)', lineHeight: 1.65, marginBottom: 0 }}>{v.body}</p>
                 </div>
               </div>
@@ -400,14 +411,22 @@ export default function AboutContent() {
         </div>
       </section>
 
-      {/* ── CULTURE BAND ── */}
+      {/* ── CULTURE BAND / WHAT MAKES US DIFFERENT ── */}
       <div style={{ background: 'var(--sky)' }}>
+        <div style={{ maxWidth: 1220, margin: '0 auto', padding: '48px 24px 24px' }}>
+          <h2 style={{ fontSize: 'clamp(22px,3vw,34px)', fontWeight: 800, color: '#fff', letterSpacing: '-.03em', lineHeight: 1.15, marginBottom: 10 }}>
+            What Makes NNC Digital Different?
+          </h2>
+          <p style={{ fontSize: 15, color: 'rgba(255,255,255,.8)', lineHeight: 1.65, maxWidth: 720, marginBottom: 0 }}>
+            Our strength comes from an experienced in-house team, physical office locations, modern development technologies and a proven project portfolio.
+          </p>
+        </div>
         <div className="row g-0">
           {[
-            { icon: 'M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100 8 4 4 0 000-8z', title: '35+ specialists in-house', body: 'Full-time developers, designers, marketers, animators all permanently employed.' },
-            { icon: 'M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2zM9 22V12h6v10', title: '4 offices walk in anytime', body: 'Bengaluru, Hyderabad, Mumbai and Mysuru. Physical offices mean real accountability.' },
-            { icon: 'M12 2L2 7l10 5 10-5-10-5M2 17l10 5 10-5M2 12l10 5 10-5', title: 'Modern tech stack', body: 'React JS, Node JS, PostgreSQL, AWS, React Native and Flutter.' },
-            { icon: 'M22 11.08V12a10 10 0 11-5.93-9.14M22 4L12 14.01l-3-3', title: '565+ projects delivered', body: 'Every single one is live, verifiable and owned by the client.' },
+            { icon: 'M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100 8 4 4 0 000-8z', title: '35+ In-house Specialists', body: 'Our full-time developers, designers, marketers and animators work together to deliver website development, mobile app development, digital marketing and creative projects.' },
+            { icon: 'M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2zM9 22V12h6v10', title: 'Four Offices Across India', body: 'With offices in Bengaluru, Hyderabad, Mumbai and Mysuru, clients can meet our teams in person and discuss their projects directly.' },
+            { icon: 'M12 2L2 7l10 5 10-5-10-5M2 17l10 5 10-5M2 12l10 5 10-5', title: 'Modern Technology Stack', body: 'Our development team works with React JS, Node JS, PostgreSQL, AWS, React Native and Flutter to build websites, mobile applications and business platforms.' },
+            { icon: 'M22 11.08V12a10 10 0 11-5.93-9.14M22 4L12 14.01l-3-3', title: '565+ Projects Delivered', body: 'Our portfolio includes 565+ completed digital projects across different business requirements, with project ownership retained by clients.' },
           ].map(c => (
             <div key={c.title} className="col-12 col-md-6 col-lg-3">
               <div style={{ padding: '32px 28px', borderRight: '1px solid rgba(255,255,255,.15)', height: '100%' }}>
@@ -508,8 +527,8 @@ export default function AboutContent() {
         <div style={{ maxWidth: 1220, margin: '0 auto', padding: '0 24px' }}>
           <div className="text-center mb-5 anim">
             <div className="section-tag" style={{ margin: '0 auto 12px' }}><span className="tag-dot" />Our offices</div>
-            <h2 className="sec-h">Four cities. <span className="sky">One team.</span></h2>
-            <p className="sec-sub">All four NNC offices are fully staffed and client-ready. Walk in anytime.</p>
+            <h2 className="sec-h">Our Offices - Four Cities, <span className="sky">One Team</span></h2>
+            <p className="sec-sub">NNC operates from four fully staffed offices across India, making it easier for clients to connect with our teams and discuss their digital projects.</p>
           </div>
           <div className="row g-4">
             {OFFICES.map((o, i) => {
@@ -535,7 +554,7 @@ export default function AboutContent() {
           <div className="row g-5">
             <div className="col-lg-7 anim">
               <div className="section-tag"><span className="tag-dot" />About NNC FAQ</div>
-              <h2 className="sec-h" style={{ marginBottom: 40 }}>Common questions <span style={{ color: 'var(--ink3)' }}>about our agency</span></h2>
+              <h2 className="sec-h" style={{ marginBottom: 40 }}>About Nakshatra Namaha Creations <span style={{ color: 'var(--ink3)' }}>Frequently Asked Questions</span></h2>
               <div style={{ borderTop: '1px solid var(--border)' }}>
                 {ABOUT_FAQS.map((f, i) => (
                   <div key={i} style={{ borderBottom: '1px solid var(--border)' }}>
@@ -553,8 +572,8 @@ export default function AboutContent() {
             <div className="col-lg-5 anim">
               <div style={{ background: 'var(--navy2)', borderRadius: 'var(--r)', padding: 36, boxShadow: 'var(--sh2)', position: 'sticky', top: 88 }}>
                 <div style={{ fontSize: 10, fontWeight: 700, color: 'var(--sky)', letterSpacing: '.14em', textTransform: 'uppercase', marginBottom: 9 }}>Get in touch</div>
-                <h3 style={{ fontSize: 22, fontWeight: 800, color: '#fff', letterSpacing: '-.03em', marginBottom: 8 }}>Ready to start your project?</h3>
-                <p style={{ fontSize: 13.5, color: 'rgba(255,255,255,.45)', lineHeight: 1.65, marginBottom: 24 }}>Now you know who we are. The next step is a 30-minute call no sales pressure, just an honest conversation.</p>
+                <h3 style={{ fontSize: 22, fontWeight: 800, color: '#fff', letterSpacing: '-.03em', marginBottom: 8 }}>Ready to Start Your Project? Get in Touch with NNC Digital</h3>
+                <p style={{ fontSize: 13.5, color: 'rgba(255,255,255,.45)', lineHeight: 1.65, marginBottom: 24 }}>Now that you know our team and approach, let&apos;s discuss your business requirements. Whether you need a website, mobile application, custom CRM, digital marketing or creative services, NNC is ready to help.</p>
                 <Link href="/contact-us" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 9, width: '100%', padding: 14, borderRadius: 'var(--r2)', background: 'var(--sky)', color: '#fff', fontSize: 14, fontWeight: 700, textDecoration: 'none' }}>
                   Start a conversation <Ico d="M5 12h14M12 5l7 7-7 7" size={15} color="#fff" />
                 </Link>
@@ -576,12 +595,20 @@ export default function AboutContent() {
         <div style={{ maxWidth: 1220, margin: '0 auto', padding: '0 24px' }}>
           <div className="row align-items-center g-5">
             <div className="col-lg-8">
-              <h2 className="cta-h">Ready to build something<br /><span className="sky">that actually converts?</span></h2>
-              <p className="cta-sub" style={{ marginTop: 10, maxWidth: 560 }}>565+ businesses trusted us. Same in-house team, direct communication, source code ownership.</p>
+              <h2 className="cta-h">Ready to Build Something<br /><span className="sky">That Actually Grows Your Business?</span></h2>
+              <p className="cta-sub" style={{ marginTop: 10, maxWidth: 620 }}>565+ projects delivered. 35+ in-house specialists. Four offices. One team committed to building digital solutions that support your business growth.</p>
+              <div className="d-flex flex-wrap gap-2 mt-4">
+                {['Free Consultation', 'PageSpeed 90+ Guaranteed', '100% Source Code Ownership', 'Fixed Price'].map(t => (
+                  <span key={t} style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(33,150,243,.12)', border: '1px solid rgba(33,150,243,.25)', padding: '6px 12px', borderRadius: 20, fontSize: 12, fontWeight: 600, color: 'var(--sky)' }}>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    {t}
+                  </span>
+                ))}
+              </div>
             </div>
             <div className="col-lg-4 d-flex flex-column align-items-lg-end gap-2">
               <Link href="/contact-us" style={{ display: 'inline-flex', alignItems: 'center', gap: 10, fontSize: 15, fontWeight: 700, color: 'var(--navy)', background: '#fff', padding: '16px 32px', borderRadius: 'var(--r2)', textDecoration: 'none', boxShadow: '0 2px 12px rgba(0,0,0,.15)' }}>
-                Get a free quote <Ico d="M5 12h14M12 5l7 7-7 7" size={15} color="var(--navy)" />
+                Get Free Quote <Ico d="M5 12h14M12 5l7 7-7 7" size={15} color="var(--navy)" />
               </Link>
               <a href={SITE.phoneHref} style={{ fontSize: 13, fontWeight: 600, color: 'rgba(255,255,255,.4)' }}>Call {SITE.phone}</a>
             </div>

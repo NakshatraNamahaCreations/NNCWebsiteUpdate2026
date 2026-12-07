@@ -5,18 +5,18 @@ import ServicePageContent from '@/components/ServicePageContent'
 import { SITE } from '@/data/siteData'
 
 export const metadata = {
-  title: 'Ecommerce Website Development Company in Mumbai | Shopping',
+  title: 'Ecommerce Website Development Company in Mumbai',
   description:
-    'Best ecommerce website development company in Mumbai offering high-converting, user-friendly online stores. NNC Digital builds scalable ecommerce solutions.',
+    'Custom ecommerce website development in Mumbai by NNC. Shopify, WooCommerce, Magento, B2B and D2C stores with secure payments and SEO-friendly design.',
   alternates: {
     canonical: `${SITE.url}/ecommerce-website-development-company-in-mumbai`,
   },
   keywords:
-    'ecommerce website development company mumbai, ecommerce development company in mumbai, ecommerce website design mumbai, online store development mumbai, shopify development company mumbai, woocommerce development mumbai, magento development company mumbai, ecommerce app development mumbai, b2b ecommerce development mumbai, d2c website development mumbai, custom ecommerce platform mumbai, marketplace development company mumbai',
+    'ecommerce website development mumbai, ecommerce website design mumbai, ecommerce development company mumbai, online store development mumbai, shopify development company mumbai, woocommerce development mumbai, magento development company mumbai, custom ecommerce website development, b2b ecommerce development mumbai, d2c ecommerce website development, ecommerce app development mumbai, marketplace development mumbai',
   openGraph: {
-    title: 'Ecommerce Website Development Company in Mumbai | Shopping',
+    title: 'Ecommerce Website Development Company in Mumbai',
     description:
-      'Best ecommerce website development company in Mumbai offering high-converting, user-friendly online stores. NNC Digital builds scalable ecommerce solutions.',
+      'Custom ecommerce website development in Mumbai by NNC. Shopify, WooCommerce, Magento, B2B and D2C stores with secure payments and SEO-friendly design.',
     url: `${SITE.url}/ecommerce-website-development-company-in-mumbai`,
     type: 'website',
     images: [
@@ -31,9 +31,9 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     site: '@nncbengaluru',
-    title: 'Ecommerce Website Development Company in Mumbai | Shopping',
+    title: 'Ecommerce Website Development Company in Mumbai',
     description:
-      'Best ecommerce website development company in Mumbai offering high-converting, user-friendly online stores. NNC Digital builds scalable ecommerce solutions.',
+      'Custom ecommerce website development in Mumbai by NNC. Shopify, WooCommerce, Magento, B2B and D2C stores with secure payments and SEO-friendly design.',
     images: [SITE.teamPhoto],
   },
 }
@@ -77,7 +77,7 @@ const schema = {
     'Marketplace Development',
   ],
   description:
-    'Custom ecommerce website design and development for Mumbai businesses — online store development, Shopify, WooCommerce, Magento, D2C, B2B ecommerce, marketplace and ecommerce app development. Razorpay & UPI built in. PageSpeed 90+ guaranteed.',
+    'Custom ecommerce website development in Mumbai by NNC. Shopify, WooCommerce, Magento, B2B and D2C stores with secure payments and SEO-friendly design.',
   url: `${SITE.url}/ecommerce-website-development-company-in-mumbai`,
   offers: {
     '@type': 'Offer',
@@ -114,66 +114,66 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Which is the best ecommerce website development company in Mumbai?',
+      name: 'Which is the best Ecommerce Website Development Company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated ecommerce development companies — 60+ online stores delivered, 4.9★ Google rating, branch office in Thane West. We build custom ecommerce websites on React JS and Next JS, not Shopify or WooCommerce templates. PageSpeed 90+ is contractually guaranteed.",
+        text: 'A reliable Ecommerce Website Development Company in Mumbai should provide custom website design, secure payment integration, responsive development, SEO-friendly architecture, and reliable technical support. Nakshatra Namaha Creations offers these services through its in-house development team, with a branch office in Thane West.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you offer Shopify development in Mumbai?',
+      name: 'Do you offer Shopify and WooCommerce development in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC offers Shopify development in Mumbai for brands that need a quick launch or prefer Shopify\'s ecosystem. We also build fully custom ecommerce platforms (React JS + Next JS) that eliminate monthly SaaS fees and give you 100% source code ownership. Our Mumbai team will advise the best fit for your budget and goals.',
+        text: 'Yes. We provide Shopify and WooCommerce website development services, including store setup, custom themes, product management, payment integration, plugin customisation, and ecommerce website maintenance.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Can you build a WooCommerce or Magento website in Mumbai?',
+      name: 'How much does ecommerce website development cost in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC builds WooCommerce development and Magento development solutions in Mumbai for businesses that prefer open-source platforms. We handle theme customisation, plugin development, performance optimisation and hosting setup. For high-traffic stores we typically recommend our custom ecommerce platform over Magento for long-term cost efficiency.',
+        text: 'Ecommerce website development costs depend on the platform, number of products, website design, payment gateway integration, inventory management, and custom features. We provide project-specific quotations based on your business requirements.',
       },
     },
     {
       '@type': 'Question',
-      name: 'What is the cost of online store development in Mumbai?',
+      name: 'Can you develop D2C websites and B2B ecommerce platforms in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Online store development in Mumbai at NNC starts from ₹45,000. Shopify stores start lower; custom ecommerce platforms, B2B portals and marketplace development are priced based on scope. All projects are fixed-price — no hourly billing, no surprise invoices. Visit our Thane West office for a free consultation.',
+        text: 'Yes. We build custom D2C ecommerce websites for consumer brands and B2B ecommerce platforms for manufacturers, wholesalers, and distributors. Our solutions can include bulk ordering, trade pricing, customer accounts, and secure payments.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you build D2C and B2B ecommerce websites in Mumbai?',
+      name: 'Do you provide ecommerce mobile app development for Mumbai businesses?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC builds D2C website development for direct-to-consumer brands and B2B ecommerce development for wholesale and bulk-order businesses across Mumbai, Thane and Navi Mumbai. Each platform is built with the exact workflows — pricing tiers, MOQ rules, credit terms — your business model requires.',
+        text: 'Yes. We develop custom ecommerce mobile applications for Android and iOS using React Native. Our ecommerce apps can include product catalogues, order tracking, push notifications, shopping carts, and payment gateway integration.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Can you build a marketplace or multi-vendor ecommerce platform in Mumbai?',
+      name: 'Can you build a multi-vendor ecommerce marketplace in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC is a marketplace development company with experience building multi-vendor platforms in Mumbai — individual seller dashboards, commission management, automated payouts and buyer review systems. We have built marketplaces for retail, fashion, electronics and services categories.',
+        text: 'Yes. We provide multi-vendor ecommerce marketplace development with seller dashboards, vendor registration, product management, commission tracking, order processing, and payment integration.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you develop ecommerce apps for Mumbai businesses?',
+      name: 'Will my ecommerce website be mobile-friendly and SEO-optimised?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC provides ecommerce app development in Mumbai for both iOS and Android using React Native. The app connects to the same backend as your website — shared inventory, orders and customer accounts. App Store and Play Store deployment is handled end-to-end by our in-house team.',
+        text: 'Yes. Our ecommerce website development services include mobile-responsive layouts, SEO-friendly URLs, optimised product pages, meta tags, relevant structured data, and fast-loading website architecture.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Do you have an office in Mumbai?',
+      name: 'Do you provide ecommerce website maintenance and technical support?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. NNC Digital has a branch office at Lodha Signet, Kolshet Road, Thane West, Mumbai – 400 607. You can visit us to discuss your ecommerce project, review wireframes and meet the team building your store.',
+        text: 'Yes. We offer ecommerce website maintenance, security updates, performance optimisation, bug fixes, and technical support based on the selected service agreement. Our team helps businesses maintain reliable online shopping platforms.',
       },
     },
   ],
@@ -181,114 +181,132 @@ const faqSchema = {
 
 const data = {
   badge: 'Ecommerce Development · Mumbai',
-  h1: 'Ecommerce Website Development',
+  h1: 'Ecommerce Website Development ',
   h1Accent: 'Company in Mumbai',
+  lead: 'Custom Ecommerce Websites Designed to Grow Your Online Business',
   tagline:
-    'Custom ecommerce website design & online store development in Mumbai — Shopify, WooCommerce, Magento, D2C, B2B, marketplace & ecommerce app development. Razorpay & UPI built in. PageSpeed 90+. Branch office in Thane West.',
+    'Nakshatra Namaha Creations is a trusted Ecommerce Website Development Company in Mumbai, offering custom ecommerce website development services to help businesses sell online and manage orders.',
   desc:
-    'NNC Digital is a full-service ecommerce development company in Mumbai building custom online stores, Shopify websites, WooCommerce platforms, Magento solutions, D2C brand stores, B2B ecommerce portals and multi-vendor marketplaces. Every project is delivered from our in-house team — zero outsourcing — with complete source code ownership, Razorpay & UPI payment integration, and a contractual PageSpeed 90+ guarantee. Our branch office in Thane West means Mumbai clients can meet the team in person.',
+    'As an experienced Ecommerce Website Development Company in Mumbai, we build SEO-friendly, mobile-responsive online stores using React JS, Next JS, Shopify, WooCommerce, and Magento, with secure payment gateway integration, inventory management, and fast checkout. Our scalable ecommerce solutions support D2C brands, retail stores, B2B ecommerce platforms, and multi-vendor marketplaces, backed by our in-house team and Thane West branch office.',
   stat1: '60+',
   stat1Label: 'Ecommerce Stores Delivered',
+  statsHeading: 'Trusted Ecommerce Website Development Experts in Mumbai',
+  trustPoints: [
+    'PageSpeed 90+ Guaranteed',
+    'Complete Source Code Ownership',
+    'Fixed Pricing',
+    'Zero Outsourcing',
+  ],
   serviceName: 'ecommerce website development in Mumbai',
-  h2Features: 'Complete Ecommerce Development Services in Mumbai',
+  h2Features: 'Complete Ecommerce Website Development Services in Mumbai',
+  featuresIntro:
+    'As a trusted Ecommerce Website Development Company in Mumbai, we provide end-to-end ecommerce web development services for startups, retailers, manufacturers, and enterprises. Our solutions include custom online store design, Shopify development, WooCommerce development, Magento integration, mobile commerce, and secure payment systems.',
   features: [
     {
-      h3: 'Custom Ecommerce Website Design Mumbai',
-      desc: 'Pixel-perfect ecommerce website design tailored for Mumbai brands — mobile-first layouts, fast-loading product pages, conversion-optimised checkout and brand-consistent UI across every screen size.',
+      h3: 'Custom Ecommerce Website Design in Mumbai',
+      desc: 'We create professional ecommerce website designs with mobile-responsive layouts, engaging product pages, intuitive navigation, and conversion-focused checkout experiences. Our custom ecommerce website design services help businesses build attractive online stores that reflect their brand identity.',
     },
     {
-      h3: 'Online Store Development Mumbai',
-      desc: 'End-to-end online store development — product catalogue, variant management, inventory sync, order processing, admin dashboard and customer portal — built on React JS and Next JS for maximum speed.',
+      h3: 'Online Store Development in Mumbai',
+      desc: 'Our online store development services include product catalogues, shopping carts, inventory management, order processing, customer accounts, and admin dashboards. Using React JS and Next JS, we build scalable ecommerce websites designed for smooth shopping and business management.',
     },
     {
-      h3: 'Shopify Development Company Mumbai',
-      desc: 'Shopify store setup, custom theme development, app integration (Shiprocket, Razorpay, WhatsApp) and Shopify Plus migrations for Mumbai businesses wanting a fast, reliable ecommerce launch.',
+      h3: 'Shopify Website Development in Mumbai',
+      desc: 'We provide Shopify ecommerce development services, including store setup, custom theme development, product management, payment gateway integration, and third-party app integrations. Our Shopify developers help businesses launch and manage professional online shopping websites.',
     },
     {
-      h3: 'WooCommerce Development Mumbai',
-      desc: 'WooCommerce development on WordPress — custom themes, plugin development, performance tuning and managed hosting. Ideal for content-rich stores and businesses already invested in the WordPress ecosystem.',
+      h3: 'WooCommerce Website Development in Mumbai',
+      desc: 'Our WooCommerce development services include custom WordPress ecommerce websites, theme customisation, plugin integration, payment gateway setup, and performance optimisation. We build flexible WooCommerce stores that simplify product management and online selling.',
     },
     {
-      h3: 'Magento Development Company Mumbai',
-      desc: 'Magento development for enterprise and large-catalogue stores — custom modules, multi-store setups, B2B features, ERP integration and Magento 2 migration for Mumbai retailers and distributors.',
+      h3: 'Magento Ecommerce Development in Mumbai',
+      desc: 'We deliver Magento ecommerce development services for businesses requiring advanced product management, multi-store functionality, B2B features, and ERP integration. Our Magento development solutions support large product catalogues and complex ecommerce operations.',
     },
     {
-      h3: 'Ecommerce App Development Mumbai',
-      desc: 'React Native ecommerce app development in Mumbai — iOS and Android apps connected to your web store backend. Shared inventory, push notifications, one-tap UPI checkout and full App Store / Play Store deployment.',
+      h3: 'Ecommerce Mobile App Development in Mumbai',
+      desc: 'We develop ecommerce mobile applications for Android and iOS using React Native. Our custom ecommerce app development services include product browsing, shopping carts, push notifications, order tracking, inventory synchronisation, and secure mobile payment integration.',
     },
     {
-      h3: 'B2B Ecommerce Development Mumbai',
-      desc: 'B2B ecommerce platforms with trade pricing, MOQ rules, credit-term management, GST invoicing, bulk order workflows and role-based dashboards — built for Mumbai wholesalers, distributors and manufacturers.',
+      h3: 'B2B Ecommerce Website Development in Mumbai',
+      desc: 'Our B2B ecommerce development solutions help wholesalers, manufacturers, and distributors manage bulk orders, customer-specific pricing, minimum order quantities, GST invoicing, and business accounts. We develop scalable B2B ecommerce portals that streamline online purchasing.',
     },
     {
-      h3: 'D2C Website Development Mumbai',
-      desc: 'D2C ecommerce websites for direct-to-consumer Mumbai brands — subscription models, loyalty programmes, referral systems, influencer discount codes and Razorpay/UPI checkout optimised for repeat buyers.',
+      h3: 'D2C Ecommerce Website Development in Mumbai',
+      desc: 'We build custom D2C ecommerce websites for brands selling directly to customers. Our solutions include product catalogues, subscription options, loyalty programmes, discount codes, referral systems, and secure checkout to support customer engagement and repeat purchases.',
     },
     {
-      h3: 'Marketplace Development Company Mumbai',
-      desc: 'Multi-vendor marketplace development — seller onboarding, individual dashboards, commission management, automated payouts and dispute resolution. Built for Mumbai-based retail, services and wholesale marketplaces.',
+      h3: 'Multi-Vendor Ecommerce Marketplace Development',
+      desc: 'Our multi-vendor marketplace development services help businesses manage multiple sellers through a single ecommerce platform. Features include seller registration, product management, vendor dashboards, commission tracking, order processing, and payment management.',
     },
   ],
-  h2Why: 'Why Choose NNC as Your Ecommerce Development Company in Mumbai?',
+  h2Why: 'Why Choose NNC as Your Ecommerce Website Development Company in Mumbai?',
   why: [
     {
       n: '01',
-      h3: 'Mumbai branch office — meet us in Thane West',
-      body: 'Unlike agencies that operate remotely, NNC has a branch office at Lodha Signet, Thane West, Mumbai. You can walk in, review your ecommerce design on screen and meet the developers building your store.',
+      h3: 'Mumbai Branch Office for Better Collaboration',
+      body: 'With our branch office in Thane West, Mumbai, businesses can connect directly with our development team for project discussions, design reviews, and website planning. We offer personalised ecommerce website development services with clear communication throughout the project.',
     },
     {
       n: '02',
-      h3: 'All platforms — custom, Shopify, WooCommerce, Magento',
-      body: 'Whether you need a fully custom ecommerce platform, a Shopify store, WooCommerce development or a Magento solution, NNC Mumbai has the in-house expertise to deliver on the platform that fits your business best.',
+      h3: 'Expertise Across Multiple Ecommerce Platforms',
+      body: 'We develop ecommerce websites using React JS, Next JS, Shopify, WooCommerce, and Magento. Whether you need a custom online store, a Shopify website, or an enterprise ecommerce platform, our developers recommend solutions based on your business goals.',
     },
     {
       n: '03',
-      h3: 'Razorpay, UPI & Indian payment methods built in',
-      body: 'Every ecommerce store NNC builds includes Razorpay, UPI, net banking, EMI and COD — configured and tested before launch. Critical for Mumbai consumers who expect seamless Indian payment options at checkout.',
+      h3: 'Secure Payment Gateway Integration',
+      body: 'Our ecommerce websites support Razorpay, UPI, net banking, cards, and eligible cash-on-delivery or EMI options. We focus on secure payment integration and convenient checkout experiences for Indian online shoppers.',
     },
     {
       n: '04',
-      h3: 'PageSpeed 90+ — written into the contract',
-      body: "Slow ecommerce sites lose Mumbai shoppers to competitors. NNC's PageSpeed 90+ guarantee is contractual — every product page, category page and checkout step loads fast on both mobile and desktop.",
+      h3: 'High-Performance Ecommerce Website Development',
+      body: 'We build fast-loading ecommerce websites with optimised product pages, responsive designs, and efficient code. Our PageSpeed 90+ contractual commitment supports performance-focused ecommerce development under agreed testing conditions.',
     },
     {
       n: '05',
-      h3: 'Fixed price — no surprise invoices',
-      body: 'Every ecommerce project is scoped and priced upfront — custom platform, Shopify, WooCommerce or Magento. No hourly billing. No extra charges for product imports, payment gateway setup or post-launch fixes.',
+      h3: 'Transparent Fixed-Price Ecommerce Development',
+      body: 'Our fixed-price ecommerce website development approach includes clearly defined project requirements, agreed functionality, and transparent pricing. Businesses can plan their ecommerce development investment with confidence.',
     },
     {
       n: '06',
-      h3: '60+ ecommerce stores — D2C, B2B and marketplace',
-      body: 'NNC has delivered 60+ ecommerce stores across retail, fashion, electronics, food and industrial categories — including D2C brands, B2B portals and multi-vendor marketplaces. 4.9★ on Google.',
+      h3: 'Experienced In-house Ecommerce Development Team',
+      body: 'With 35+ in-house professionals and 60+ ecommerce stores delivered, we understand the development requirements of online retailers, D2C brands, and B2B businesses. As an Ecommerce Website Development Company in Mumbai, we focus on scalable functionality, responsive design, and long-term website usability.',
     },
   ],
   techStack: ['React JS', 'Next JS', 'Node JS', 'MongoDB', 'Shopify', 'WooCommerce', 'Razorpay', 'Shiprocket'],
-  h2Tech: 'Ecommerce Technology Stack',
-  h2Faq: 'Ecommerce Development Mumbai — Frequently Asked Questions',
+  h2Tech: 'Modern Technology Stack for Ecommerce Website Development',
+  h2Faq: 'Ecommerce Website Development in Mumbai - Frequently Asked Questions',
   faqs: [
     {
-      q: 'Which is the best ecommerce website development company in Mumbai?',
-      a: "NNC Digital is among Mumbai's top-rated ecommerce development companies — 60+ online stores delivered, 4.9★ Google rating, branch office in Thane West. We handle everything from ecommerce website design and online store development to Shopify, WooCommerce, Magento, D2C, B2B and marketplace development.",
+      q: 'Which is the best Ecommerce Website Development Company in Mumbai?',
+      a: 'A reliable Ecommerce Website Development Company in Mumbai should provide custom website design, secure payment integration, responsive development, SEO-friendly architecture, and reliable technical support. Nakshatra Namaha Creations offers these services through its in-house development team, with a branch office in Thane West.',
     },
     {
-      q: 'Do you offer Shopify development and WooCommerce development in Mumbai?',
-      a: "Yes. NNC is a Shopify development company in Mumbai and also builds WooCommerce development solutions. For larger catalogues and enterprise needs we also offer Magento development. Our Mumbai team will recommend the right platform based on your products, budget and growth plans.",
+      q: 'Do you offer Shopify and WooCommerce development in Mumbai?',
+      a: 'Yes. We provide Shopify and WooCommerce website development services, including store setup, custom themes, product management, payment integration, plugin customisation, and ecommerce website maintenance.',
     },
     {
-      q: 'What does online store development in Mumbai cost?',
-      a: 'Online store development in Mumbai at NNC starts from ₹45,000 for a standard ecommerce website. Shopify stores can be delivered faster at a lower entry cost. Custom ecommerce platforms, B2B portals and marketplace development are quoted based on scope. All projects are fixed-price — no surprises.',
+      q: 'How much does ecommerce website development cost in Mumbai?',
+      a: 'Ecommerce website development costs depend on the platform, number of products, website design, payment gateway integration, inventory management, and custom features. We provide project-specific quotations based on your business requirements.',
     },
     {
-      q: 'Can you build a D2C website and B2B ecommerce platform in Mumbai?',
-      a: 'Yes. NNC builds D2C website development for direct-to-consumer brands and B2B ecommerce development for wholesale and bulk-order businesses. Both are custom-built with the exact pricing rules, order flows and dashboards your Mumbai business requires.',
+      q: 'Can you develop D2C websites and B2B ecommerce platforms in Mumbai?',
+      a: 'Yes. We build custom D2C ecommerce websites for consumer brands and B2B ecommerce platforms for manufacturers, wholesalers, and distributors. Our solutions can include bulk ordering, trade pricing, customer accounts, and secure payments.',
     },
     {
-      q: 'Do you build ecommerce apps for Mumbai businesses?',
-      a: 'Yes. NNC provides ecommerce app development in Mumbai for iOS and Android using React Native. The app shares the same backend as your website — inventory, orders, customer accounts — so you manage everything from one admin panel.',
+      q: 'Do you provide ecommerce mobile app development for Mumbai businesses?',
+      a: 'Yes. We develop custom ecommerce mobile applications for Android and iOS using React Native. Our ecommerce apps can include product catalogues, order tracking, push notifications, shopping carts, and payment gateway integration.',
     },
     {
-      q: 'Can you build a marketplace platform in Mumbai?',
-      a: 'Yes. As a marketplace development company, NNC has built multi-vendor platforms with seller onboarding, commission management and automated payouts. We have delivered marketplaces for retail, fashion, electronics and services businesses based in Mumbai.',
+      q: 'Can you build a multi-vendor ecommerce marketplace in Mumbai?',
+      a: 'Yes. We provide multi-vendor ecommerce marketplace development with seller dashboards, vendor registration, product management, commission tracking, order processing, and payment integration.',
+    },
+    {
+      q: 'Will my ecommerce website be mobile-friendly and SEO-optimised?',
+      a: 'Yes. Our ecommerce website development services include mobile-responsive layouts, SEO-friendly URLs, optimised product pages, meta tags, relevant structured data, and fast-loading website architecture.',
+    },
+    {
+      q: 'Do you provide ecommerce website maintenance and technical support?',
+      a: 'Yes. We offer ecommerce website maintenance, security updates, performance optimisation, bug fixes, and technical support based on the selected service agreement. Our team helps businesses maintain reliable online shopping platforms.',
     },
   ],
 }
