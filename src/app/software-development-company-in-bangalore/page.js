@@ -122,7 +122,7 @@ const faqSchema = {
       name: 'Which is the best software development company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated software development companies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build custom software, web applications, enterprise platforms and SaaS products for Bangalore businesses.",
+        text: "NNC Digital is among Bangalore's top-rated software development companies — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build custom software, web applications, enterprise platforms and SaaS products for Bangalore businesses.",
       },
     },
     {
@@ -184,7 +184,7 @@ const data = {
     'Best software development company in Bangalore — custom software development, web application development, enterprise software, SaaS development & IT software solutions. Fixed price. Source code yours.',
   desc:
     'NNC Digital is a full-service software development company in Bangalore building custom software, web applications, enterprise platforms and SaaS products for startups, SMEs and large enterprises. Every project is developed by our in-house Bangalore software team — requirement analysis, UI/UX design, backend development, QA testing and cloud deployment — with zero outsourcing, fixed-price contracts and complete source code ownership on delivery.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'software development in Bangalore',
   h2Features: 'Software Development Services in Bangalore',
@@ -255,7 +255,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built software for startups, healthcare companies, logistics businesses, SaaS founders and enterprises across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -265,7 +265,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best software development company in Bangalore?',
-      a: "NNC Digital is among Bangalore's top software development companies — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Custom software, web applications, SaaS and enterprise platforms — all in-house.",
+      a: "NNC Digital is among Bangalore's top software development companies — 2500+ projects, 4.9★ Google rating, headquartered in Whitefield. Custom software, web applications, SaaS and enterprise platforms — all in-house.",
     },
     {
       q: 'Do you build custom software in Bangalore?',

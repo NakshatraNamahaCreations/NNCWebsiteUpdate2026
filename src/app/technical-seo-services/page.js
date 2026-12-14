@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Technical SEO Services in Bangalore | NNC',
   description: 'Technical SEO Services in Bangalore for website audits, Core Web Vitals, schema markup, indexing, site speed and on-page SEO. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/technical-seo-services/` },
+  alternates: { canonical: `${SITE.url}/technical-seo-services` },
   keywords: 'technical seo services in bangalore, technical seo, technical seo audit, technical seo company in bangalore, on page seo services in bangalore, on page seo optimisation, website seo audit, core web vitals optimisation, website speed optimisation, schema markup implementation, structured data seo, website crawlability optimisation, google indexing issues, xml sitemap optimisation, internal linking optimisation, mobile seo optimisation, international seo services, duplicate content seo, keyword cannibalisation, react js seo, next js seo, ecommerce technical seo, seo performance reporting',
   openGraph: {
     title: 'Technical SEO Services in Bangalore | NNC',

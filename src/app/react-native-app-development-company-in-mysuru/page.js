@@ -121,7 +121,7 @@ const data = {
     { n: '02', h3: '35+ in-house developers — zero outsourcing', body: "Every React Native developer, designer and QA engineer is a permanent employee. No freelancers, no offshore contractors." },
     { n: '03', h3: 'One codebase — two platforms — 40% savings', body: "React Native delivers Android + iOS from a single JavaScript codebase. You pay for one development cycle. Maintenance costs halved." },
     { n: '04', h3: 'Shared stack with React web projects', body: "If your website runs on React JS or Next JS, your React Native app shares the same language, libraries and business logic. One unified tech stack." },
-    { n: '05', h3: 'Fixed price — no surprise invoices', body: "Scope, timeline and price agreed in writing before development begins. In 565+ projects, not one client has been invoiced more than agreed." },
+    { n: '05', h3: 'Fixed price — no surprise invoices', body: "Scope, timeline and price agreed in writing before development begins. In 2500+ projects, not one client has been invoiced more than agreed." },
     { n: '06', h3: 'Source code 100% yours on delivery', body: "Full JavaScript source code, API keys, Firebase credentials, Play Store and App Store access — everything handed over. No lock-in." },
   ],
   techStack: ['React Native', 'JavaScript', 'TypeScript', 'Firebase', 'Node JS', 'MongoDB', 'AWS', 'Redux'],

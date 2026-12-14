@@ -29,7 +29,7 @@ export default function Hero() {
               <Link href="/custom-crm-development" style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.3)' }}>CRM software</Link>,{' '}
               <Link href="/digital-marketing-agency-in-bangalore" style={{ color: 'inherit', textDecoration: 'underline', textDecorationColor: 'rgba(255,255,255,.3)' }}>digital marketing, SEO </Link> and creative services.
               <br /><br />
-              Our in-house team delivers corporate websites, e-commerce platforms and custom business software across Bengaluru, Mumbai, Mysuru and Hyderabad, with 565+ projects, fixed pricing and zero outsourcing.
+              Our in-house team delivers corporate websites, e-commerce platforms and custom business software across Bengaluru, Mumbai, Mysuru and Hyderabad, with 2500+ projects, fixed pricing and zero outsourcing.
             </p>
 
             <div className="hero-btns d-flex flex-wrap gap-3 mb-4">

@@ -179,7 +179,7 @@ const data = {
   tagline:
     'Responsive Website Development Bangalore services delivering fast, mobile-first and high-performing websites built for scalability, SEO and business growth for startups, SMEs and enterprises.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'responsive website development Bangalore',
@@ -259,7 +259,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Track Record',
-      body: 'We have delivered 565+ projects using Responsive Website Development Bangalore methodologies.',
+      body: 'We have delivered 2500+ projects using Responsive Website Development Bangalore methodologies.',
     },
   ],
 

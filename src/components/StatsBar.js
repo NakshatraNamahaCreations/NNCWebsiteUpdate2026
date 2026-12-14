@@ -17,7 +17,7 @@ export function StatsBar() {
         let s = 0
         const run = () => {
           s += 12
-          if (s >= 565) { cntEl.textContent = '565'; return }
+          if (s >= 2500) { cntEl.textContent = '2500'; return }
           cntEl.textContent = s
           requestAnimationFrame(run)
         }
@@ -61,7 +61,7 @@ export function ClientsBand() {
   const STATS_LIST = [
     { n: '100+', label: 'Clients Served',      color: '#2563EB', bg: '#EFF6FF', border: '#BFDBFE' },
     { n: '10+',  label: 'Industries',           color: '#059669', bg: '#ECFDF5', border: '#A7F3D0' },
-    { n: '565+', label: 'Projects Delivered',   color: '#7C3AED', bg: '#F5F3FF', border: '#DDD6FE' },
+    { n: '2500+', label: 'Projects Delivered',   color: '#7C3AED', bg: '#F5F3FF', border: '#DDD6FE' },
   ]
 
   return (

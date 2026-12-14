@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: '2D Animation Studio Hyderabad | Creative Animation Studio',
   description:
-    'NNC Digital, a 2D animation company in Hyderabad, creates explainer videos, character animations and reels. 565+ projects, 4.9★ Google. Call +91 99005 66466.',
+    'NNC Digital, a 2D animation company in Hyderabad, creates explainer videos, character animations and reels. 2500+ projects, 4.9★ Google. Call +91 99005 66466.',
   alternates: {
     canonical: `${SITE.url}/2d-animation-studio-hyderabad`,
   },
@@ -16,7 +16,7 @@ export const metadata = {
   openGraph: {
     title: '2D Animation Studio Hyderabad | Creative Animation Studio',
     description:
-      'NNC Digital, a 2D animation company in Hyderabad, creates explainer videos, character animations and reels. 565+ projects, 4.9★ Google. Call +91 99005 66466.',
+      'NNC Digital, a 2D animation company in Hyderabad, creates explainer videos, character animations and reels. 2500+ projects, 4.9★ Google. Call +91 99005 66466.',
     url: `${SITE.url}/2d-animation-studio-hyderabad`,
     type: 'website',
     images: [
@@ -33,7 +33,7 @@ export const metadata = {
     site: '@nncbengaluru',
     title: '2D Animation Studio Hyderabad | Creative Animation Studio',
     description:
-      'NNC Digital, a 2D animation company in Hyderabad, creates explainer videos, character animations and reels. 565+ projects, 4.9★ Google. Call +91 99005 66466.',
+      'NNC Digital, a 2D animation company in Hyderabad, creates explainer videos, character animations and reels. 2500+ projects, 4.9★ Google. Call +91 99005 66466.',
     images: [SITE.teamPhoto],
   },
 }
@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best 2D animation studio in Hyderabad?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Hyderabad's top-rated 2D animation studios — 565+ projects delivered, 4.9★ Google rating. Our in-house animators create engaging animated videos and creative animation solutions for branding and marketing.",
+        text: "NNC Digital is among Hyderabad's top-rated 2D animation studios — 2500+ projects delivered, 4.9★ Google rating. Our in-house animators create engaging animated videos and creative animation solutions for branding and marketing.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Creative 2D animation studio in Hyderabad — engaging animated videos, explainer videos, motion graphics and brand animation for marketing and business growth. In-house animators. Fixed price.',
   desc:
     "NNC Digital's 2D animation studio creates engaging animated videos and creative animation solutions for Hyderabad startups, tech companies, SMEs and enterprises. Our in-house animators deliver explainer videos, character animation, whiteboard animation and motion graphics — all scripted and produced in-house for branding and marketing with zero outsourcing and fixed-price packages.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: '2D animation in Hyderabad',
   h2Features: '2D Animation Services in Hyderabad',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has created animated videos for tech companies, startups, ecommerce brands and enterprises. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best 2D animation studio in Hyderabad?',
-      a: "NNC Digital — 565+ projects, 4.9★ Google rating. Engaging animated videos and creative animation solutions for branding and marketing in Hyderabad.",
+      a: "NNC Digital — 2500+ projects, 4.9★ Google rating. Engaging animated videos and creative animation solutions for branding and marketing in Hyderabad.",
     },
     {
       q: 'How much does 2D animation cost in Hyderabad?',

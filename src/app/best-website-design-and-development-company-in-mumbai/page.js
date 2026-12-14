@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best website design and development company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's best website design and development companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build high performance, modern and scalable websites with custom design and Next JS development.",
+        text: "NNC Digital is among Mumbai's best website design and development companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build high performance, modern and scalable websites with custom design and Next JS development.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Best website design and development company in Mumbai — high performance, modern and scalable websites built by an in-house team. Custom design, Next JS development, PageSpeed 90+. Office in Thane West. Fixed price.',
   desc:
     "NNC Digital is the best website design and development company in Mumbai — building high performance, modern and scalable websites for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Our in-house team handles everything from custom Figma UI design to Next JS development, backend APIs and cloud deployment — delivering websites that look exceptional, load fast and scale with your business growth.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'website design and development in Mumbai',
   h2Features: 'Website Design & Development Services in Mumbai',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built websites for startups, ecommerce brands, SaaS companies and enterprises across Mumbai. 4.9★ rated on Google — verified by real Mumbai clients.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best website design and development company in Mumbai?',
-      a: "NNC Digital — 565+ projects, 4.9★ Google rating, office in Thane West. High performance, modern and scalable websites with custom design and Next JS development.",
+      a: "NNC Digital — 2500+ projects, 4.9★ Google rating, office in Thane West. High performance, modern and scalable websites with custom design and Next JS development.",
     },
     {
       q: 'How much does website design and development cost in Mumbai?',

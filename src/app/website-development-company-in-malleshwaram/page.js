@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best website development company in Malleshwaram?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'NNC Digital is a top-rated website development company serving Malleshwaram, Bangalore — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build custom websites, corporate websites and React JS/Next JS web applications for Malleshwaram businesses.',
+        text: 'NNC Digital is a top-rated website development company serving Malleshwaram, Bangalore — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build custom websites, corporate websites and React JS/Next JS web applications for Malleshwaram businesses.',
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Best website development company in Malleshwaram — custom website development, corporate website design, business website design, React JS, Next JS and responsive website development. Fixed price.',
   desc:
     'NNC Digital is a full-service website development company serving Malleshwaram, Bangalore — building custom websites, corporate websites, React JS and Next JS web applications and responsive business websites for startups, SMEs and enterprises in Malleshwaram. Every website is built by our in-house Bangalore web development team with zero outsourcing, fixed-price projects and complete source code ownership.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'website development in Malleshwaram',
   h2Features: 'Website Development Services for Malleshwaram Businesses',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects — 4.9★ Google rating',
+      h3: '2500+ projects — 4.9★ Google rating',
       body: 'NNC has built websites for startups, ecommerce brands, corporates and enterprises across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best website development company in Malleshwaram?',
-      a: 'NNC Digital — 565+ projects, 4.9★ Google rating, Bangalore-based. Custom websites, React JS, Next JS — all built in-house for Malleshwaram businesses.',
+      a: 'NNC Digital — 2500+ projects, 4.9★ Google rating, Bangalore-based. Custom websites, React JS, Next JS — all built in-house for Malleshwaram businesses.',
     },
     {
       q: 'Do you build custom websites for Malleshwaram businesses?',

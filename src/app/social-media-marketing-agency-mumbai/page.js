@@ -107,7 +107,7 @@ const faqSchema = {
       name: 'Which is the best social media marketing agency in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated social media marketing agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We manage Instagram, Facebook, Meta Ads, LinkedIn and YouTube for Mumbai businesses with transparent monthly reporting.",
+        text: "NNC Digital is among Mumbai's top-rated social media marketing agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We manage Instagram, Facebook, Meta Ads, LinkedIn and YouTube for Mumbai businesses with transparent monthly reporting.",
       },
     },
     {
@@ -169,7 +169,7 @@ const data = {
     'Full-service social media marketing agency in Mumbai — Instagram marketing, Facebook Ads, Meta Ads, LinkedIn marketing agency, social media management & social media services. Office in Thane West.',
   desc:
     'NNC Digital is a dedicated social media marketing agency in Mumbai managing Instagram, Facebook, Meta Ads, LinkedIn and YouTube for businesses across Mumbai, Thane and Navi Mumbai. From organic social media management and content creation to paid Facebook Ads, Meta Ads and LinkedIn campaigns — every account is handled by in-house social media specialists with transparent monthly reporting on real outcomes: reach, engagement, leads and conversions.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'social media marketing in Mumbai',
   h2Features: 'Social Media Marketing Services in Mumbai',
@@ -240,7 +240,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered social media marketing for ecommerce, real estate, healthcare, education and B2B businesses across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -250,7 +250,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best social media marketing agency in Mumbai?',
-      a: "NNC Digital is among Mumbai's top social media marketing agencies — 565+ projects, 4.9★ Google rating, office in Thane West. Instagram marketing, Facebook Ads, Meta Ads, LinkedIn and social media management — all in-house.",
+      a: "NNC Digital is among Mumbai's top social media marketing agencies — 2500+ projects, 4.9★ Google rating, office in Thane West. Instagram marketing, Facebook Ads, Meta Ads, LinkedIn and social media management — all in-house.",
     },
     {
       q: 'Do you manage Instagram marketing in Mumbai?',

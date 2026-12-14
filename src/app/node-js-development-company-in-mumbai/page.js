@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best Node JS development company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated Node JS development companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build scalable backend systems, high performance REST APIs and web applications for Mumbai businesses.",
+        text: "NNC Digital is among Mumbai's top-rated Node JS development companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build scalable backend systems, high performance REST APIs and web applications for Mumbai businesses.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Node JS development company in Mumbai — scalable backend systems, high performance REST APIs, web applications and microservices. Fixed price. Branch office in Thane West.',
   desc:
     'NNC Digital is a Node JS development company in Mumbai building scalable backend systems, high performance REST APIs and web applications for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Every Node JS project is developed by our in-house backend engineers — API development, database architecture, cloud deployment and microservices — with zero outsourcing, fixed-price contracts and complete source code ownership on delivery.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'Node JS development in Mumbai',
   h2Features: 'Node JS Development Services in Mumbai',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built backend systems for startups, SaaS companies, ecommerce platforms and enterprises across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best Node JS development company in Mumbai?',
-      a: "NNC Digital is among Mumbai's top Node JS development companies — 565+ projects, 4.9★ Google rating, branch office in Thane West. Scalable backend systems, REST APIs and web applications — all in-house.",
+      a: "NNC Digital is among Mumbai's top Node JS development companies — 2500+ projects, 4.9★ Google rating, branch office in Thane West. Scalable backend systems, REST APIs and web applications — all in-house.",
     },
     {
       q: 'Do you build REST APIs with Node JS in Mumbai?',

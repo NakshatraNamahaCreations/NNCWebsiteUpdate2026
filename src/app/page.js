@@ -33,7 +33,7 @@ const organizationSchema = {
     height: 100,
   },
   image: 'https://nakshatranamahacreations.com/images/og-banner.jpg',
-  description: 'Full-stack digital agency delivering website development, mobile app development, CRM software, digital marketing, 2D animation, corporate video and branding. 10+ years, 565+ projects, 35+ in-house team, 4 offices in Bangalore, Mumbai, Mysuru and Hyderabad.',
+  description: 'Full-stack digital agency delivering website development, mobile app development, CRM software, digital marketing, 2D animation, corporate video and branding. 10+ years, 2500+ projects, 35+ in-house team, 4 offices in Bangalore, Mumbai, Mysuru and Hyderabad.',
   foundingDate: '2015-03-07',
   founder: {
     '@type': 'Person',
@@ -115,7 +115,7 @@ const organizationSchema = {
     ],
   },
   aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.9', reviewCount: '106', bestRating: '5', worstRating: '1' },
-  award: ['10+ years of digital agency operations', '565+ projects delivered', '4.9 star Google rating across offices'],
+  award: ['10+ years of digital agency operations', '2500+ projects delivered', '4.9 star Google rating across offices'],
   sameAs: [
     'https://www.linkedin.com/in/harish-kashyap-65035678',
     'https://www.instagram.com/nnc.digitalbengaluru',

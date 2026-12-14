@@ -131,7 +131,7 @@ const faqSchema = {
       name: 'Why choose NNC for SEO services in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated SEO agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house SEO specialists deliver data driven strategies that improve rankings, grow organic traffic and generate qualified leads for Mumbai businesses.",
+        text: "NNC Digital is among Mumbai's top-rated SEO agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house SEO specialists deliver data driven strategies that improve rankings, grow organic traffic and generate qualified leads for Mumbai businesses.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Data driven SEO services in Mumbai — improve rankings, grow organic traffic and generate qualified leads. Technical SEO, on-page, local SEO and link building. Office in Thane West. Fixed fee.',
   desc:
     "NNC Digital's SEO services in Mumbai deliver data driven strategies that improve search rankings, grow organic traffic and generate qualified leads for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Our in-house SEO specialists handle technical SEO, on-page optimisation, content strategy, local SEO and link building — a complete organic growth engine with monthly reporting, full transparency and zero outsourcing.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'SEO services in Mumbai',
   h2Features: 'SEO Services We Offer in Mumbai',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered SEO campaigns for startups, ecommerce brands, B2B companies and enterprises across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],

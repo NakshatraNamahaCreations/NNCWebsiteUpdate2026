@@ -62,7 +62,7 @@ export const OFFICES = [
 ]
 
 export const STATS = [
-  { n: '565+', label: 'Projects Delivered', countVal: 565 },
+  { n: '2500+', label: 'Projects Delivered', countVal: 565 },
   { n: '8+',   label: 'Years in Business' },
   { n: '35+',  label: 'In-house Specialists' },
   { n: '4.9★', label: 'Google Rating · 87 Reviews' },
@@ -214,7 +214,7 @@ export const WHY_NNC = [
   {
     num: '03',
     title: 'Fixed price agreed before work starts zero surprises',
-    body: 'Every website and software development project has a fixed price agreed before work begins. Across 565+ projects, clients have not been invoiced more than the agreed cost.',
+    body: 'Every website and software development project has a fixed price agreed before work begins. Across 2500+ projects, clients have not been invoiced more than the agreed cost.',
     proof: '50% at kickoff Â· 50% before delivery',
   },
   {
@@ -225,8 +225,8 @@ export const WHY_NNC = [
   },
   {
     num: '05',
-    title: '565+ Delivered Projects - A Verifiable Track Record',
-    body: 'With 565+ delivered projects and 87 public Google reviews, Nakshatra Namaha Creations has a verifiable track record. Explore our website development, mobile application and digital solutions portfolio.',
+    title: '2500+ Delivered Projects - A Verifiable Track Record',
+    body: 'With 2500+ delivered projects and 87 public Google reviews, Nakshatra Namaha Creations has a verifiable track record. Explore our website development, mobile application and digital solutions portfolio.',
     proof: 'Verifiable on Google Â· Since 2015',
   },
   {

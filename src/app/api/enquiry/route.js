@@ -174,7 +174,7 @@ function thankYouEmail(name, service) {
         <table style="width:100%;text-align:center;">
           <tr>
             <td style="padding:8px;">
-              <div style="font-size:22px;font-weight:800;color:#0B1F4B;letter-spacing:-.03em;">565+</div>
+              <div style="font-size:22px;font-weight:800;color:#0B1F4B;letter-spacing:-.03em;">2500+</div>
               <div style="font-size:11px;color:#94a3b8;">Projects</div>
             </td>
             <td style="padding:8px;">

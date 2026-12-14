@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Product Ad Shoot Services in Bangalore | NNC',
   description: 'Product Ad Shoot Services in Bangalore for commercials, ecommerce photography, product videos, Reels and professional editing. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/product-ad-shoots/` },
+  alternates: { canonical: `${SITE.url}/product-ad-shoots` },
   keywords: 'product ad shoot services in bangalore, product ad shoots, product video production, product photography services, commercial video production, ad film production, product advertisement video, product video shooting, professional product photography, ecommerce product photography, ecommerce product videos, d2c product video production, tv commercial production, product styling and set design, product videography services, product cinematography, product close-up photography, product video editing, product video advertising, social media product videos, instagram product reels, multilingual ad film production, product shoot cost in bangalore',
   openGraph: {
     title: 'Product Ad Shoot Services in Bangalore | NNC',

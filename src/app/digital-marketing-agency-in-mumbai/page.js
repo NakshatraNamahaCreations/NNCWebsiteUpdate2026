@@ -113,7 +113,7 @@ const faqSchema = {
       name: 'Which is the best digital marketing agency in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated digital marketing agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide SEO, Google Ads, Meta Ads, social media marketing and performance marketing with transparent weekly reporting.",
+        text: "NNC Digital is among Mumbai's top-rated digital marketing agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide SEO, Google Ads, Meta Ads, social media marketing and performance marketing with transparent weekly reporting.",
       },
     },
     {
@@ -175,7 +175,7 @@ const data = {
     'Full-service digital marketing agency in Mumbai — SEO, Google Ads, Meta Ads, social media marketing, performance marketing and lead generation. Transparent reporting. Office in Thane West.',
   desc:
     'NNC Digital is a full-service digital marketing agency in Mumbai providing SEO services, Google Ads management, Meta Ads (Facebook & Instagram), LinkedIn marketing, social media management and performance marketing for businesses across Mumbai, Thane and Navi Mumbai. Every campaign is managed by in-house digital marketing experts — not freelancers — with transparent weekly reporting on real business outcomes: leads, calls and revenue, not just vanity metrics.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'digital marketing in Mumbai',
   h2Features: 'Digital Marketing Services in Mumbai',
@@ -246,8 +246,8 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
-      body: 'NNC has delivered digital marketing for 565+ clients across ecommerce, real estate, healthcare, education and B2B in Mumbai. 4.9★ rated on Google with verifiable client reviews.',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
+      body: 'NNC has delivered digital marketing for 2500+ clients across ecommerce, real estate, healthcare, education and B2B in Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
   techStack: ['Google Ads', 'Meta Ads', 'SEMrush', 'Ahrefs', 'Google Analytics 4', 'Search Console', 'Meta Business Suite', 'LinkedIn Ads'],
@@ -256,7 +256,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best digital marketing agency in Mumbai?',
-      a: "NNC Digital is among Mumbai's top digital marketing agencies — 565+ projects, 4.9★ Google rating, branch office in Thane West. Full-service: SEO, Google Ads, Meta Ads, social media and performance marketing.",
+      a: "NNC Digital is among Mumbai's top digital marketing agencies — 2500+ projects, 4.9★ Google rating, branch office in Thane West. Full-service: SEO, Google Ads, Meta Ads, social media and performance marketing.",
     },
     {
       q: 'Do you provide SEO services in Mumbai?',

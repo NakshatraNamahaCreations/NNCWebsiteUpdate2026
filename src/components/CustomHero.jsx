@@ -219,7 +219,7 @@ export default function CustomHero({ title, accent, description }) {
               flexWrap: 'wrap',
             }}>
               {[
-                { icon: <FiTrendingUp />, label: '565+ Projects' },
+                { icon: <FiTrendingUp />, label: '2500+ Projects' },
                 { icon: <MdOutlineWorkspacePremium />, label: '4.9★ Rating' },
                 { icon: <FaCheckCircle />, label: '8+ Years Experience' },
               ].map((item, i) => (

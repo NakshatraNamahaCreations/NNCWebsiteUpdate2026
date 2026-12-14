@@ -131,7 +131,7 @@ const faqSchema = {
       name: 'Why choose NNC for paid marketing services in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated digital marketing agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our paid marketing team is Google Ads and Meta certified, focused on ROI driven campaigns that generate qualified leads and revenue, not just clicks.",
+        text: "NNC Digital is among Mumbai's top-rated digital marketing agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our paid marketing team is Google Ads and Meta certified, focused on ROI driven campaigns that generate qualified leads and revenue, not just clicks.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'ROI driven paid marketing services in Mumbai — high converting Google Ads, Meta Ads, PPC and performance marketing campaigns for business growth. Certified team. Office in Thane West. Fixed fee.',
   desc:
     "NNC Digital delivers paid marketing services in Mumbai that drive qualified leads, high converting traffic and measurable ROI for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Our in-house certified paid media team manages Google Ads, Meta Ads, LinkedIn Ads and remarketing campaigns — ROI driven PPC, performance marketing and full funnel ad strategies with complete conversion tracking, monthly reporting and zero outsourcing.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'paid marketing services in Mumbai',
   h2Features: 'Paid Marketing Services We Offer in Mumbai',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered paid marketing campaigns for startups, ecommerce brands, real estate companies and B2B enterprises across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],

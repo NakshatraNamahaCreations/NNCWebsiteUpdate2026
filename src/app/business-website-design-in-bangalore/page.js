@@ -203,7 +203,7 @@ const data = {
   tagline:
     'Business Website Design in Bangalore focused on creating high-converting, modern and responsive websites for startups, SMEs and enterprises. Our Business Website Design in Bangalore ensures strong digital presence and growth.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'website design in Bangalore',
@@ -283,7 +283,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven experience',
-      body: '565+ successful projects delivered across industries.',
+      body: '2500+ successful projects delivered across industries.',
     },
   ],
 

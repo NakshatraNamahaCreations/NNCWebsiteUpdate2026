@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'ERP Software Development Company in Bangalore',
   description: 'ERP Software Development Company in Bangalore offering custom ERP, inventory management, GST billing, warehouse and manufacturing solutions. Get a quote.',
-  alternates: { canonical: `${SITE.url}/erp-inventory-systems/` },
+  alternates: { canonical: `${SITE.url}/erp-inventory-systems` },
   keywords: 'erp software development company in bangalore, erp software development, custom erp development, erp development services, erp software development services, custom erp software development, inventory management software, erp inventory management system, warehouse management software, purchase management software, vendor management software, gst billing software, accounting and inventory software, manufacturing erp software, barcode inventory management, erp integration services, erp software for manufacturing, erp software for retail, erp software development cost in bangalore',
   openGraph: {
     title: 'ERP Software Development Company in Bangalore',

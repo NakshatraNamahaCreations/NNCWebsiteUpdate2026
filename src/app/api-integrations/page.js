@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'API Integration Services in Bangalore | NNC',
   description: 'API Integration Services in Bangalore for payment gateways, CRM, ERP, WhatsApp and shipping. Secure REST APIs, webhooks and custom integrations.',
-  alternates: { canonical: `${SITE.url}/api-integrations/` },
+  alternates: { canonical: `${SITE.url}/api-integrations` },
   keywords: 'api integration services in bangalore, api integration, api integration services, api development services, third party api integration, rest api integration, graphql api integration, payment gateway integration, crm api integration, erp api integration, shipping api integration, whatsapp api integration, gst api integration, webhook integration, oauth api integration, api testing and monitoring, custom api development, api integration company in bangalore',
   openGraph: {
     title: 'API Integration Services in Bangalore | NNC',

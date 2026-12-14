@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Instagram Reels Production Company in Bangalore',
   description: 'Instagram Reels Production Company in Bangalore offering reel editing, motion graphics, shoot support, YouTube Shorts and monthly video packages.',
-  alternates: { canonical: `${SITE.url}/social-media-reels/` },
+  alternates: { canonical: `${SITE.url}/social-media-reels` },
   keywords: 'instagram reels production company in bangalore, instagram reels production, instagram reels editing services, instagram reels video production, reels video editing, social media video production, short form video production, professional reel editing, instagram reels marketing, youtube shorts video production, linkedin video production, motion graphics services, motion graphics video production, reel script writing, instagram reel shoot services, video captioning services, social media video editing, trending audio for reels, social media content calendar, monthly reels production, corporate reels production, product reels production, instagram reels production cost in bangalore',
   openGraph: {
     title: 'Instagram Reels Production Company in Bangalore',

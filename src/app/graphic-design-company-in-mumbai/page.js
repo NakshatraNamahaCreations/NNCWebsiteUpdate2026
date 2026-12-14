@@ -124,7 +124,7 @@ const faqSchema = {
       name: 'Which is the best graphic design company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated graphic design companies and branding agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide logo design, brand identity, UI UX design, packaging design, brochure design and full creative agency services.",
+        text: "NNC Digital is among Mumbai's top-rated graphic design companies and branding agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide logo design, brand identity, UI UX design, packaging design, brochure design and full creative agency services.",
       },
     },
     {
@@ -186,7 +186,7 @@ const data = {
     'Full-service graphic design company and branding agency in Mumbai — logo design, brand identity design, UI UX design, packaging design, brochure design and creative agency services. Office in Thane West. Fixed price.',
   desc:
     'NNC Digital is a full-service graphic design company and creative agency in Mumbai delivering logo design, brand identity systems, UI UX design, packaging design, brochure design and complete brand identity agency services for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Every design is created by our in-house creative team — zero outsourcing — with a process built around your brand strategy, target audience and business goals.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'graphic design in Mumbai',
   h2Features: 'Graphic Design & Branding Services in Mumbai',
@@ -257,8 +257,8 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
-      body: 'NNC has delivered graphic design and branding for 565+ clients across startups, ecommerce, healthcare, real estate and enterprise in Mumbai. 4.9★ rated on Google.',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
+      body: 'NNC has delivered graphic design and branding for 2500+ clients across startups, ecommerce, healthcare, real estate and enterprise in Mumbai. 4.9★ rated on Google.',
     },
   ],
   techStack: ['Figma', 'Adobe Illustrator', 'Adobe Photoshop', 'Adobe InDesign', 'After Effects', 'Canva Pro', 'Framer', 'Zeplin'],
@@ -267,7 +267,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best graphic design company in Mumbai?',
-      a: "NNC Digital is among Mumbai's top graphic design and branding agencies — 565+ projects, 4.9★ Google rating, office in Thane West. Logo design, brand identity, UI UX, packaging and brochure design — all in-house.",
+      a: "NNC Digital is among Mumbai's top graphic design and branding agencies — 2500+ projects, 4.9★ Google rating, office in Thane West. Logo design, brand identity, UI UX, packaging and brochure design — all in-house.",
     },
     {
       q: 'How much does logo design and branding cost in Mumbai?',

@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Brand Guidelines Design Services in Bangalore',
   description: 'Brand Guidelines Design Services in Bangalore for brand books, logo usage, typography, colour systems and Figma design systems. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/brand-guidelines-systems/` },
+  alternates: { canonical: `${SITE.url}/brand-guidelines-systems` },
   keywords: 'brand guidelines design services in bangalore, brand guidelines design, brand guidelines services, brand identity guidelines, brand style guide design, brand book design, brand identity design, corporate branding services, branding agency in bangalore, visual identity design, brand strategy services, brand positioning services, logo usage guidelines, brand colour palette, typography guidelines, brand voice and tone guidelines, brand design system, figma design system, ui design system, design system development, design tokens, brand asset management, brand consistency, corporate identity design, brand governance, brand guidelines design cost in bangalore',
   openGraph: {
     title: 'Brand Guidelines Design Services in Bangalore',

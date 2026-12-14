@@ -15,7 +15,7 @@ export const metadata = {
 const PERKS = [
   { ico: '🏢', title: 'In-office culture', desc: 'A real team. Real collaboration. Not a remote gig.' },
   { ico: '📈', title: 'Fast growth', desc: 'We promote from within. Multiple team leads started as developers.' },
-  { ico: '🛠️', title: 'Real projects', desc: '565+ live products. You build things that actually reach users.' },
+  { ico: '🛠️', title: 'Real projects', desc: '2500+ live products. You build things that actually reach users.' },
   { ico: '💡', title: 'Skill development', desc: 'Training budget, tech sessions, certifications supported.' },
   { ico: '🤝', title: 'Honest culture', desc: 'Transparent feedback, no politics. We say what we mean.' },
   { ico: '📍', title: '4 offices', desc: 'Bengaluru, Mumbai, Mysuru and Hyderabad.' },

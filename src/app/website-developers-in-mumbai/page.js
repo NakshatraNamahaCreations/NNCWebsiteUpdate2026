@@ -154,7 +154,7 @@ const faqSchema = {
       name: 'Where can I find the best website developers in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital has among Mumbai's best website developers — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house developers build fast and scalable websites with modern development solutions tailored to your business needs.",
+        text: "NNC Digital has among Mumbai's best website developers — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house developers build fast and scalable websites with modern development solutions tailored to your business needs.",
       },
     },
     {
@@ -216,7 +216,7 @@ const data = {
     'Expert website developers in Mumbai — fast, scalable and high performance websites with modern development solutions tailored to your business. Next JS, React, Node JS. Office in Thane West. Fixed price.',
   desc:
     "NNC Digital's website developers in Mumbai build fast, scalable and high performance websites for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Our in-house development team delivers modern solutions using Next JS, React JS and Node JS — custom business websites, web applications, ecommerce platforms and full stack solutions with PageSpeed 90+, zero outsourcing and complete source code ownership on delivery.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'website development in Mumbai',
   h2Features: 'What Our Website Developers Build in Mumbai',
@@ -287,7 +287,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built websites for startups, SMEs, ecommerce brands and enterprises across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -297,7 +297,7 @@ const data = {
   faqs: [
     {
       q: 'Where can I find the best website developers in Mumbai?',
-      a: "NNC Digital has among Mumbai's best website developers — 565+ projects, 4.9★ Google rating, office in Thane West. Fast, scalable and high performance websites with modern solutions.",
+      a: "NNC Digital has among Mumbai's best website developers — 2500+ projects, 4.9★ Google rating, office in Thane West. Fast, scalable and high performance websites with modern solutions.",
     },
     {
       q: 'How much does it cost to hire website developers in Mumbai?',

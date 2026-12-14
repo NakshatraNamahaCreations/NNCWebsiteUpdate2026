@@ -201,7 +201,7 @@ const data = {
   tagline:
     'Next JS Development Company in Bangalore delivering fast, scalable and high-performance web applications for startups, SMEs and enterprises. As a trusted Next JS Development Company in Bangalore, we focus on modern architecture and performance.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'next js development in Bangalore',
@@ -281,7 +281,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven experience',
-      body: 'Our Next JS Development Company in Bangalore has delivered 565+ successful projects.',
+      body: 'Our Next JS Development Company in Bangalore has delivered 2500+ successful projects.',
     },
   ],
 

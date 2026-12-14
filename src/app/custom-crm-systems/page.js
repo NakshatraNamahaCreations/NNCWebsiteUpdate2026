@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Custom CRM Development Company in Bangalore',
   description: 'Custom CRM Development Company in Bangalore offering tailored CRM software, lead management, sales automation, WhatsApp integration and fixed pricing.',
-  alternates: { canonical: `${SITE.url}/custom-crm-systems/` },
+  alternates: { canonical: `${SITE.url}/custom-crm-systems` },
   keywords: 'custom crm development company in bangalore, custom crm development, custom crm development services, crm software development, custom crm software, crm development company, crm development services in bangalore, lead management software, sales pipeline management software, customer relationship management software, crm integration services, crm software development company in bangalore, crm mobile app development, crm dashboard development, crm migration services, enterprise crm development',
   openGraph: {
     title: 'Custom CRM Development Company in Bangalore',

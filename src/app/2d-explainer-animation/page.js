@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: '2D Explainer Video Company in Bangalore | NNC',
   description: '2D Explainer Video Company in Bangalore offering custom animation, product explainers, SaaS demos, scriptwriting, voiceovers and motion graphics.',
-  alternates: { canonical: `${SITE.url}/2d-explainer-animation/` },
+  alternates: { canonical: `${SITE.url}/2d-explainer-animation` },
   keywords: '2d explainer video company in bangalore, 2d explainer video production, 2d animation services in bangalore, 2d animation studio in bangalore, explainer video production company, animated explainer video services, corporate explainer videos, product explainer videos, saas explainer video production, app explainer videos, 2d character animation, animation video production, motion graphics animation, 2d animation video production, explainer video scriptwriting, video storyboarding services, professional voiceover services, animated marketing videos, multilingual explainer videos, social media animation videos, 2d explainer video cost in bangalore',
   openGraph: {
     title: '2D Explainer Video Company in Bangalore | NNC',

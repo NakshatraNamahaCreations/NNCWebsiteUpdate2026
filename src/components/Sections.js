@@ -143,7 +143,7 @@ export function Testimonials() {
               <div className="gb-lbl">Google Business Profile · Bengaluru</div>
             </div>
           </div>
-          {[{ n: '87', l: 'Verified Reviews' }, { n: '565+', l: 'Projects Delivered' }, { n: '8+', l: 'Years Operating' }, { n: '4', l: 'Physical Offices' }].map((s, i) => (
+          {[{ n: '87', l: 'Verified Reviews' }, { n: '2500+', l: 'Projects Delivered' }, { n: '8+', l: 'Years Operating' }, { n: '4', l: 'Physical Offices' }].map((s, i) => (
             <div key={i} className="gb-stat">
               <div className="gb-sn">{s.n}</div>
               <div className="gb-sl">{s.l}</div>
@@ -1646,7 +1646,7 @@ export function Footer() {
               <span className="ft-brand">{SITE.name}</span>
             </div>
             <p className="ft-desc">
-              Full-stack digital agency in Bangalore. Website development, mobile apps, CRM software, digital marketing, 2D animation &amp; corporate video production. 565+ projects since 2015.
+              Full-stack digital agency in Bangalore. Website development, mobile apps, CRM software, digital marketing, 2D animation &amp; corporate video production. 2500+ projects since 2015.
             </p>
             <div className="d-flex flex-column gap-2 mb-4">
               <a href={SITE.phoneHref} className="ft-cl">

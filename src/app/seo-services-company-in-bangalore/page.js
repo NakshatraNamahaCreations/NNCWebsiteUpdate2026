@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best SEO company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated SEO companies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We provide local SEO, technical SEO, on page SEO, ecommerce SEO and full SEO consultancy for Bangalore businesses across all industries.",
+        text: "NNC Digital is among Bangalore's top-rated SEO companies — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We provide local SEO, technical SEO, on page SEO, ecommerce SEO and full SEO consultancy for Bangalore businesses across all industries.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Top SEO services company in Bangalore — local SEO services, technical SEO, on page SEO, ecommerce SEO, SEO experts, SEO consultants, hire SEO expert & affordable SEO services. Headquartered in Whitefield. Fixed price.',
   desc:
     'NNC Digital is a full-service SEO company in Bangalore helping businesses rank higher on Google and drive qualified organic traffic. From technical SEO audits and on page SEO optimisation to local SEO, ecommerce SEO and link building — every SEO campaign is managed by our in-house Bangalore SEO experts and SEO consultants with transparent monthly reporting on rankings, traffic and leads.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'SEO services in Bangalore',
   h2Features: 'SEO Services in Bangalore',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered SEO for ecommerce, real estate, healthcare, SaaS, education and B2B businesses across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best SEO company in Bangalore?',
-      a: "NNC Digital is among Bangalore's top SEO companies — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Local SEO, technical SEO, on page SEO, ecommerce SEO — all in-house.",
+      a: "NNC Digital is among Bangalore's top SEO companies — 2500+ projects, 4.9★ Google rating, headquartered in Whitefield. Local SEO, technical SEO, on page SEO, ecommerce SEO — all in-house.",
     },
     {
       q: 'Do you offer local SEO services in Bangalore?',

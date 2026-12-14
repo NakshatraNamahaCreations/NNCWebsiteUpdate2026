@@ -139,7 +139,7 @@ const faqSchema = {
       name: 'Which is the best Web Development Company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is one of the top-rated web development companies in Bangalore with 565+ projects delivered and a 4.9★ Google rating. We build custom web applications, corporate websites, React JS and Next JS solutions, and scalable digital platforms for businesses across industries.",
+        text: "NNC Digital is one of the top-rated web development companies in Bangalore with 2500+ projects delivered and a 4.9★ Google rating. We build custom web applications, corporate websites, React JS and Next JS solutions, and scalable digital platforms for businesses across industries.",
       },
     },
     {
@@ -195,7 +195,7 @@ const data = {
   tagline:
     'Leading Web Development Company in Bangalore offering custom web development, website development, corporate solutions, React JS, Next JS and scalable digital platforms for startups, SMEs and enterprises.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'web development in Bangalore',
@@ -277,7 +277,7 @@ const data = {
     {
         n: '06',
         h3: 'Proven experience',
-        body: 'Our Web Development Company in Bangalore has delivered 565+ successful projects across industries.',
+        body: 'Our Web Development Company in Bangalore has delivered 2500+ successful projects across industries.',
     },
     ],
 

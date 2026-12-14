@@ -59,7 +59,7 @@ export default function ThankYouPage() {
             {/* Trust badges */}
             <div style={{ display: 'flex', gap: 20, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 40 }}>
               {[
-                { icon: 'M20 6 9 17 4 12', text: '565+ Projects Delivered' },
+                { icon: 'M20 6 9 17 4 12', text: '2500+ Projects Delivered' },
                 { icon: 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z', text: '4.9★ Google Rating' },
                 { icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z', text: 'Fixed Price Guaranteed' },
               ].map((b, i) => (

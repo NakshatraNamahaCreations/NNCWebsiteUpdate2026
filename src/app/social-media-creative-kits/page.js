@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Social Media Creative Design Services in Bangalore',
   description: 'Social Media Creative Design Services in Bangalore for Instagram posts, carousels, stories, Reel covers and editable Canva templates. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/social-media-creative-kits/` },
+  alternates: { canonical: `${SITE.url}/social-media-creative-kits` },
   keywords: 'social media creative design services in bangalore, social media graphic design, social media post design, social media creative design, social media design services, instagram post design, facebook post design, linkedin post design, social media carousel design, instagram story design, instagram highlight cover design, instagram reel cover design, youtube thumbnail design, social media banner design, social media campaign creatives, social media marketing creatives, canva template design, figma social media templates, editable social media templates, social media branding design, social media content design, motion graphics design, social media design packages',
   openGraph: {
     title: 'Social Media Creative Design Services in Bangalore',

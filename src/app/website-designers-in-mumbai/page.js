@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Where can I find the best website designers in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital has among Mumbai's best website designers — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house web design experts create modern, responsive websites that enhance user experience and drive business growth.",
+        text: "NNC Digital has among Mumbai's best website designers — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house web design experts create modern, responsive websites that enhance user experience and drive business growth.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Expert website designers in Mumbai — modern, responsive and creative website designs that enhance user experience and grow your business. Custom design, no templates. Office in Thane West. Fixed price.',
   desc:
     "NNC Digital's website designers in Mumbai create modern, responsive and creative websites that enhance user experience for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Our in-house web design experts deliver custom UI designs — no templates, no page builders — with brand-aligned layouts, mobile-first responsiveness, PageSpeed 90+ and full SEO setup that strengthens your online presence.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'website designing in Mumbai',
   h2Features: 'What Our Website Designers Build in Mumbai',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has designed websites for startups, SMEs, ecommerce brands and enterprises across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Where can I find the best website designers in Mumbai?',
-      a: "NNC Digital has among Mumbai's best website designers — 565+ projects, 4.9★ Google rating, office in Thane West. Modern, responsive and creative designs that enhance user experience.",
+      a: "NNC Digital has among Mumbai's best website designers — 2500+ projects, 4.9★ Google rating, office in Thane West. Modern, responsive and creative designs that enhance user experience.",
     },
     {
       q: 'How much does it cost to hire website designers in Mumbai?',

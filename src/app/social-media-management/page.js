@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Social Media Management Agency in Bangalore | NNC',
   description: 'Social Media Management Agency in Bangalore offering Instagram, Facebook, LinkedIn and YouTube management, reels, content creation and reporting.',
-  alternates: { canonical: `${SITE.url}/social-media-management/` },
+  alternates: { canonical: `${SITE.url}/social-media-management` },
   keywords: 'social media management agency in bangalore, social media management services in bangalore, social media marketing agency in bangalore, social media marketing services, social media management company in bangalore, instagram management services, facebook page management, linkedin marketing services, youtube channel management, social media content creation, social media content calendar, instagram reels marketing, social media post design, linkedin personal branding, social media caption writing, community management services, social media hashtag research, social media video production, social media analytics and reporting',
   openGraph: {
     title: 'Social Media Management Agency in Bangalore | NNC',

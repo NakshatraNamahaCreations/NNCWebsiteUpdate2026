@@ -120,7 +120,7 @@ const faqSchema = {
       name: 'Which is the best React Native app development company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated React Native app development companies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build cross platform Android and iOS apps using React Native and JavaScript for startups, SMEs and enterprise clients.",
+        text: "NNC Digital is among Bangalore's top-rated React Native app development companies — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build cross platform Android and iOS apps using React Native and JavaScript for startups, SMEs and enterprise clients.",
       },
     },
     {
@@ -183,7 +183,7 @@ const data = {
     'Looking for a reliable React Native App Development Company in Bangalore? Nakshatra Namaha Creations provides custom React Native app development services for startups, SMEs and enterprises.',
   desc:
     'As an experienced React Native App Development Company in Bangalore, we build cross-platform Android and iOS applications using React Native, JavaScript and TypeScript. Our services include custom app development, API integration, app migration, performance optimisation and app store deployment. We deliver scalable mobile applications with fixed pricing, complete source code ownership and an experienced in-house development team.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'React Native app development in Bangalore',
   h2Features: 'React Native App Development Services in Bangalore',
@@ -256,8 +256,8 @@ const data = {
     },
     {
       n: '06',
-      h3: 'Experience Across 565+ Projects',
-      body: 'With 565+ projects delivered and a 4.9-star Google rating, our team has experience developing digital solutions for ecommerce, logistics, healthcare, fintech and enterprise businesses.',
+      h3: 'Experience Across 2500+ Projects',
+      body: 'With 2500+ projects delivered and a 4.9-star Google rating, our team has experience developing digital solutions for ecommerce, logistics, healthcare, fintech and enterprise businesses.',
     },
   ],
   techStack: ['React Native', 'JavaScript', 'TypeScript', 'Redux Toolkit', 'Firebase', 'Expo', 'React Navigation', 'Node JS'],

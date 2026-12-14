@@ -122,7 +122,7 @@ const data = {
     { n: '02', h3: '35+ in-house developers — zero outsourcing', body: "Every Flutter developer, UI designer and QA engineer is a permanent employee. No freelancers, no offshore contractors. Walk in and meet them." },
     { n: '03', h3: 'One codebase — two platforms — 40% savings', body: "Flutter delivers Android + iOS from a single Dart codebase. You pay for one development cycle and get both platforms. Maintenance costs halved." },
     { n: '04', h3: 'Pixel-perfect UI that designers love', body: "Flutter gives us complete control over every pixel — custom animations, branded transitions and micro-interactions that match your Figma designs exactly." },
-    { n: '05', h3: 'Fixed price — no surprise invoices', body: "Scope, timeline and price agreed in writing before development begins. In 565+ projects, not one client has been invoiced more than agreed." },
+    { n: '05', h3: 'Fixed price — no surprise invoices', body: "Scope, timeline and price agreed in writing before development begins. In 2500+ projects, not one client has been invoiced more than agreed." },
     { n: '06', h3: 'Source code 100% yours on delivery', body: "Full Dart source code, API keys, Firebase credentials, Play Store and App Store access — everything handed over. No lock-in, no monthly fees." },
   ],
   techStack: ['Flutter', 'Dart', 'Firebase', 'Node JS', 'MongoDB', 'AWS', 'Play Store', 'App Store Connect'],

@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Brand Film Production Company in Bangalore | NNC',
   description: 'Brand Film Production Company in Bangalore offering corporate films, founder stories, CSR videos, cinematography, editing and motion graphics.',
-  alternates: { canonical: `${SITE.url}/corporate-brand-films/` },
+  alternates: { canonical: `${SITE.url}/corporate-brand-films` },
   keywords: 'brand film production company in bangalore, brand film production, corporate brand film production, corporate film production, brand video production, corporate video production, corporate film makers in bangalore, brand storytelling videos, company profile video production, founder story video production, corporate documentary production, csr video production, investor pitch video production, professional video shooting, corporate video editing, video script writing, video storyboarding services, cinematography services, professional voice over services, video colour grading, motion graphics services, multilingual video production, corporate video production cost in bangalore',
   openGraph: {
     title: 'Brand Film Production Company in Bangalore | NNC',

@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Admin Dashboard Development Company in Bangalore',
   description: 'Admin Dashboard Development Company in Bangalore offering custom admin panels, real-time analytics, role-based access and business dashboards. Get a quote.',
-  alternates: { canonical: `${SITE.url}/admin-dashboards/` },
+  alternates: { canonical: `${SITE.url}/admin-dashboards` },
   keywords: 'admin dashboard development company in bangalore, admin dashboard development, admin dashboard development services, custom admin dashboard development, admin panel development, custom admin panel development, dashboard development services, business dashboard development, react js dashboard development, next js dashboard development, real time dashboard development, data analytics dashboard development, operations dashboard development, crm dashboard development, erp dashboard integration, internal tool development, admin dashboard developers in bangalore',
   openGraph: {
     title: 'Admin Dashboard Development Company in Bangalore',

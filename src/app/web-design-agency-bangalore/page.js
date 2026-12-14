@@ -189,7 +189,7 @@ const data = {
   tagline:
     'Top Web Design Agency Bangalore delivering modern UI/UX design, responsive websites and high-converting digital experiences for startups, SMEs and enterprises.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'web design agency Bangalore',
@@ -269,7 +269,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Experience',
-      body: 'Our Web Design Agency Bangalore has delivered 565+ successful projects across industries.',
+      body: 'Our Web Design Agency Bangalore has delivered 2500+ successful projects across industries.',
     },
   ],
 

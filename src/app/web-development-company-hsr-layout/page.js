@@ -186,7 +186,7 @@ const data = {
   tagline:
     'Top Web Development Company HSR Layout delivering fast, scalable and high-performance websites and web applications for startups, SMEs and enterprises.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'web development company HSR Layout',
@@ -266,7 +266,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Experience',
-      body: 'Our Web Development Company HSR Layout has delivered 565+ successful projects across industries.',
+      body: 'Our Web Development Company HSR Layout has delivered 2500+ successful projects across industries.',
     },
   ],
 

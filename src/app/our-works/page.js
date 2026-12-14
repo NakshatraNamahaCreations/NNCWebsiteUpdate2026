@@ -5,8 +5,8 @@ import { SITE } from '@/data/siteData'
 import OurWorksContent from './OurWorksContent'
 
 export const metadata = {
-  title: 'Our Work | 565+ Projects Delivered | NNC Bangalore',
-  description: '565+ projects: 200+ websites, 150+ apps, 60+ CRM platforms, 90+ videos and 100+ branding projects. All built in-house across 10+ industries.',
+  title: 'Our Work | 2500+ Projects Delivered | NNC Bangalore',
+  description: '2500+ projects: 200+ websites, 150+ apps, 60+ CRM platforms, 90+ videos and 100+ branding projects. All built in-house across 10+ industries.',
   alternates: { canonical: `${SITE.url}/our-works` },
 }
 

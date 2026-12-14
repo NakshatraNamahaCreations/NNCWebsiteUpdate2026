@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Google Shopping Ads Agency in Bangalore | NNC',
   description: 'Google Shopping Ads Agency in Bangalore offering Merchant Center setup, product feed optimisation, Performance Max and ROAS-focused campaign management.',
-  alternates: { canonical: `${SITE.url}/google-shopping-campaigns/` },
+  alternates: { canonical: `${SITE.url}/google-shopping-campaigns` },
   keywords: 'google shopping ads agency in bangalore, google shopping ads, google shopping ads management, google shopping ads services, google shopping campaign management, google shopping ads agency, google merchant center setup, google merchant center optimisation, google shopping product feed optimisation, google product feed management, performance max campaign management, google shopping remarketing, dynamic remarketing ads, google shopping roas optimisation, target roas bidding, ecommerce google ads, ecommerce ppc services, google shopping conversion tracking, google shopping ads cost in bangalore',
   openGraph: {
     title: 'Google Shopping Ads Agency in Bangalore | NNC',

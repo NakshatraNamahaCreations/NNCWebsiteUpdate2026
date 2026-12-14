@@ -122,7 +122,7 @@ const faqSchema = {
       name: 'Which is the best Android app development company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated Android app development companies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build native Android apps in Kotlin and Java for startups, SMEs and enterprise clients across all industries.",
+        text: "NNC Digital is among Bangalore's top-rated Android app development companies — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build native Android apps in Kotlin and Java for startups, SMEs and enterprise clients across all industries.",
       },
     },
     {
@@ -184,7 +184,7 @@ const data = {
     'Top Android app development company in Bangalore offering Kotlin, Java, native Android and Play Store app development with expert developers at fixed prices.',
   desc:
     'NNC Digital is a specialist Android app development company in Bangalore building native Android applications in Kotlin and Java for startups, SMEs and enterprise clients. From consumer Android apps and on-demand platforms to enterprise mobility solutions and Play Store-ready products — every Android app is built by our in-house Bangalore Android developers with full source code ownership, zero outsourcing and fixed-price delivery.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'Android app development in Bangalore',
   h2Features: 'Android App Development Services in Bangalore',
@@ -255,7 +255,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built Android apps for ecommerce, logistics, healthcare, fintech, real estate and enterprise clients across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -265,7 +265,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best Android app development company in Bangalore?',
-      a: "NNC Digital is among Bangalore's top Android app development companies — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Native Android in Kotlin and Java — all built in-house.",
+      a: "NNC Digital is among Bangalore's top Android app development companies — 2500+ projects, 4.9★ Google rating, headquartered in Whitefield. Native Android in Kotlin and Java — all built in-house.",
     },
     {
       q: 'Do you build native Android apps in Kotlin in Bangalore?',

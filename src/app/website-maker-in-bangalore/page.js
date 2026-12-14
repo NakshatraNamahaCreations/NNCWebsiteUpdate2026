@@ -187,7 +187,7 @@ const data = {
   tagline:
     'Leading Website Maker in Bangalore offering UI/UX design, responsive website design, landing pages and high-converting digital experiences for startups, SMEs and enterprises.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'website maker in Bangalore',
@@ -267,7 +267,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven experience',
-      body: 'Our Website Maker in Bangalore has delivered 565+ successful projects across industries with strong client satisfaction.',
+      body: 'Our Website Maker in Bangalore has delivered 2500+ successful projects across industries with strong client satisfaction.',
     },
   ],
 

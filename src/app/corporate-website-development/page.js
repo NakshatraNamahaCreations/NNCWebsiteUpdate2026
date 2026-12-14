@@ -62,7 +62,7 @@ const data = {
   h2Why: 'Why Corporate Businesses Choose NNC Digital',
   why: [
     { n: '01', h3: '35+ permanent in-house employees zero outsourcing', body: "Every designer, developer and project manager is a full-time NNC employee. Walk into our Bengaluru office and meet the team building your website." },
-    { n: '02', h3: 'Fixed price agreed before work starts', body: "In 565+ projects over 8 years, not one client has been invoiced more than the agreed price. Scope locked before development begins." },
+    { n: '02', h3: 'Fixed price agreed before work starts', body: "In 2500+ projects over 8 years, not one client has been invoiced more than the agreed price. Scope locked before development begins." },
     { n: '03', h3: 'Source code 100% yours on delivery', body: "Every file, every database and every admin credential is handed over. No platform dependency, no lock-in, no ongoing obligation to NNC." },
     { n: '04', h3: '4.9★ Google rating 87 verified reviews', body: "Our track record is public. Not a claim, not a marketing number 87 real reviews from real clients verified on Google." },
     { n: '05', h3: 'One named project manager, start to finish', body: "A dedicated PM from discovery to handover. Weekly staging updates, direct phone access and no 'that's not my department' moments." },

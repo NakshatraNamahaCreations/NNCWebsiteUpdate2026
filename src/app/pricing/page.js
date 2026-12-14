@@ -84,7 +84,7 @@ export default function PricingPage() {
               Clear Pricing.<br /><span style={{ color: '#2196F3' }}>No Surprises. Ever.</span>
             </h1>
             <p style={{ fontSize: 16, color: 'rgba(255,255,255,.5)', maxWidth: 500, margin: '0 auto', lineHeight: 1.72 }}>
-              Every project is fixed price agreed in writing before work starts. In 565+ projects over 8 years, not one client has paid more than quoted.
+              Every project is fixed price agreed in writing before work starts. In 2500+ projects over 8 years, not one client has paid more than quoted.
             </p>
           </div>
         </section>
@@ -190,7 +190,7 @@ export default function PricingPage() {
                   The price in your proposal is the price you pay. Not an estimate. Not a starting figure. A fixed commitment in writing agreed before a single wireframe is drawn, before a single line of code is written.
                 </p>
                 <p style={{ fontSize: 15, color: 'rgba(255,255,255,.38)', lineHeight: 1.7 }}>
-                  In 565+ projects across 8 years of operation, not one client has been invoiced more than their original quote.
+                  In 2500+ projects across 8 years of operation, not one client has been invoiced more than their original quote.
                 </p>
               </div>
               <div className="col-lg-5">

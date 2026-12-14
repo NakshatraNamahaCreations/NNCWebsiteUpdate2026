@@ -175,7 +175,7 @@ const data = {
   tagline:
     'Top Website Design in HSR Layout Bangalore creating modern, responsive and high-converting websites. As a trusted Website Design in HSR Layout Bangalore, we help startups, SMEs and businesses build a strong online presence with expert Website Design in HSR Layout Bangalore solutions.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'website design hsr layout bangalore',
@@ -255,7 +255,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Track Record',
-      body: 'We have delivered 565+ Website Design in HSR Layout Bangalore projects successfully.',
+      body: 'We have delivered 2500+ Website Design in HSR Layout Bangalore projects successfully.',
     },
   ],
 

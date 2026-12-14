@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Where can I find the best animated video creators in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital has among Mumbai's best animated video creators — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house animators produce engaging animated visuals and creative animation solutions for branding and marketing.",
+        text: "NNC Digital has among Mumbai's best animated video creators — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house animators produce engaging animated visuals and creative animation solutions for branding and marketing.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Best animated video creators in Mumbai — engaging animated visuals and creative animation solutions for branding and marketing. 2D animation, explainers, motion graphics. Office in Thane West. Fixed price.',
   desc:
     "NNC Digital's animated video creators in Mumbai produce engaging animated visuals and creative animation solutions for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Our in-house animators deliver 2D animation, explainer videos, brand animation, motion graphics and character animation — all scripted and produced in-house for branding, marketing and business growth with zero outsourcing.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'animated video creation in Mumbai',
   h2Features: 'Animated Video Services We Create in Mumbai',
@@ -257,7 +257,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has created animated videos for Mumbai businesses across tech, FMCG, healthcare, real estate and finance. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -267,7 +267,7 @@ const data = {
   faqs: [
     {
       q: 'Where can I find the best animated video creators in Mumbai?',
-      a: "NNC Digital has among Mumbai's best animated video creators — 565+ projects, 4.9★ Google rating, office in Thane West. Engaging animated visuals and creative animation for branding and marketing.",
+      a: "NNC Digital has among Mumbai's best animated video creators — 2500+ projects, 4.9★ Google rating, office in Thane West. Engaging animated visuals and creative animation for branding and marketing.",
     },
     {
       q: 'How much does animated video creation cost in Mumbai?',

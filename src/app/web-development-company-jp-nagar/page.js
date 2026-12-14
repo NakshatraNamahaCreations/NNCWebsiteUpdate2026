@@ -186,7 +186,7 @@ const data = {
   tagline:
     'Top Web Development Company in JP Nagar building fast, scalable and high-performance websites and web applications. As a trusted Web Development Company in JP Nagar, we help startups, SMEs and enterprises grow online.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'web development company in JP Nagar',
@@ -266,7 +266,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Track Record',
-      body: 'We have successfully delivered 565+ projects across multiple industries.',
+      body: 'We have successfully delivered 2500+ projects across multiple industries.',
     },
   ],
 

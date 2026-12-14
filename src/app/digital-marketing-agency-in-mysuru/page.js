@@ -104,7 +104,7 @@ const data = {
   h1Accent: 'in Mysuru',
   tagline: 'Google Ads, SEO, social media marketing & lead generation — real leads reported, not vanity metrics. Walk-in office in JP Nagar, Mysuru. Transparent pricing. Monthly reporting.',
   desc: 'Nakshatra Namaha Creations is a full-service digital marketing agency in Mysuru. We run Google Ads, Meta Ads, SEO and social media campaigns that deliver real, trackable leads — phone calls, form submissions and WhatsApp enquiries. No inflated impression counts. No vanity dashboards. Visit our Mysuru office to discuss your growth goals.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'digital marketing in Mysuru',
   h2Features: 'Digital Marketing Services We Deliver',

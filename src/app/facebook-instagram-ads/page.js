@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Facebook and Instagram Ads Agency in Bangalore',
   description: 'Facebook and Instagram Ads Agency in Bangalore offering Meta Ads, lead generation, creative design, retargeting and conversion tracking. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/facebook-instagram-ads/` },
+  alternates: { canonical: `${SITE.url}/facebook-instagram-ads` },
   keywords: 'facebook and instagram ads agency in bangalore, facebook ads agency in bangalore, instagram ads agency in bangalore, meta ads agency in bangalore, facebook advertising services, instagram advertising services, meta ads management services, facebook ads management, instagram ads management, social media advertising, meta lead generation ads, facebook lead generation ads, instagram marketing services, ecommerce facebook ads, meta ads campaign management, meta pixel integration, meta conversions api, facebook remarketing ads, instagram reels ads, whatsapp ads campaigns, meta ads cost in bangalore',
   openGraph: {
     title: 'Facebook and Instagram Ads Agency in Bangalore',

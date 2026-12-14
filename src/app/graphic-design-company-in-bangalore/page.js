@@ -167,7 +167,7 @@ const data = {
   lead: 'Creative Designs That Build Strong Brands',
   tagline: 'Looking for a reliable Graphic Design Company in Bangalore? NNC Digital provides professional graphic design services, including logo design, brand identity, UI/UX design, packaging design and marketing creatives for startups, SMEs and enterprises.',
   desc: 'Our in-house Bangalore creative team handles every project from concept and brand strategy to final design delivery. With fixed pricing, zero outsourcing and a complete range of creative services, we help businesses build consistent and recognisable brand identities.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   trustPoints: [
     'PageSpeed 90+ Guaranteed',
@@ -197,7 +197,7 @@ const data = {
     { n: '03', h3: 'Strategy-led Design - Beyond Aesthetics', body: 'We understand your target audience, competitors and brand positioning before starting the design process. Our focus is on creating designs that support your business objectives.' },
     { n: '04', h3: 'All Design Disciplines Under One Roof', body: 'From graphic design and brand identity to UI/UX, packaging, print and digital creatives, NNC provides multiple creative services through one in-house team.' },
     { n: '05', h3: 'Fixed Price - Clear Project Scope', body: 'Every graphic design project is scoped and priced upfront, covering concepts, revision rounds and final deliverables without unexpected charges.' },
-    { n: '06', h3: '565+ Projects Delivered - 4.9★ Google Rating', body: 'NNC has delivered creative projects for startups, FMCG brands, SaaS companies, healthcare providers and enterprises, backed by a 4.9★ Google rating.' },
+    { n: '06', h3: '2500+ Projects Delivered - 4.9★ Google Rating', body: 'NNC has delivered creative projects for startups, FMCG brands, SaaS companies, healthcare providers and enterprises, backed by a 4.9★ Google rating.' },
   ],
   techStack: ['Figma', 'Adobe Illustrator', 'Adobe Photoshop', 'Adobe InDesign', 'After Effects', 'Canva Pro', 'Adobe XD', 'Sketch'],
   h2Tech: 'Graphic Design Tools & Software',

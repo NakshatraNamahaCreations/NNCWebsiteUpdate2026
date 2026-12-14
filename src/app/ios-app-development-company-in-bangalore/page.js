@@ -122,7 +122,7 @@ const faqSchema = {
       name: 'Which is the best iOS app development company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated iOS app development companies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build native iPhone and iPad apps in Swift for startups, SMEs and enterprise clients across all industries.",
+        text: "NNC Digital is among Bangalore's top-rated iOS app development companies — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build native iPhone and iPad apps in Swift for startups, SMEs and enterprise clients across all industries.",
       },
     },
     {
@@ -184,7 +184,7 @@ const data = {
     'Top iOS app development company in Bangalore. iPhone app development, iPad app development, Swift app development, hire iOS developers, native iOS app development, Apple app development & iOS application development for Bangalore businesses. Fixed price.',
   desc:
     'NNC Digital is a specialist iOS app development company in Bangalore building native iPhone and iPad applications in Swift and SwiftUI for startups, SMEs and enterprise clients. From consumer iPhone apps and iPad enterprise tools to App Store-ready products — every iOS app is built by our in-house Bangalore iOS developers with full source code ownership, zero outsourcing and fixed-price delivery.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'iOS app development in Bangalore',
   h2Features: 'iOS App Development Services in Bangalore',
@@ -255,7 +255,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built iOS apps for ecommerce, healthcare, fintech, logistics, real estate and enterprise clients across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -265,7 +265,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best iOS app development company in Bangalore?',
-      a: "NNC Digital is among Bangalore's top iOS app development companies — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Native iPhone and iPad apps in Swift — all built in-house.",
+      a: "NNC Digital is among Bangalore's top iOS app development companies — 2500+ projects, 4.9★ Google rating, headquartered in Whitefield. Native iPhone and iPad apps in Swift — all built in-house.",
     },
     {
       q: 'Do you build native iPhone apps in Swift in Bangalore?',

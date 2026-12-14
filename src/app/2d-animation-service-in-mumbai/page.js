@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: '2D Animation Company in Mumbai | NNC Digital',
   description:
-    'NNC Digital, a 2D animation company in Mumbai, creates explainer videos, character animations and reels. 565+ projects, 4.9★ Google rating.',
+    'NNC Digital, a 2D animation company in Mumbai, creates explainer videos, character animations and reels. 2500+ projects, 4.9★ Google rating.',
   alternates: {
     canonical: `${SITE.url}/2d-animation-service-in-mumbai`,
   },
@@ -16,7 +16,7 @@ export const metadata = {
   openGraph: {
     title: '2D Animation Company in Mumbai | NNC Digital',
     description:
-      'NNC Digital, a 2D animation company in Mumbai, creates explainer videos, character animations and reels. 565+ projects, 4.9★ Google rating.',
+      'NNC Digital, a 2D animation company in Mumbai, creates explainer videos, character animations and reels. 2500+ projects, 4.9★ Google rating.',
     url: `${SITE.url}/2d-animation-service-in-mumbai`,
     type: 'website',
     images: [
@@ -33,7 +33,7 @@ export const metadata = {
     site: '@nncbengaluru',
     title: '2D Animation Company in Mumbai | NNC Digital',
     description:
-      'NNC Digital, a 2D animation company in Mumbai, creates explainer videos, character animations and reels. 565+ projects, 4.9★ Google rating.',
+      'NNC Digital, a 2D animation company in Mumbai, creates explainer videos, character animations and reels. 2500+ projects, 4.9★ Google rating.',
     images: [SITE.teamPhoto],
   },
 }
@@ -124,7 +124,7 @@ const faqSchema = {
       name: 'Which is the best 2D animation service in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated 2D animation service providers — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We create animated explainer videos, character animation, whiteboard animation and motion graphics for Mumbai brands.",
+        text: "NNC Digital is among Mumbai's top-rated 2D animation service providers — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We create animated explainer videos, character animation, whiteboard animation and motion graphics for Mumbai brands.",
       },
     },
     {

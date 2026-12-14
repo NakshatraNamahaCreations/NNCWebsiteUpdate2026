@@ -124,7 +124,7 @@ const faqSchema = {
       name: 'Which is the best SEO company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated SEO companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide local SEO, technical SEO, on page SEO, ecommerce SEO and full SEO consultancy for Mumbai businesses across all industries.",
+        text: "NNC Digital is among Mumbai's top-rated SEO companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide local SEO, technical SEO, on page SEO, ecommerce SEO and full SEO consultancy for Mumbai businesses across all industries.",
       },
     },
     {
@@ -186,7 +186,7 @@ const data = {
     'Top SEO services company in Mumbai offering local SEO, technical SEO, on-page SEO and ecommerce SEO to improve Google rankings. Thane West office',
   desc:
     'NNC Digital is a full-service SEO company in Mumbai helping businesses rank higher on Google and drive qualified organic traffic. From technical SEO audits and on page SEO optimisation to local SEO, ecommerce SEO and link building — every SEO campaign is managed by our in-house SEO experts and SEO consultants with transparent monthly reporting on rankings, traffic and leads. Our branch office in Thane West means Mumbai clients can review SEO performance and strategy face-to-face.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'SEO services in Mumbai',
   h2Features: 'SEO Services in Mumbai',
@@ -257,7 +257,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered SEO for ecommerce, real estate, healthcare, SaaS, education and B2B businesses across Mumbai. 4.9★ rated on Google with verifiable client reviews from Mumbai businesses.',
     },
   ],
@@ -267,7 +267,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best SEO company in Mumbai?',
-      a: "NNC Digital is among Mumbai's top SEO companies — 565+ projects, 4.9★ Google rating, office in Thane West. Local SEO, technical SEO, on page SEO, ecommerce SEO and link building — all in-house.",
+      a: "NNC Digital is among Mumbai's top SEO companies — 2500+ projects, 4.9★ Google rating, office in Thane West. Local SEO, technical SEO, on page SEO, ecommerce SEO and link building — all in-house.",
     },
     {
       q: 'Do you offer local SEO services in Mumbai?',

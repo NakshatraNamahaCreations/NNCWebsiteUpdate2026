@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best corporate video production company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated corporate video production companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We produce brand films, ad films, drone video, product shoots and commercial videos for Mumbai businesses.",
+        text: "NNC Digital is among Mumbai's top-rated corporate video production companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We produce brand films, ad films, drone video, product shoots and commercial videos for Mumbai businesses.",
       },
     },
     {

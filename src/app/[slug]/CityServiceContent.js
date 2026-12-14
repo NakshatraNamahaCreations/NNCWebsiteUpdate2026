@@ -351,7 +351,7 @@ export default function CityServiceContent({ slug, svc, city, hood, titleOverrid
     { q: `How long does a ${svc?.name?.toLowerCase()} project take?`, a: `Timelines depend on scope. A standard project typically takes 3–8 weeks. All timelines are agreed upfront and tracked with weekly updates. You get access to a live staging environment throughout development.` },
     { q: 'Does NNC outsource any work?', a: `Never. Every person on your project is a permanent full-time NNC employee. No freelancers, no offshore contractors. You can walk into our ${city?.name || 'Bengaluru'} office and meet the team building your product.` },
     { q: 'Do I own the source code?', a: 'Yes completely and permanently. On delivery you receive every source file, database schema, admin credential and hosting login. 100% yours with no ongoing obligation to NNC.' },
-    { q: `Why choose NNC for ${svc?.name?.toLowerCase()} in ${location}?`, a: `NNC has been operating since 2015 with 565+ projects delivered and a 4.9★ Google rating from 87 verified reviews. We have a physical office presence, 35+ permanent in-house specialists, and a contractual PageSpeed 90+ guarantee on all website projects.` },
+    { q: `Why choose NNC for ${svc?.name?.toLowerCase()} in ${location}?`, a: `NNC has been operating since 2015 with 2500+ projects delivered and a 4.9★ Google rating from 87 verified reviews. We have a physical office presence, 35+ permanent in-house specialists, and a contractual PageSpeed 90+ guarantee on all website projects.` },
   ]
 
   return (
@@ -471,7 +471,7 @@ export default function CityServiceContent({ slug, svc, city, hood, titleOverrid
           <div className="row g-0">
             {[
               { n: '01', t: '35+ permanent in-house employees', b: 'Every team member is a full-time NNC employee. Walk into our office and meet them. No freelancers, no offshore.' },
-              { n: '02', t: 'Fixed price agreed before work starts', b: 'In 565+ projects, not one client has been invoiced more than quoted. Price agreed before a wireframe is drawn.' },
+              { n: '02', t: 'Fixed price agreed before work starts', b: 'In 2500+ projects, not one client has been invoiced more than quoted. Price agreed before a wireframe is drawn.' },
               { n: '03', t: 'Source code 100% yours', b: 'Full source code, every credential and hosting login delivered to you. Zero lock-in, zero ongoing obligation.' },
               { n: '04', t: 'Verifiable 4.9★ Google rating', b: '87 verified Google reviews published publicly. Not a claim a verifiable public record anyone can check.' },
               { n: '05', t: 'PageSpeed 90+ contractual guarantee', b: `All NNC website projects include a contractual PageSpeed 90+ guarantee on both mobile and desktop.` },

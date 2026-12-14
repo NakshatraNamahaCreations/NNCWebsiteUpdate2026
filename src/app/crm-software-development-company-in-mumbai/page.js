@@ -126,7 +126,7 @@ const faqSchema = {
       name: 'Which is the best CRM software development company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated custom CRM development companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build tailored CRM systems for sales, real estate, healthcare, manufacturing and SaaS businesses — not off-the-shelf software.",
+        text: "NNC Digital is among Mumbai's top-rated custom CRM development companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build tailored CRM systems for sales, real estate, healthcare, manufacturing and SaaS businesses — not off-the-shelf software.",
       },
     },
     {
@@ -188,7 +188,7 @@ const data = {
     'Custom CRM development in Mumbai — sales CRM, lead management software, SaaS CRM, enterprise CRM, real estate CRM, healthcare CRM and manufacturing CRM. Zoho & Salesforce alternative. Office in Thane West. Fixed price.',
   desc:
     'NNC Digital is a custom CRM software development company in Mumbai building bespoke CRM systems for sales teams, real estate businesses, healthcare providers, manufacturers and SaaS companies across Mumbai, Thane and Navi Mumbai. Every CRM is built from scratch around your exact workflows — no generic modules, no per-seat SaaS fees, complete source code ownership. Our branch office in Thane West means Mumbai clients can map their processes face-to-face with the development team.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'CRM software development in Mumbai',
   h2Features: 'Custom CRM Development Services in Mumbai',
@@ -259,8 +259,8 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
-      body: 'NNC has delivered 565+ software projects across CRM, SaaS platforms and enterprise systems for Mumbai and pan-India clients. 4.9★ rated on Google with verifiable client reviews.',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
+      body: 'NNC has delivered 2500+ software projects across CRM, SaaS platforms and enterprise systems for Mumbai and pan-India clients. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
   techStack: ['React JS', 'Node JS', 'MongoDB', 'PostgreSQL', 'Redis', 'Razorpay', 'AWS', 'REST APIs'],
@@ -269,7 +269,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best custom CRM development company in Mumbai?',
-      a: "NNC Digital is among Mumbai's top CRM software development companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build tailored CRM systems for sales, real estate, healthcare, manufacturing and SaaS businesses.",
+      a: "NNC Digital is among Mumbai's top CRM software development companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build tailored CRM systems for sales, real estate, healthcare, manufacturing and SaaS businesses.",
     },
     {
       q: 'Why build a custom CRM instead of Zoho or Salesforce?',

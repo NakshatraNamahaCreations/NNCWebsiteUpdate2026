@@ -179,7 +179,7 @@ const data = {
   tagline:
     'Top Website Design in RR Nagar Bangalore creating modern, responsive and high-converting websites. As a trusted Website Design in RR Nagar Bangalore, we help startups, SMEs and businesses build a strong online presence.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'website design rr nagar bangalore',
@@ -259,7 +259,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Track Record',
-      body: 'We have delivered 565+ Website Design in RR Nagar Bangalore projects successfully.',
+      body: 'We have delivered 2500+ Website Design in RR Nagar Bangalore projects successfully.',
     },
   ],
 

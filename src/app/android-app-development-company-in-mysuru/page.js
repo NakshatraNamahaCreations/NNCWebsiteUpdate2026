@@ -126,7 +126,7 @@ const data = {
     { n: '02', h3: '35+ in-house developers — zero outsourcing', body: "Every Android developer, designer and QA engineer is a permanent employee. No freelancers, no offshore contractors. Walk in and meet them." },
     { n: '03', h3: 'Kotlin-first, not Java-first', body: "We build new Android apps in Kotlin by default — Google's recommended language. Faster development, fewer bugs, better maintainability than legacy Java." },
     { n: '04', h3: 'Tested on 15+ real Android devices', body: "Not just emulators. Every app is tested on real Samsung, OnePlus, Xiaomi, Pixel and budget Android devices before Play Store submission." },
-    { n: '05', h3: 'Fixed price — no surprise invoices', body: "Scope, timeline and price agreed in writing before development begins. In 565+ projects, not one client has been invoiced more than agreed." },
+    { n: '05', h3: 'Fixed price — no surprise invoices', body: "Scope, timeline and price agreed in writing before development begins. In 2500+ projects, not one client has been invoiced more than agreed." },
     { n: '06', h3: 'Source code 100% yours on delivery', body: "Full source code, API keys, Firebase credentials, Play Store access — everything handed over. No lock-in, no monthly fees." },
   ],
   techStack: ['Kotlin', 'Java', 'React Native', 'Firebase', 'Node JS', 'MongoDB', 'AWS', 'Google Play Console'],

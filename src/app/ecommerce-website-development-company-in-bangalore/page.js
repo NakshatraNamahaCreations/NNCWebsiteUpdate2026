@@ -124,7 +124,7 @@ const faqSchema = {
       name: 'Which is the best ecommerce website development company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated ecommerce development companies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build Shopify stores, WooCommerce stores, Magento websites, custom ecommerce platforms, D2C stores, B2B ecommerce portals and multi-vendor marketplaces.",
+        text: "NNC Digital is among Bangalore's top-rated ecommerce development companies — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build Shopify stores, WooCommerce stores, Magento websites, custom ecommerce platforms, D2C stores, B2B ecommerce portals and multi-vendor marketplaces.",
       },
     },
     {
@@ -186,7 +186,7 @@ const data = {
     'Top ecommerce website development company in Bangalore offering Shopify, WooCommerce, Magento, B2B, D2C and custom online stores at fixed prices.',
   desc:
     'NNC Digital is a full-service ecommerce website development company in Bangalore building Shopify stores, WooCommerce stores, Magento websites, custom ecommerce platforms, D2C websites, B2B ecommerce portals and multi-vendor marketplaces for Bangalore businesses. Every online store is built by our in-house ecommerce development team — bespoke design, payment gateway integration, inventory management, shipping setup and full source code ownership. Fixed-price projects with transparent timelines.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'ecommerce website development in Bangalore',
   h2Features: 'Ecommerce Development Services in Bangalore',
@@ -257,7 +257,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built ecommerce stores for fashion, FMCG, electronics, furniture, healthcare and B2B businesses across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -267,7 +267,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best ecommerce development company in Bangalore?',
-      a: "NNC Digital is among Bangalore's top ecommerce development companies — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Shopify, WooCommerce, Magento, custom platforms, D2C and B2B — all built in-house.",
+      a: "NNC Digital is among Bangalore's top ecommerce development companies — 2500+ projects, 4.9★ Google rating, headquartered in Whitefield. Shopify, WooCommerce, Magento, custom platforms, D2C and B2B — all built in-house.",
     },
     {
       q: 'Do you build Shopify stores in Bangalore?',

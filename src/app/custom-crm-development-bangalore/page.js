@@ -186,7 +186,7 @@ const data = {
     'Bespoke & tailored custom CRM development in Bangalore — custom CRM solutions, industry specific CRM, real estate CRM development, healthcare CRM development & manufacturing CRM. Built around your exact workflow. Headquartered in Whitefield. Fixed price.',
   desc:
     'NNC Digital builds bespoke and tailored custom CRM software for Bangalore businesses across real estate, healthcare, manufacturing, distribution and professional services. Every custom CRM solution is designed from scratch around your exact sales process, team structure and industry-specific workflows — no generic modules, no monthly SaaS fees, 100% source code ownership. Our Bangalore headquarters in Whitefield means clients map their workflows face-to-face with the team building the system.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'custom CRM development in Bangalore',
   h2Features: 'Custom CRM Development Services in Bangalore',
@@ -257,8 +257,8 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
-      body: 'NNC has delivered 565+ software and CRM projects for Bangalore and pan-India clients. 4.9★ rated on Google with verifiable reviews from real estate, healthcare and manufacturing clients.',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
+      body: 'NNC has delivered 2500+ software and CRM projects for Bangalore and pan-India clients. 4.9★ rated on Google with verifiable reviews from real estate, healthcare and manufacturing clients.',
     },
   ],
   techStack: ['React JS', 'Node JS', 'MongoDB', 'PostgreSQL', 'Redis', 'Razorpay', 'AWS', 'REST APIs'],

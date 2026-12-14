@@ -61,7 +61,7 @@ export default function BehindTheScenesPage() {
               {[
                 { n: '35+', l: 'Team Members' },
                 { n: '8+', l: 'Years Together' },
-                { n: '565+', l: 'Projects Delivered' },
+                { n: '2500+', l: 'Projects Delivered' },
                 { n: '10+', l: 'Industries' },
               ].map(s => (
                 <div key={s.l} style={{

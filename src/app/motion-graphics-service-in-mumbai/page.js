@@ -131,7 +131,7 @@ const faqSchema = {
       name: 'Why choose NNC for motion graphics service in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated creative agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house motion designers create engaging visuals and creative animation solutions tailored to your branding and marketing objectives.",
+        text: "NNC Digital is among Mumbai's top-rated creative agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house motion designers create engaging visuals and creative animation solutions tailored to your branding and marketing objectives.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Creative motion graphics service in Mumbai — engaging visuals, digital animation and animated solutions for branding, marketing and business growth. In-house designers. Office in Thane West. Fixed price.',
   desc:
     "NNC Digital provides motion graphics service in Mumbai creating engaging visuals and creative animation solutions for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. Our in-house motion designers deliver digital animation, explainer videos, logo animations, social media motion graphics and brand intro videos — all tailored for branding, marketing and business growth with zero outsourcing.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'motion graphics service in Mumbai',
   h2Features: 'Motion Graphics Services We Offer in Mumbai',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered motion graphics and animation projects for Mumbai businesses across tech, FMCG, real estate, healthcare and finance. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],

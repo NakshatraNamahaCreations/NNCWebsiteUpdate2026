@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best digital marketing agency in Hyderabad?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Hyderabad's top-rated digital marketing agencies — 565+ projects delivered, 4.9★ Google rating. We deliver SEO, Google Ads, social media marketing and performance-driven strategies that boost online visibility and generate qualified leads for Hyderabad businesses.",
+        text: "NNC Digital is among Hyderabad's top-rated digital marketing agencies — 2500+ projects delivered, 4.9★ Google rating. We deliver SEO, Google Ads, social media marketing and performance-driven strategies that boost online visibility and generate qualified leads for Hyderabad businesses.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Top digital marketing agency in Hyderabad — SEO, Google Ads, social media and performance-driven strategies to boost online visibility, leads and conversions. Fixed fee. Data driven.',
   desc:
     'NNC Digital is a digital marketing agency serving Hyderabad — delivering SEO, Google Ads, social media marketing and performance-driven strategies that boost online visibility and generate qualified leads for startups, IT companies, ecommerce brands and enterprises across Hyderabad, HITEC City, Gachibowli and Secunderabad. Every campaign is data driven, conversion-focused and reported monthly with full transparency.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'digital marketing in Hyderabad',
   h2Features: 'Digital Marketing Services in Hyderabad',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered digital marketing campaigns for startups, ecommerce brands, IT companies and enterprises. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best digital marketing agency in Hyderabad?',
-      a: "NNC Digital — 565+ projects, 4.9★ Google rating. SEO, Google Ads, social media and performance-driven strategies to boost online visibility and leads for Hyderabad businesses.",
+      a: "NNC Digital — 2500+ projects, 4.9★ Google rating. SEO, Google Ads, social media and performance-driven strategies to boost online visibility and leads for Hyderabad businesses.",
     },
     {
       q: 'How much do digital marketing services cost in Hyderabad?',

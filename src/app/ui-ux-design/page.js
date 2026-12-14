@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'UI UX Design Company in Bangalore | NNC',
   description: 'UI UX Design Company in Bangalore offering website and app design, user research, wireframes, Figma prototypes and design systems. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/ui-ux-design/` },
+  alternates: { canonical: `${SITE.url}/ui-ux-design` },
   keywords: 'ui ux design company in bangalore, ui ux design services in bangalore, ui ux design agency in bangalore, ui ux designers in bangalore, ui design services, ux design services, website ui ux design, mobile app ui ux design, saas ui ux design, web application ui design, user experience design, user interface design, user research and analysis, ux research services, user flow design, information architecture design, wireframe design services, high fidelity ui design, interactive prototyping, figma ui ux design, design system development, developer handoff services, usability testing services, website redesign services, ui ux design cost in bangalore',
   openGraph: {
     title: 'UI UX Design Company in Bangalore | NNC',

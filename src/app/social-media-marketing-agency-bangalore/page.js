@@ -107,7 +107,7 @@ const faqSchema = {
       name: 'Which is the best social media marketing agency in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated social media marketing agencies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We manage Instagram, Facebook, Meta Ads, LinkedIn and YouTube for Bangalore businesses with transparent monthly reporting.",
+        text: "NNC Digital is among Bangalore's top-rated social media marketing agencies — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We manage Instagram, Facebook, Meta Ads, LinkedIn and YouTube for Bangalore businesses with transparent monthly reporting.",
       },
     },
     {
@@ -169,7 +169,7 @@ const data = {
     'Full-service social media marketing agency in Bangalore — Instagram marketing, Facebook Ads, Meta Ads, LinkedIn marketing agency, social media management & social media services. Headquartered in Whitefield.',
   desc:
     'NNC Digital is a dedicated social media marketing agency in Bangalore managing Instagram, Facebook, Meta Ads, LinkedIn and YouTube for businesses across Bangalore, Whitefield and Electronic City. From organic social media management and content creation to paid Facebook Ads, Meta Ads and LinkedIn campaigns — every account is handled by in-house social media specialists with transparent monthly reporting on real outcomes: reach, engagement, leads and conversions.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'social media marketing in Bangalore',
   h2Features: 'Social Media Marketing Services in Bangalore',
@@ -240,7 +240,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered social media marketing for ecommerce, real estate, healthcare, education and B2B businesses across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -250,7 +250,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best social media marketing agency in Bangalore?',
-      a: "NNC Digital is among Bangalore's top social media marketing agencies — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Instagram marketing, Facebook Ads, Meta Ads, LinkedIn and social media management — all in-house.",
+      a: "NNC Digital is among Bangalore's top social media marketing agencies — 2500+ projects, 4.9★ Google rating, headquartered in Whitefield. Instagram marketing, Facebook Ads, Meta Ads, LinkedIn and social media management — all in-house.",
     },
     {
       q: 'Do you manage Instagram marketing in Bangalore?',

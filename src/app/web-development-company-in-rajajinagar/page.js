@@ -186,7 +186,7 @@ const data = {
   tagline:
     'Top Website Design in JP Nagar Bangalore creating modern, responsive and high-converting websites. As a trusted Website Design in JP Nagar Bangalore, we help startups, SMEs and businesses build a strong online presence.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'website design jp nagar bangalore',
@@ -266,7 +266,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Track Record',
-      body: 'We have successfully delivered 565+ website design projects across industries.',
+      body: 'We have successfully delivered 2500+ website design projects across industries.',
     },
   ],
 

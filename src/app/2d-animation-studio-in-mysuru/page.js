@@ -6,7 +6,7 @@ import { SITE } from '@/data/siteData'
 
 export const metadata = {
   title: '2D Animation Studio in Mysuru | Nakshatra Namaha Creations',
-  description: 'NNC Digital, a 2D animation company in Mysuru, creates explainer videos, character animations and reels. 565+ projects, 4.9★ Google. Call +91 99005 66466.',
+  description: 'NNC Digital, a 2D animation company in Mysuru, creates explainer videos, character animations and reels. 2500+ projects, 4.9★ Google. Call +91 99005 66466.',
   alternates: { canonical: `${SITE.url}/2d-animation-studio-in-mysuru` },
   keywords: [
     '2d animation studio in mysuru',
@@ -103,7 +103,7 @@ const data = {
   h1Accent: 'in Mysuru',
   tagline: 'Explainer videos, character animation, whiteboard animations, motion graphics & product explainer videos — script to delivery, entirely in-house. Walk-in office in JP Nagar, Mysuru. Fixed price.',
   desc: 'Nakshatra Namaha Creations is a full-service 2D animation studio in Mysuru. We handle everything in-house — scripting, storyboarding, character design, illustration, animation, voice-over and sound design. Every project is delivered in HD or 4K with formats optimised for YouTube, social media, websites and presentations. Visit our Mysuru office to review style samples and discuss your project.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: '2D animation in Mysuru',
   h2Features: 'Animation Services We Deliver',

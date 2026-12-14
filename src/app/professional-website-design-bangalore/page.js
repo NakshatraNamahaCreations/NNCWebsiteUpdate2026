@@ -179,7 +179,7 @@ const data = {
   tagline:
     'Professional Website Design Bangalore services focused on modern UI/UX, visually engaging layouts and high-performing websites for startups, SMEs and growing businesses.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'Professional Website Design Bangalore',
@@ -259,7 +259,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Experience',
-      body: 'We have delivered 565+ successful projects through our Professional Website Design Bangalore services.',
+      body: 'We have delivered 2500+ successful projects through our Professional Website Design Bangalore services.',
     },
   ],
 

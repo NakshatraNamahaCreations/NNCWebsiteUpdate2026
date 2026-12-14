@@ -122,7 +122,7 @@ const faqSchema = {
       name: 'Which is the best React JS development company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated React JS development companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build fast and scalable React JS web apps with modern UI and high performance solutions.",
+        text: "NNC Digital is among Mumbai's top-rated React JS development companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build fast and scalable React JS web apps with modern UI and high performance solutions.",
       },
     },
     {
@@ -184,7 +184,7 @@ const data = {
     'Best React JS development company in Mumbai — fast and scalable web apps, interactive UIs and high performance solutions. Custom React JS websites and web applications. Office in Thane West. Fixed price.',
   desc:
     'NNC Digital is a React JS development company in Mumbai building fast, scalable and interactive web applications for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai. From custom React JS websites and single page applications to complex dashboards and SaaS frontends — every project is built by our in-house React JS developers with modern UI design, high performance architecture and zero outsourcing.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'React JS development in Mumbai',
   h2Features: 'React JS Development Services in Mumbai',
@@ -255,7 +255,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built React JS websites and web applications for startups, SaaS companies, ecommerce brands and enterprises across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -265,7 +265,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best React JS development company in Mumbai?',
-      a: "NNC Digital is among Mumbai's top React JS development companies — 565+ projects, 4.9★ Google rating, branch office in Thane West. Fast and scalable React JS web apps with modern UI and high performance solutions.",
+      a: "NNC Digital is among Mumbai's top React JS development companies — 2500+ projects, 4.9★ Google rating, branch office in Thane West. Fast and scalable React JS web apps with modern UI and high performance solutions.",
     },
     {
       q: 'Do you build React JS web applications in Mumbai?',

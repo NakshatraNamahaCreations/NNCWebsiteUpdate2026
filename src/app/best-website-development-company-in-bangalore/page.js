@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best website development company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is rated among the best website development companies in Bangalore — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build custom websites, corporate websites, React JS and Next JS web applications for Bangalore businesses.",
+        text: "NNC Digital is rated among the best website development companies in Bangalore — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build custom websites, corporate websites, React JS and Next JS web applications for Bangalore businesses.",
       },
     },
     {
@@ -131,7 +131,7 @@ const faqSchema = {
       name: 'What makes NNC the best website development company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'NNC is rated best for three reasons — in-house Bangalore team with zero outsourcing, modern tech stack (React JS and Next JS) that outperforms WordPress on Core Web Vitals, and fixed-price projects fully scoped before development starts. 565+ websites delivered and 4.9★ on Google.',
+        text: 'NNC is rated best for three reasons — in-house Bangalore team with zero outsourcing, modern tech stack (React JS and Next JS) that outperforms WordPress on Core Web Vitals, and fixed-price projects fully scoped before development starts. 2500+ websites delivered and 4.9★ on Google.',
       },
     },
     {
@@ -184,8 +184,8 @@ const data = {
   tagline:
     'Best website development company in Bangalore — custom website development, corporate website design, React JS, Next JS, responsive websites and web design services. Results-driven. Fixed price.',
   desc:
-    'NNC Digital is rated the best website development company in Bangalore — 565+ websites delivered, 4.9★ Google rating, in-house team of 35+ specialists at our Whitefield, Bangalore office. We build custom websites, corporate websites, React JS and Next JS web applications and responsive business websites for startups, SMEs and enterprises. Every website is built in-house with zero outsourcing, fixed-price contracts and complete source code ownership.',
-  stat1: '565+',
+    'NNC Digital is rated the best website development company in Bangalore — 2500+ websites delivered, 4.9★ Google rating, in-house team of 35+ specialists at our Whitefield, Bangalore office. We build custom websites, corporate websites, React JS and Next JS web applications and responsive business websites for startups, SMEs and enterprises. Every website is built in-house with zero outsourcing, fixed-price contracts and complete source code ownership.',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'website development in Bangalore',
   h2Features: 'Website Development Services from the Best in Bangalore',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects — 4.9★ Google rating',
+      h3: '2500+ projects — 4.9★ Google rating',
       body: 'NNC has built websites for startups, ecommerce brands, corporates, healthcare companies and SaaS businesses across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,11 +266,11 @@ const data = {
   faqs: [
     {
       q: 'Which is the best website development company in Bangalore?',
-      a: "NNC Digital — 565+ projects, 4.9★ Google rating, headquartered in Whitefield, Bangalore. Custom websites, React JS, Next JS — all built in-house.",
+      a: "NNC Digital — 2500+ projects, 4.9★ Google rating, headquartered in Whitefield, Bangalore. Custom websites, React JS, Next JS — all built in-house.",
     },
     {
       q: 'What makes NNC the best website development company in Bangalore?',
-      a: 'In-house Bangalore team, modern React JS/Next JS stack, fixed-price projects and 565+ delivered websites with 4.9★ Google rating.',
+      a: 'In-house Bangalore team, modern React JS/Next JS stack, fixed-price projects and 2500+ delivered websites with 4.9★ Google rating.',
     },
     {
       q: 'Do you build React JS and Next JS websites in Bangalore?',

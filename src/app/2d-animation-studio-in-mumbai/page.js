@@ -124,7 +124,7 @@ const faqSchema = {
       name: 'Which is the best 2D animation studio in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated 2D animation companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We produce explainer videos, character animation, whiteboard animation, motion graphics and product explainer videos for Mumbai brands.",
+        text: "NNC Digital is among Mumbai's top-rated 2D animation companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We produce explainer videos, character animation, whiteboard animation, motion graphics and product explainer videos for Mumbai brands.",
       },
     },
     {

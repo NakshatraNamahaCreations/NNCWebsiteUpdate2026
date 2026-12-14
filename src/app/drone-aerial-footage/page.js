@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Drone Videography Services in Bangalore | NNC',
   description: 'Drone Videography Services in Bangalore for real estate, industrial shoots, events and aerial films. Professional drone filming and editing. Get a quote.',
-  alternates: { canonical: `${SITE.url}/drone-aerial-footage/` },
+  alternates: { canonical: `${SITE.url}/drone-aerial-footage` },
   keywords: 'drone videography services in bangalore, drone videography, drone photography services, drone shooting services in bangalore, aerial videography services, aerial photography services, drone video production, professional drone videography, drone filming services, real estate drone videography, real estate aerial photography, industrial drone videography, factory drone videography, corporate drone videography, event drone videography, wedding drone videography, fpv drone videography, cinematic drone videography, 4k drone video shooting, drone video editing, aerial cinematography services, dgca certified drone pilots, drone shoot cost in bangalore',
   openGraph: {
     title: 'Drone Videography Services in Bangalore | NNC',

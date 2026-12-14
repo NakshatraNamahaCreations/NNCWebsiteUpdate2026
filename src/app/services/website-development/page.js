@@ -7,7 +7,7 @@ import Link from 'next/link'
 
 export const metadata = {
   title: 'Website Development Services | NNC Digital',
-  description: 'NNC builds fast, secure, SEO-ready websites using React JS, Next.js and Node JS. Fixed price, PageSpeed 90+ guaranteed, zero outsourcing. 565+ projects delivered.',
+  description: 'NNC builds fast, secure, SEO-ready websites using React JS, Next.js and Node JS. Fixed price, PageSpeed 90+ guaranteed, zero outsourcing. 2500+ projects delivered.',
   alternates: { canonical: `${SITE.url}/services/website-development` },
   openGraph: {
     title: 'Website Development Services | NNC Digital',
@@ -65,7 +65,7 @@ const data = {
   h1Accent: 'Services',
   tagline: 'Fast, secure, SEO-ready websites using React JS, Next.js and Node JS. Fixed price. PageSpeed 90+ guaranteed. Zero outsourcing.',
   desc: 'NNC builds corporate websites, e-commerce platforms, landing pages and full stack web applications for businesses across India. Every project is built by our 35+ in-house team — not outsourced. Fixed price, complete source code ownership and PageSpeed 90+ delivery guarantee.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Websites Delivered',
   serviceName: 'website development',
   h2Features: 'Website Development Services We Offer',
@@ -84,7 +84,7 @@ const data = {
     { n: '03', h3: 'Fixed price — fully scoped upfront', body: 'Your website price is locked before a single line of code is written. No hourly billing, no scope creep charges, no surprise invoices.' },
     { n: '04', h3: 'Modern stack — Next JS, React, Node JS', body: 'NNC builds with Next JS 14, React 18, TypeScript and Node JS on AWS — fast, scalable, maintainable and future-proof.' },
     { n: '05', h3: 'SEO-ready architecture from day one', body: 'Every website NNC builds includes structured data, canonical tags, meta optimization, Core Web Vitals compliance and sitemap setup.' },
-    { n: '06', h3: '565+ projects, 4.9★ Google rating', body: 'Over 10 years and 565+ website projects across every industry — healthcare, real estate, education, e-commerce and more.' },
+    { n: '06', h3: '2500+ projects, 4.9★ Google rating', body: 'Over 10 years and 2500+ website projects across every industry — healthcare, real estate, education, e-commerce and more.' },
   ],
   techStack: ['Next JS', 'React JS', 'Node JS', 'TypeScript', 'Tailwind CSS', 'MongoDB', 'PostgreSQL', 'AWS'],
   h2Tech: 'Technology Stack',

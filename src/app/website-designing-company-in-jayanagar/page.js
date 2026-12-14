@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best website designing company in Jayanagar?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'NNC Digital is a top-rated website designing company serving Jayanagar, Bangalore — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We create modern, responsive and creative website designs for Jayanagar businesses.',
+        text: 'NNC Digital is a top-rated website designing company serving Jayanagar, Bangalore — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We create modern, responsive and creative website designs for Jayanagar businesses.',
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Website designing company in Jayanagar — creative web design, custom website design, corporate website design, UI UX design and responsive website design. Fixed price.',
   desc:
     'NNC Digital is a full-service website designing company serving Jayanagar, Bangalore — creating modern, responsive and brand-aligned websites for startups, SMEs and enterprises. From UX research and wireframing to Figma UI design and pixel-perfect development, every website design is handled by our in-house Bangalore creative team with zero outsourcing and fixed-price projects.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'website designing in Jayanagar',
   h2Features: 'Website Designing Services for Jayanagar Businesses',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects — 4.9★ Google rating',
+      h3: '2500+ projects — 4.9★ Google rating',
       body: 'NNC has designed websites for startups, ecommerce brands, corporates and healthcare companies across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best website designing company in Jayanagar?',
-      a: 'NNC Digital — 565+ projects, 4.9★ Google rating, Bangalore-based. Creative web design, UI/UX, responsive design — all in-house for Jayanagar businesses.',
+      a: 'NNC Digital — 2500+ projects, 4.9★ Google rating, Bangalore-based. Creative web design, UI/UX, responsive design — all in-house for Jayanagar businesses.',
     },
     {
       q: 'Do you create custom website designs for Jayanagar businesses?',

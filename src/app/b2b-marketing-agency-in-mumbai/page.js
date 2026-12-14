@@ -107,7 +107,7 @@ const faqSchema = {
       name: 'Which is the best B2B marketing agency in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated B2B marketing agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide LinkedIn lead generation, account based marketing (ABM), B2B digital marketing and enterprise marketing for Mumbai B2B businesses.",
+        text: "NNC Digital is among Mumbai's top-rated B2B marketing agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide LinkedIn lead generation, account based marketing (ABM), B2B digital marketing and enterprise marketing for Mumbai B2B businesses.",
       },
     },
     {
@@ -169,7 +169,7 @@ const data = {
     'B2B marketing agency in Mumbai — LinkedIn lead generation, B2B lead generation company, account based marketing, ABM agency, B2B digital marketing and enterprise marketing. Office in Thane West.',
   desc:
     'NNC Digital is a dedicated B2B marketing agency in Mumbai helping businesses generate qualified leads from decision-makers across LinkedIn, Google and digital channels. From LinkedIn lead generation and account based marketing (ABM) to B2B digital marketing and enterprise marketing programmes — every campaign is run by our in-house B2B marketing specialists with transparent reporting on leads, pipeline value and cost per acquisition.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'B2B marketing in Mumbai',
   h2Features: 'B2B Marketing Services in Mumbai',
@@ -240,7 +240,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered B2B marketing for SaaS, manufacturing, logistics, professional services and technology businesses across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -250,7 +250,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best B2B marketing agency in Mumbai?',
-      a: "NNC Digital is among Mumbai's top B2B marketing agencies — 565+ projects, 4.9★ Google rating, office in Thane West. LinkedIn lead generation, ABM, B2B digital marketing and enterprise marketing — all in-house.",
+      a: "NNC Digital is among Mumbai's top B2B marketing agencies — 2500+ projects, 4.9★ Google rating, office in Thane West. LinkedIn lead generation, ABM, B2B digital marketing and enterprise marketing — all in-house.",
     },
     {
       q: 'Do you provide LinkedIn lead generation in Mumbai?',

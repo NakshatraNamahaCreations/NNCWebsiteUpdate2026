@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Marketing Collateral Design Services in Bangalore',
   description: 'Marketing Collateral Design Services in Bangalore for brochures, catalogues, flyers, presentations, banners and print-ready designs. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/marketing-collateral-design/` },
+  alternates: { canonical: `${SITE.url}/marketing-collateral-design` },
   keywords: 'marketing collateral design services in bangalore, marketing collateral design, marketing collateral design agency, marketing collateral design company in bangalore, graphic design services in bangalore, corporate brochure design, brochure design services, company profile design, product catalogue design, catalogue design services, corporate presentation design, sales deck design, pitch deck design services, case study design, flyer design services, leaflet design services, poster design services, banner design services, exhibition standee design, trade show graphics design, annual report design services, email template design, print design services, business marketing materials, corporate branding design, marketing collateral design cost in bangalore',
   openGraph: {
     title: 'Marketing Collateral Design Services in Bangalore',

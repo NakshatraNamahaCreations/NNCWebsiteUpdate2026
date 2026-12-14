@@ -188,7 +188,7 @@ const data = {
   tagline:
     'Hire Web Developers Bangalore to build fast, scalable and high-performance websites and web applications using modern technologies.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'hire web developers Bangalore',
@@ -268,7 +268,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Track Record',
-      body: 'We have delivered 565+ projects through our Hire Web Developers Bangalore services.',
+      body: 'We have delivered 2500+ projects through our Hire Web Developers Bangalore services.',
     },
   ],
 

@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Local SEO Services in Bangalore | NNC',
   description: 'Local SEO Services in Bangalore offering Google Business Profile optimisation, Google Maps SEO, review management and local citations. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/local-seo-gmb/` },
+  alternates: { canonical: `${SITE.url}/local-seo-gmb` },
   keywords: 'local seo services in bangalore, local seo, local seo company in bangalore, local seo agency in bangalore, google business profile optimisation, google my business optimisation, gmb seo services, google maps seo, google maps ranking services, local search engine optimisation, google business profile management, google business profile setup, google business profile posts, google review management, local citation building, nap consistency, local landing page optimisation, localbusiness schema markup, local keyword rank tracking, multi location seo services, local seo audit, local seo for small businesses',
   openGraph: {
     title: 'Local SEO Services in Bangalore | NNC',

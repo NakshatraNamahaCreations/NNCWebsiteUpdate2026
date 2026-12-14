@@ -107,7 +107,7 @@ const data = {
   h1Accent: 'in Mysuru',
   tagline: 'Technical SEO, on-page optimisation, local SEO & ecommerce SEO — monthly ranking reports with real metrics. Walk-in office in JP Nagar, Mysuru. Transparent pricing. No long-term contracts.',
   desc: 'Nakshatra Namaha Creations delivers professional SEO services for businesses in Mysuru. We fix technical issues, optimise your content, build quality backlinks and track rankings monthly. Every campaign is data-driven — you see exactly which keywords moved, how much organic traffic grew and how many leads came from search. Visit our Mysuru office to review your current SEO health.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'SEO services in Mysuru',
   h2Features: 'SEO Services We Deliver',

@@ -103,7 +103,7 @@ const data = {
   h1Accent: 'Company in Mysuru',
   tagline: 'Brand films, ad films, drone videography, product shoots & commercial video production — full in-house production from scripting to 4K delivery. Walk-in office in JP Nagar, Mysuru. Fixed price.',
   desc: 'Nakshatra Namaha Creations is a full-service corporate video production company in Mysuru. We handle everything in-house — scripting, storyboarding, casting, shooting (including drone), editing, sound design, colour grading and 4K delivery. No third-party crew, no rental equipment, no surprise costs. Visit our Mysuru office to discuss your video project.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'corporate video production in Mysuru',
   h2Features: 'Video Production Services We Deliver',

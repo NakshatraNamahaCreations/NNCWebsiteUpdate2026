@@ -33,7 +33,7 @@ const TIMELINE = [
   { year: '2019', badge: 'New services', title: 'Mobile App & Video Studio Launched', body: 'NNC expanded its services with in-house mobile app development using React Native and Flutter, along with a dedicated video production studio.' },
   { year: '2021', badge: 'Growth', title: 'Mysuru & Hyderabad Offices Opened', body: 'NNC expanded into Mysuru and Hyderabad, growing its team to more than 25 members.' },
   { year: '2023', badge: 'Mumbai', title: 'Mumbai Branch Opened', body: "The Mumbai branch in Thane West completed NNC's presence across four cities. The company also began taking on international projects." },
-  { year: '2025', badge: 'Today', title: '565+ Projects Delivered', body: 'NNC reached 565+ delivered digital projects and continued expanding its international client base.' },
+  { year: '2025', badge: 'Today', title: '2500+ Projects Delivered', body: 'NNC reached 2500+ delivered digital projects and continued expanding its international client base.' },
 ]
 
 const VALUES = [
@@ -218,7 +218,7 @@ export default function AboutContent() {
                 The team that builds digital India&apos;s best business platforms.
               </h2>
               <p style={{ fontSize: 17, color: 'var(--ink3)', lineHeight: 1.72, maxWidth: 520, marginBottom: 20 }}>
-                Founded in <strong style={{ color: 'var(--ink2)' }}>Bengaluru in 2015</strong>, Nakshatra Namaha Creations is a full-service digital agency in India with <strong style={{ color: 'var(--ink2)' }}>35+ in-house specialists</strong>, four offices and <strong style={{ color: 'var(--ink2)' }}>565+ projects</strong> delivered across India and internationally.
+                Founded in <strong style={{ color: 'var(--ink2)' }}>Bengaluru in 2015</strong>, Nakshatra Namaha Creations is a full-service digital agency in India with <strong style={{ color: 'var(--ink2)' }}>35+ in-house specialists</strong>, four offices and <strong style={{ color: 'var(--ink2)' }}>2500+ projects</strong> delivered across India and internationally.
               </p>
               <p style={{ fontSize: 17, color: 'var(--ink3)', lineHeight: 1.72, maxWidth: 520, marginBottom: 36 }}>We offer website development, mobile app development, digital marketing, video production, custom CRM development, custom software and SEO services, delivering business-focused digital growth solutions with complete accountability and zero outsourcing.
             </p>
@@ -263,7 +263,7 @@ export default function AboutContent() {
 
                 {/* Bottom stats bar */}
                 <div style={{ display: 'flex', gap: 0, background: 'rgba(255,255,255,.07)', borderRadius: 12, border: '1px solid rgba(255,255,255,.1)', overflow: 'hidden', position: 'relative', zIndex: 1 }}>
-                  {[['565+', 'Projects'], ['35+', 'Experts'], ['4', 'Cities'], ['Since', '2015']].map(([n, l], i, arr) => (
+                  {[['2500+', 'Projects'], ['35+', 'Experts'], ['4', 'Cities'], ['Since', '2015']].map(([n, l], i, arr) => (
                     <div key={l} style={{ flex: 1, textAlign: 'center', padding: '14px 8px', borderRight: i < arr.length - 1 ? '1px solid rgba(255,255,255,.1)' : 'none' }}>
                       <div style={{ fontSize: 20, fontWeight: 800, color: '#38bdf8', letterSpacing: '-.03em', lineHeight: 1 }}>{n}</div>
                       <div style={{ fontSize: 10.5, color: 'rgba(255,255,255,.45)', fontWeight: 500, marginTop: 3 }}>{l}</div>
@@ -300,14 +300,14 @@ export default function AboutContent() {
               <div style={{ fontSize: 15, color: 'rgba(255,255,255,.5)', lineHeight: 1.78 }}>
                 <p style={{ marginBottom: 14 }}>Founded in Bengaluru in 2015, NNC started with a single office, a small team and a clear belief: every business deserves professional digital solutions built with care, accountability and technical expertise.</p>
                 <p style={{ marginBottom: 14 }}>What began as a website development company gradually expanded into mobile app development, custom CRM software, digital marketing and video production as clients sought more digital services.</p>
-                <p style={{ marginBottom: 0 }}>Today, NNC operates across four cities with 35+ permanent specialists and 565+ completed projects, continuing the same commitment to quality and accountability.</p>
+                <p style={{ marginBottom: 0 }}>Today, NNC operates across four cities with 35+ permanent specialists and 2500+ completed projects, continuing the same commitment to quality and accountability.</p>
               </div>
             </div>
             <div className="col-lg-6">
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
                 {[
                   { n: '10+', l: 'Years in digital industry' },
-                  { n: '565+', l: 'Projects overseen' },
+                  { n: '2500+', l: 'Projects overseen' },
                   { n: '4', l: 'Offices built and scaled' },
                   { n: '35+', l: 'Team members hired & trained' },
                 ].map(s => (
@@ -426,7 +426,7 @@ export default function AboutContent() {
             { icon: 'M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100 8 4 4 0 000-8z', title: '35+ In-house Specialists', body: 'Our full-time developers, designers, marketers and animators work together to deliver website development, mobile app development, digital marketing and creative projects.' },
             { icon: 'M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2zM9 22V12h6v10', title: 'Four Offices Across India', body: 'With offices in Bengaluru, Hyderabad, Mumbai and Mysuru, clients can meet our teams in person and discuss their projects directly.' },
             { icon: 'M12 2L2 7l10 5 10-5-10-5M2 17l10 5 10-5M2 12l10 5 10-5', title: 'Modern Technology Stack', body: 'Our development team works with React JS, Node JS, PostgreSQL, AWS, React Native and Flutter to build websites, mobile applications and business platforms.' },
-            { icon: 'M22 11.08V12a10 10 0 11-5.93-9.14M22 4L12 14.01l-3-3', title: '565+ Projects Delivered', body: 'Our portfolio includes 565+ completed digital projects across different business requirements, with project ownership retained by clients.' },
+            { icon: 'M22 11.08V12a10 10 0 11-5.93-9.14M22 4L12 14.01l-3-3', title: '2500+ Projects Delivered', body: 'Our portfolio includes 2500+ completed digital projects across different business requirements, with project ownership retained by clients.' },
           ].map(c => (
             <div key={c.title} className="col-12 col-md-6 col-lg-3">
               <div style={{ padding: '32px 28px', borderRight: '1px solid rgba(255,255,255,.15)', height: '100%' }}>
@@ -596,7 +596,7 @@ export default function AboutContent() {
           <div className="row align-items-center g-5">
             <div className="col-lg-8">
               <h2 className="cta-h">Ready to Build Something<br /><span className="sky">That Actually Grows Your Business?</span></h2>
-              <p className="cta-sub" style={{ marginTop: 10, maxWidth: 620 }}>565+ projects delivered. 35+ in-house specialists. Four offices. One team committed to building digital solutions that support your business growth.</p>
+              <p className="cta-sub" style={{ marginTop: 10, maxWidth: 620 }}>2500+ projects delivered. 35+ in-house specialists. Four offices. One team committed to building digital solutions that support your business growth.</p>
               <div className="d-flex flex-wrap gap-2 mt-4">
                 {['Free Consultation', 'PageSpeed 90+ Guaranteed', '100% Source Code Ownership', 'Fixed Price'].map(t => (
                   <span key={t} style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(33,150,243,.12)', border: '1px solid rgba(33,150,243,.25)', padding: '6px 12px', borderRadius: 20, fontSize: 12, fontWeight: 600, color: 'var(--sky)' }}>

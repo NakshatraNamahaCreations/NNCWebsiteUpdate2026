@@ -121,7 +121,7 @@ const faqSchema = {
       name: 'Which is the best Flutter app development company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated Flutter app development companies — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build cross platform Flutter apps for Android, iOS and web using Dart for startups, SMEs and enterprise clients.",
+        text: "NNC Digital is among Bangalore's top-rated Flutter app development companies — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We build cross platform Flutter apps for Android, iOS and web using Dart for startups, SMEs and enterprise clients.",
       },
     },
     {
@@ -184,7 +184,7 @@ const data = {
     'Nakshatra Namaha Creations is a reliable Flutter App Development Company in Bangalore, offering custom Flutter app development services for startups, SMEs and enterprises.',
   desc:
     'We build cross-platform Android, iOS and web applications using Flutter and Dart, including custom app development, UI/UX design, API integrations, Flutter web development and app store deployment. We deliver scalable mobile applications with fixed pricing, complete source code ownership and an experienced in-house development team.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'Flutter app development in Bangalore',
   h2Features: 'Flutter App Development Services in Bangalore',
@@ -257,8 +257,8 @@ const data = {
     },
     {
       n: '06',
-      h3: 'Experience Across 565+ Projects',
-      body: 'With 565+ projects delivered and a 4.9-star Google rating, our team has experience developing digital solutions for ecommerce, logistics, healthcare, fintech and enterprise businesses.',
+      h3: 'Experience Across 2500+ Projects',
+      body: 'With 2500+ projects delivered and a 4.9-star Google rating, our team has experience developing digital solutions for ecommerce, logistics, healthcare, fintech and enterprise businesses.',
     },
   ],
   techStack: ['Flutter', 'Dart', 'Riverpod', 'BLoC', 'Firebase', 'REST APIs', 'Google Play Console', 'App Store Connect'],

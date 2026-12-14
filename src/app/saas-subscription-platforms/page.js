@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'SaaS Development Company in Bangalore | NNC',
   description: 'SaaS Development Company in Bangalore offering custom SaaS platforms, multi-tenant architecture, subscription billing and secure cloud solutions.',
-  alternates: { canonical: `${SITE.url}/saas-subscription-platforms/` },
+  alternates: { canonical: `${SITE.url}/saas-subscription-platforms` },
   keywords: 'saas development company in bangalore, saas development, saas development services, custom saas development, saas product development, saas application development, saas platform development, multi tenant saas development, subscription management software development, saas subscription billing, b2b saas development, saas mvp development, saas software development, saas api development, saas dashboard development, saas migration services, enterprise saas development',
   openGraph: {
     title: 'SaaS Development Company in Bangalore | NNC',

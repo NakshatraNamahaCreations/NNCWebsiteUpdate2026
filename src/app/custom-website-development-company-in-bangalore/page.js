@@ -153,7 +153,7 @@ const faqSchema = {
       name: 'Which is the best Custom Website Development Company in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'NNC Digital is a Custom Website Development Company in Bangalore with 565+ projects delivered and a 4.9★ Google rating. We build scalable websites, web applications, React JS and Next JS solutions for startups, SMEs and enterprises.',
+        text: 'NNC Digital is a Custom Website Development Company in Bangalore with 2500+ projects delivered and a 4.9★ Google rating. We build scalable websites, web applications, React JS and Next JS solutions for startups, SMEs and enterprises.',
       },
     },
 
@@ -234,7 +234,7 @@ const data = {
   tagline:
     'NNC Digital is a Custom Website Development Company in Bangalore delivering high-performance web solutions, scalable applications and modern digital platforms for startups, SMEs and enterprises. Our Custom Website Development Company in Bangalore focuses on performance, scalability and long-term business growth.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'website development in Bangalore',
@@ -314,7 +314,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven experience',
-      body: 'Our Custom Website Development Company in Bangalore has delivered 565+ successful projects across industries with proven results.',
+      body: 'Our Custom Website Development Company in Bangalore has delivered 2500+ successful projects across industries with proven results.',
     },
   ],
 

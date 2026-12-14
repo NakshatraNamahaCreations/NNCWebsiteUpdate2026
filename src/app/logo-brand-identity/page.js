@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Logo Design Company in Bangalore | NNC',
   description: 'Logo Design Company in Bangalore offering custom logos, brand identity, colour palettes, typography and brand guidelines. Get a free quote today.',
-  alternates: { canonical: `${SITE.url}/logo-brand-identity/` },
+  alternates: { canonical: `${SITE.url}/logo-brand-identity` },
   keywords: 'logo design company in bangalore, logo design services in bangalore, professional logo design, custom logo design, business logo design, creative logo design, logo designers in bangalore, branding agency in bangalore, brand identity design, brand identity design services, corporate logo design, startup logo design, logo redesign services, wordmark logo design, monogram logo design, logo variations, brand colour palette, brand typography design, brand guidelines design, visual identity design, brand style guide, brand identity package, social media branding kit, stationery design services, packaging design services, logo design cost in bangalore',
   openGraph: {
     title: 'Logo Design Company in Bangalore | NNC',

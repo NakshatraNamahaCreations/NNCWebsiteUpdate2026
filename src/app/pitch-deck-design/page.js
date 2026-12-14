@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Pitch Deck Design Services in Bangalore | NNC',
   description: 'Pitch Deck Design Services in Bangalore for investor decks, sales presentations, fundraising pitches and editable PowerPoint slides. Get a free quote.',
-  alternates: { canonical: `${SITE.url}/pitch-deck-design/` },
+  alternates: { canonical: `${SITE.url}/pitch-deck-design` },
   keywords: 'pitch deck design services in bangalore, pitch deck design, pitch deck design company in bangalore, pitch deck design agency, investor pitch deck design, startup pitch deck design, business pitch deck design, professional presentation design, corporate presentation design, powerpoint presentation design, sales pitch deck design, investor presentation design, fundraising pitch deck design, seed funding pitch deck, series a pitch deck design, series b investor presentation, financial data visualization, market research presentation, product pitch deck design, business proposal presentation, google slides presentation design, keynote presentation design, editable pitch deck templates, pitch deck design cost in bangalore',
   openGraph: {
     title: 'Pitch Deck Design Services in Bangalore | NNC',

@@ -383,7 +383,7 @@ function PortfolioDrop({ open }) {
     <DDShell open={open} style={{ left: '50%', transform: open ? 'translateX(-50%) translateY(0)' : 'translateX(-50%) translateY(12px)', width: 380 }}>
       <div style={{ padding: 20 }}>
         <div style={{ fontSize: 10, fontWeight: 700, color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '.12em', marginBottom: 14 }}>
-          565+ Projects Delivered
+          2500+ Projects Delivered
         </div>
         {PORTFOLIO_ITEMS.map(p => (
           <Link key={p.name} href="/our-works" style={{ textDecoration: 'none' }}>
@@ -430,7 +430,7 @@ function CompanyDrop({ open }) {
       </div>
       {/* Stats strip */}
       <div style={{ borderTop: '1px solid #E2E8F0', display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', padding: '14px 8px' }}>
-        {[['565+', 'Projects'], ['8+', 'Years'], ['4.9★', 'Google'], ['35+', 'Team']].map(([n, l]) => (
+        {[['2500+', 'Projects'], ['8+', 'Years'], ['4.9★', 'Google'], ['35+', 'Team']].map(([n, l]) => (
           <div key={l} style={{ textAlign: 'center', padding: '4px 8px', borderRight: l !== 'Team' ? '1px solid #E2E8F0' : 'none' }}>
             <div style={{ fontSize: 18, fontWeight: 800, color: '#0B1F4B', letterSpacing: '-.04em', lineHeight: 1 }}>{n}</div>
             <div style={{ fontSize: 10.5, color: '#94A3B8', marginTop: 3 }}>{l}</div>

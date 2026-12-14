@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best Google Ads agency in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated Google Ads agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide Google Ads management, PPC services, Adwords management and pay per click campaigns for Mumbai businesses across all industries.",
+        text: "NNC Digital is among Mumbai's top-rated Google Ads agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We provide Google Ads management, PPC services, Adwords management and pay per click campaigns for Mumbai businesses across all industries.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Top Google Ads agency in Mumbai — Google Ads management, PPC agency, PPC services, Google Adwords agency, Google Ads experts, Adwords management, Google Ads consultants & pay per click agency. Office in Thane West.',
   desc:
     'NNC Digital is a specialist Google Ads agency in Mumbai managing Search, Display, Shopping, YouTube and Remarketing campaigns for businesses across Mumbai, Thane and Navi Mumbai. From PPC agency services and Google Adwords management to pay per click strategy and Google Ads consultancy — every campaign is run by our certified Google Ads experts with weekly reporting on leads, revenue and cost per acquisition. Branch office in Thane West for in-person campaign reviews.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'Google Ads management in Mumbai',
   h2Features: 'Google Ads & PPC Services in Mumbai',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has managed Google Ads for ecommerce, real estate, healthcare, education and B2B businesses across Mumbai. 4.9★ rated on Google with verifiable client reviews from Mumbai businesses.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best Google Ads agency in Mumbai?',
-      a: "NNC Digital is among Mumbai's top Google Ads agencies — 565+ projects, 4.9★ Google rating, office in Thane West. Google Ads management, PPC services, Shopping Ads and Remarketing — all managed in-house.",
+      a: "NNC Digital is among Mumbai's top Google Ads agencies — 2500+ projects, 4.9★ Google rating, office in Thane West. Google Ads management, PPC services, Shopping Ads and Remarketing — all managed in-house.",
     },
     {
       q: 'What is included in Google Ads management in Mumbai?',

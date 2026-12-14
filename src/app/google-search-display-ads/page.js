@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Google Ads Management Service in Bangalore | NNC',
   description: 'Google Ads Management Service in Bangalore for Search, Display, remarketing and YouTube Ads. Get expert campaign management and conversion tracking.',
-  alternates: { canonical: `${SITE.url}/google-search-display-ads/` },
+  alternates: { canonical: `${SITE.url}/google-search-display-ads` },
   keywords: 'google ads management service in bangalore, google ads management, google ads management services, google ads agency in bangalore, google ads services in bangalore, google search ads, google display ads, google display network advertising, ppc services in bangalore, google ads campaign management, google ads remarketing, remarketing lists for search ads, youtube ads management, google ads conversion tracking, google ads keyword research, google ads optimisation, google ads landing page development, google ads performance reporting, google ads cost in bangalore',
   openGraph: {
     title: 'Google Ads Management Service in Bangalore | NNC',

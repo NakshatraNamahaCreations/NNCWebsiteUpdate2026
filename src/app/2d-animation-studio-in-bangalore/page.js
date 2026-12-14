@@ -123,7 +123,7 @@ const faqSchema = {
       name: 'Which is the best 2D animation studio in Bangalore?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Bangalore's top-rated 2D animation studios — 565+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We produce animated explainer videos, character animation, whiteboard animation, motion graphics and product explainer videos for Bangalore businesses.",
+        text: "NNC Digital is among Bangalore's top-rated 2D animation studios — 2500+ projects delivered, 4.9★ Google rating, headquartered in Whitefield, Bangalore. We produce animated explainer videos, character animation, whiteboard animation, motion graphics and product explainer videos for Bangalore businesses.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Top 2D animation studio in Bangalore — animated explainer videos, character animation studio, whiteboard animation, motion graphics company, product explainer video & animation services. Fixed price.',
   desc:
     'NNC Digital is a full-service 2D animation studio in Bangalore producing animated explainer videos, character animation, whiteboard animation, motion graphics and product explainer videos for startups, SaaS companies, FMCG brands and enterprises. Every animation is crafted by our in-house Bangalore animation team — script, storyboard, design, animation, voiceover and delivery — with zero outsourcing and fixed-price projects.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: '2D animation in Bangalore',
   h2Features: '2D Animation Services in Bangalore',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has produced animation for SaaS, healthcare, education, FMCG and enterprise businesses across Bangalore. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -266,7 +266,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best 2D animation studio in Bangalore?',
-      a: "NNC Digital is among Bangalore's top 2D animation studios — 565+ projects, 4.9★ Google rating, headquartered in Whitefield. Explainer videos, character animation, whiteboard animation and motion graphics — all in-house.",
+      a: "NNC Digital is among Bangalore's top 2D animation studios — 2500+ projects, 4.9★ Google rating, headquartered in Whitefield. Explainer videos, character animation, whiteboard animation and motion graphics — all in-house.",
     },
     {
       q: 'Do you produce animated explainer videos in Bangalore?',

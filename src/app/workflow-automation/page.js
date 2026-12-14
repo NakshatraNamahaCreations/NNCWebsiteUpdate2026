@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Workflow Automation Company in Bangalore | NNC',
   description: 'Workflow Automation Company in Bangalore offering custom workflows, approval automation, CRM integration and business process automation. Get a quote.',
-  alternates: { canonical: `${SITE.url}/workflow-automation/` },
+  alternates: { canonical: `${SITE.url}/workflow-automation` },
   keywords: 'workflow automation company in bangalore, workflow automation, workflow automation services, custom workflow automation, business process automation, workflow automation development, workflow management software, approval workflow automation, business workflow automation, process automation services, workflow automation software, document workflow automation, hr workflow automation, sales workflow automation, crm workflow automation, workflow integration services, enterprise workflow automation',
   openGraph: {
     title: 'Workflow Automation Company in Bangalore | NNC',

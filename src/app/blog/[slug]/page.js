@@ -88,7 +88,7 @@ function generateContent(post) {
   }
   const opener = post.description && post.description.trim()
     ? post.description
-    : `This is a comprehensive guide on ${post.title.toLowerCase()} from NNC Digital's team in Bengaluru. Our in-house specialists have delivered 565+ projects and bring real, hands-on experience to every topic we cover.`
+    : `This is a comprehensive guide on ${post.title.toLowerCase()} from NNC Digital's team in Bengaluru. Our in-house specialists have delivered 2500+ projects and bring real, hands-on experience to every topic we cover.`
   return {
     blocks: [
       opener,

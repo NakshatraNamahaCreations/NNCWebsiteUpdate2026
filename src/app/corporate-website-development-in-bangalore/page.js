@@ -150,7 +150,7 @@ const faqSchema = {
       name: 'Which is the best Corporate Website Development Bangalore service provider?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'NNC Digital is a leading provider of Corporate Website Development Bangalore services with 565+ projects delivered and a 4.9★ Google rating. We build scalable business websites and web applications for companies.',
+        text: 'NNC Digital is a leading provider of Corporate Website Development Bangalore services with 2500+ projects delivered and a 4.9★ Google rating. We build scalable business websites and web applications for companies.',
       },
     },
     {
@@ -207,7 +207,7 @@ const faqSchema = {
   tagline:
     'NNC Digital specializes in Corporate Website Development Bangalore, delivering high-performance corporate websites, scalable applications and modern digital solutions for startups, SMEs and enterprises.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'Corporate Website Development Bangalore',
@@ -286,7 +286,7 @@ const faqSchema = {
     {
       n: '06',
       h3: 'Proven experience',
-      body: 'Our Corporate Website Development Bangalore services have delivered 565+ successful projects.',
+      body: 'Our Corporate Website Development Bangalore services have delivered 2500+ successful projects.',
     },
   ],
 

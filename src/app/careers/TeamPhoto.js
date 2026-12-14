@@ -112,7 +112,7 @@ function TeamIllustration() {
         <text x="67" y="38" fontSize="11" fill="#2196F3" fontWeight="700" textAnchor="middle" fontFamily="sans-serif">35+ Team Members</text>
 
         <rect x="288" y="20" width="90" height="28" rx="14" fill="rgba(16,185,129,.15)" stroke="rgba(16,185,129,.3)" strokeWidth="1" />
-        <text x="333" y="38" fontSize="11" fill="#10B981" fontWeight="700" textAnchor="middle" fontFamily="sans-serif">565+ Projects</text>
+        <text x="333" y="38" fontSize="11" fill="#10B981" fontWeight="700" textAnchor="middle" fontFamily="sans-serif">2500+ Projects</text>
 
         {/* NNC tag */}
         <rect x="160" y="220" width="80" height="24" rx="12" fill="rgba(33,150,243,.2)" stroke="rgba(33,150,243,.35)" strokeWidth="1" />

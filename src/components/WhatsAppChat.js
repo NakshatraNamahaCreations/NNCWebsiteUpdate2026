@@ -173,7 +173,7 @@ export default function WhatsAppChat() {
         setTyping(false)
         setMessages([{
           from: 'bot',
-          text: "Welcome to Nakshatra Namaha Creations trusted by 565+ businesses across 4 countries.\n\nI'll ask you a few quick questions to understand your project. It takes less than 2 minutes.\n\nLet's start what's your name?",
+          text: "Welcome to Nakshatra Namaha Creations trusted by 2500+ businesses across 4 countries.\n\nI'll ask you a few quick questions to understand your project. It takes less than 2 minutes.\n\nLet's start what's your name?",
           time: new Date(),
         }])
         setStep('name')
@@ -438,7 +438,7 @@ export default function WhatsAppChat() {
               {/* Trust bar */}
               {['welcome', 'name', 'phone', 'email'].includes(step) ? (
                 <div style={{ display: 'flex', gap: 16, marginTop: 14, padding: '8px 0 0', borderTop: '1px solid rgba(255,255,255,.08)' }}>
-                  {[{ n: '565+', l: 'Projects' }, { n: '4.9★', l: 'Google' }, { n: '4', l: 'Countries' }, { n: '8+', l: 'Years' }].map(s => (
+                  {[{ n: '2500+', l: 'Projects' }, { n: '4.9★', l: 'Google' }, { n: '4', l: 'Countries' }, { n: '8+', l: 'Years' }].map(s => (
                     <div key={s.l} style={{ textAlign: 'center', flex: 1 }}>
                       <div style={{ fontSize: 14, fontWeight: 800, color: '#fff', letterSpacing: '-.03em' }}>{s.n}</div>
                       <div style={{ fontSize: 9, color: 'rgba(255,255,255,.4)', fontWeight: 500, marginTop: 1, textTransform: 'uppercase', letterSpacing: '.06em' }}>{s.l}</div>

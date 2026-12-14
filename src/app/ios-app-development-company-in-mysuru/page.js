@@ -124,7 +124,7 @@ const data = {
     { n: '02', h3: '35+ in-house developers — zero outsourcing', body: "Every iOS developer, UI designer and QA engineer is a permanent employee. No freelancers, no offshore contractors. Walk in and meet them." },
     { n: '03', h3: 'Swift-first for native performance', body: "We build native iOS apps in Swift by default — giving you full access to Apple's ecosystem including ARKit, CoreML, HealthKit and Widgets." },
     { n: '04', h3: 'Tested on real iPhones & iPads', body: "Not just simulators. Every app is tested on real iPhone SE, iPhone 15 series, iPad Air and iPad Pro across iOS 16–18." },
-    { n: '05', h3: 'Fixed price — no surprise invoices', body: "Scope, timeline and price agreed in writing before development begins. In 565+ projects, not one client has been invoiced more than agreed." },
+    { n: '05', h3: 'Fixed price — no surprise invoices', body: "Scope, timeline and price agreed in writing before development begins. In 2500+ projects, not one client has been invoiced more than agreed." },
     { n: '06', h3: 'Source code 100% yours on delivery', body: "Full source code, API keys, Apple Developer account access, certificates and provisioning profiles — everything handed over. No lock-in." },
   ],
   techStack: ['Swift', 'SwiftUI', 'React Native', 'Firebase', 'Node JS', 'MongoDB', 'AWS', 'App Store Connect'],

@@ -7,7 +7,7 @@ import { SITE } from '@/data/siteData'
 export const metadata = {
   title: 'Character Animation Studio in Bangalore | NNC',
   description: 'Character Animation Studio in Bangalore offering 2D character design, mascot animation, rigging, lip sync, storytelling and animated videos.',
-  alternates: { canonical: `${SITE.url}/character-animation/` },
+  alternates: { canonical: `${SITE.url}/character-animation` },
   keywords: 'character animation studio in bangalore, character animation, 2d character animation, character animation services, character animation company in bangalore, 2d animation studio in bangalore, custom character design, cartoon character animation, character design services, brand mascot animation, character rigging services, lip sync animation, character expression animation, animated storytelling videos, background and environment design, kids animation videos, educational animation videos, edtech animation services, episodic animation production, character voiceover services, animation sound design, multilingual character animation, character animation cost in bangalore',
   openGraph: {
     title: 'Character Animation Studio in Bangalore | NNC',

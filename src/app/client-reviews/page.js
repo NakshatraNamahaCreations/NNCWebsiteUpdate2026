@@ -102,7 +102,7 @@ export default function ClientReviewsPage() {
               Ready to Be Our Next <span style={{ color: '#2196F3' }}>Success Story?</span>
             </h2>
             <p style={{ fontSize: 16, color: 'rgba(255,255,255,.45)', marginBottom: 28, lineHeight: 1.7 }}>
-              Join 565+ businesses that trusted NNC to build, market and grow their digital presence.
+              Join 2500+ businesses that trusted NNC to build, market and grow their digital presence.
             </p>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href="/contact-us" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, background: '#2196F3', color: '#fff', padding: '14px 28px', borderRadius: 8, fontWeight: 700, fontSize: 14.5, textDecoration: 'none' }}>

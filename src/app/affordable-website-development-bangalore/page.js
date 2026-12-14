@@ -179,7 +179,7 @@ const data = {
   tagline:
     'Affordable Website Development Bangalore services focused on fast, responsive and high-performing websites with modern UI/UX design for startups, SMEs and growing businesses.',
 
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
 
   serviceName: 'Affordable Website Development Bangalore',
@@ -259,7 +259,7 @@ const data = {
     {
       n: '06',
       h3: 'Proven Experience',
-      body: 'We have delivered 565+ successful projects through our Affordable Website Development Bangalore services.',
+      body: 'We have delivered 2500+ successful projects through our Affordable Website Development Bangalore services.',
     },
   ],
 

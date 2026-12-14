@@ -131,7 +131,7 @@ const faqSchema = {
       name: 'Why choose NNC for social media marketing in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated digital marketing agencies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house social media team delivers performance driven campaigns that grow your brand and generate qualified leads across all social platforms.",
+        text: "NNC Digital is among Mumbai's top-rated digital marketing agencies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. Our in-house social media team delivers performance driven campaigns that grow your brand and generate qualified leads across all social platforms.",
       },
     },
     {
@@ -185,7 +185,7 @@ const data = {
     'Performance driven social media marketing in Mumbai — paid social campaigns, brand growth and lead generation across Instagram, Facebook and LinkedIn. In-house team. Office in Thane West. Fixed fee.',
   desc:
     "NNC Digital delivers social media marketing in Mumbai that grows your brand and generates qualified leads through performance driven campaigns across all social platforms. Our in-house social media team manages organic content strategy, paid social campaigns (Meta Ads, LinkedIn Ads), Instagram marketing and community management for startups, SMEs and enterprises across Mumbai, Thane and Navi Mumbai — zero outsourcing, full transparency and monthly ROI reporting.",
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'social media marketing in Mumbai',
   h2Features: 'Social Media Marketing Services in Mumbai',
@@ -256,7 +256,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has delivered social media marketing for startups, ecommerce brands, real estate companies and B2B enterprises across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],

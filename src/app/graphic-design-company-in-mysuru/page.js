@@ -103,7 +103,7 @@ const data = {
   h1Accent: 'in Mysuru',
   tagline: 'Logo design, brand identity, UI/UX, packaging & brochure design — built by 35+ in-house designers. Walk-in office in JP Nagar, Mysuru. Fixed price. Full copyright transfer.',
   desc: 'Nakshatra Namaha Creations is a full-service graphic design and branding agency in Mysuru. From logo design and brand identity to UI/UX design, packaging and print collateral — every project is handled by our in-house design team. You receive all source files, full copyright and a brand ready to use across every touchpoint. Visit our Mysuru office to review our portfolio.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'graphic design in Mysuru',
   h2Features: 'Design Services We Deliver',

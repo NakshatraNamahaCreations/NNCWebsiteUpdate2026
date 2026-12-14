@@ -125,7 +125,7 @@ const faqSchema = {
       name: 'Which is the best software development company in Mumbai?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "NNC Digital is among Mumbai's top-rated software development companies — 565+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build custom software, web applications, enterprise platforms and SaaS products for Mumbai businesses.",
+        text: "NNC Digital is among Mumbai's top-rated software development companies — 2500+ projects delivered, 4.9★ Google rating, branch office in Thane West. We build custom software, web applications, enterprise platforms and SaaS products for Mumbai businesses.",
       },
     },
     {
@@ -187,7 +187,7 @@ const data = {
     'Custom software development company in Mumbai — web applications, enterprise software, SaaS products, CRM and ERP systems. Fixed price. Source code yours. Branch office in Thane West.',
   desc:
     'NNC Digital is a full-service software development company in Mumbai building custom software, web applications, enterprise platforms and SaaS products for startups, SMEs and large enterprises across Mumbai, Thane and Navi Mumbai. Every project is developed by our in-house team — requirement analysis, UI/UX design, backend development, QA testing and cloud deployment — with zero outsourcing, fixed-price contracts and complete source code ownership on delivery. Visit our branch office in Thane West.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'software development in Mumbai',
   h2Features: 'Software Development Services in Mumbai',
@@ -258,7 +258,7 @@ const data = {
     },
     {
       n: '06',
-      h3: '565+ projects delivered — 4.9★ Google rating',
+      h3: '2500+ projects delivered — 4.9★ Google rating',
       body: 'NNC has built software for startups, healthcare companies, logistics businesses, SaaS founders and enterprises across Mumbai. 4.9★ rated on Google with verifiable client reviews.',
     },
   ],
@@ -268,7 +268,7 @@ const data = {
   faqs: [
     {
       q: 'Which is the best software development company in Mumbai?',
-      a: "NNC Digital is among Mumbai's top software development companies — 565+ projects, 4.9★ Google rating, branch office in Thane West. Custom software, web applications, SaaS and enterprise platforms — all in-house.",
+      a: "NNC Digital is among Mumbai's top software development companies — 2500+ projects, 4.9★ Google rating, branch office in Thane West. Custom software, web applications, SaaS and enterprise platforms — all in-house.",
     },
     {
       q: 'Do you build custom software in Mumbai?',

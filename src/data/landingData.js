@@ -241,7 +241,7 @@ export const SLUG_MAP = {
   'react-native-mobile-app-developers':                { service: 'mobile-app-development', titleOverride: 'React Native Mobile App Developers | NNC Digital' },
   'android-app-development':                           { service: 'mobile-app-development', titleOverride: 'Android App Development Company | NNC Digital' },
   'ios-mobile-app-development':                        { service: 'mobile-app-development', titleOverride: 'iOS Mobile App Development Company | NNC Digital' },
-  'react-js-development-company':                      { service: 'software-development', titleOverride: 'React JS Development Company in Bangalore | NNC Digital', descOverride: 'NNC Digital offers custom software, CRM, SaaS and enterprise solutions in India. 565+ projects, 4.9★ Google rating. Call +91 99005 66466.' },
+  'react-js-development-company':                      { service: 'software-development', titleOverride: 'React JS Development Company in Bangalore | NNC Digital', descOverride: 'NNC Digital offers custom software, CRM, SaaS and enterprise solutions in India. 2500+ projects, 4.9★ Google rating. Call +91 99005 66466.' },
   'node-js-development-company':                       { service: 'software-development', titleOverride: 'Node JS Development Company in Bangalore | NNC Digital' },
   'seo-services':                                      { service: 'digital-marketing', titleOverride: 'SEO Services in Bangalore | NNC Digital' },
   'social-media-marketing':                            { service: 'digital-marketing', titleOverride: 'Social Media Marketing Company in Bangalore | NNC Digital' },

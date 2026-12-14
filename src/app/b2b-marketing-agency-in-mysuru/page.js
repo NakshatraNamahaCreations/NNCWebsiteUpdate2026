@@ -102,7 +102,7 @@ const data = {
   h1Accent: 'in Mysuru',
   tagline: 'LinkedIn lead generation, account-based marketing (ABM) and enterprise pipeline building — qualified B2B leads reported monthly. Walk-in office in JP Nagar, Mysuru. Fixed price. Real metrics.',
   desc: 'Nakshatra Namaha Creations is a B2B-focused marketing agency in Mysuru. We help B2B businesses generate qualified leads through LinkedIn outreach, account-based marketing (ABM), email campaigns and content marketing. Every engagement is optimised for enterprise sales cycles — not volume-based consumer marketing. Visit our Mysuru office to plan your pipeline strategy.',
-  stat1: '565+',
+  stat1: '2500+',
   stat1Label: 'Projects Delivered',
   serviceName: 'B2B marketing in Mysuru',
   h2Features: 'B2B Marketing Services We Deliver',
