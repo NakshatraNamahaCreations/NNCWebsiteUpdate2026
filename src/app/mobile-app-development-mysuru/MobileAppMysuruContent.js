@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken } from '@/utils/formSpamProtection'
+import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken, friendlyEnquiryError } from '@/utils/formSpamProtection'
 import {
   MYSURU_APP_PAGE, MYSURU_APP_STATS, MYSURU_APP_TECH, MYSURU_APP_TYPES,
   MYSURU_APP_PROCESS, MYSURU_APP_FEATURES, MYSURU_APP_PRICING,
@@ -587,7 +587,7 @@ function FaqContact() {
     try {
       const res = await fetch('/api/enquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: form.name, phone: form.phone, email: form.email, service: `Mobile App ${form.app||''} | Budget: ${form.budget||''}`, message: form.message, landingPage: '/mobile-app-development-mysuru', company_website: hp, renderedAt: renderedAt.current, cfToken: cfToken === '__no_captcha__' ? '' : (cfToken || readTurnstileToken()) }) })
       const data = await res.json()
-      if (res.ok) router.push('/thankyou'); else setError(data.error || 'Something went wrong.')
+      if (res.ok) router.push('/thankyou'); else setError(friendlyEnquiryError(data.error))
     } catch { setError('Network error.') } finally { setSending(false) }
   }
 

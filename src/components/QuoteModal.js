@@ -1,7 +1,7 @@
 'use client'
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
-import { Honeypot, TurnstileWidget, readTurnstileToken } from '@/utils/formSpamProtection'
+import { Honeypot, TurnstileWidget, readTurnstileToken, friendlyEnquiryError } from '@/utils/formSpamProtection'
 
 const SERVICES = [
   'Website Development',
@@ -171,7 +171,7 @@ export default function QuoteModal() {
         closeModal()
         router.push('/thankyou')
       } else {
-        setError(data.error || 'Something went wrong. Please try again or call us directly.')
+        setError(friendlyEnquiryError(data.error))
       }
     } catch {
       setError('Network error. Please try again or call us directly.')

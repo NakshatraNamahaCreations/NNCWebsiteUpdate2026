@@ -8,7 +8,7 @@ import {
   APP_PORTFOLIO, APP_FAQS, APP_TESTIMONIALS,
 } from '@/data/mobileAppData'
 import { SITE } from '@/data/siteData'
-import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken } from '@/utils/formSpamProtection'
+import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken, friendlyEnquiryError } from '@/utils/formSpamProtection'
 
 /* ── helpers ── */
 const sc = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
@@ -661,7 +661,7 @@ function FaqContact() {
       if (res.ok) {
         router.push('/thankyou');
       } else {
-        setError(data.error || 'Something went wrong. Please try again.');
+        setError(friendlyEnquiryError(data.error));
       }
     } catch {
       setError('Network error. Please try again.');

@@ -2,7 +2,7 @@ import nodemailer from 'nodemailer'
 
 const submissionLog = new Map()
 
-function rateLimited(ip, maxPerHour = 10) {
+function rateLimited(ip, maxPerHour = 30) {
   if (!ip) return false
   const now = Date.now()
   const windowMs = 60 * 60 * 1000
@@ -262,7 +262,7 @@ export async function POST(request) {
       }
     }
 
-    if (looksGibberish(name) || (!isChatbot && looksGibberish(message))) {
+    if (!isChatbot && looksGibberish(message)) {
       return Response.json({ error: 'invalid_content' }, { status: 400 })
     }
 

@@ -6,6 +6,19 @@ import { useRef, useEffect, useState } from 'react'
 // re-enable the checkbox everywhere.
 const CAPTCHA_DISABLED = true
 
+const ENQUIRY_ERROR_MESSAGES = {
+  too_many_requests: 'Too many submissions from your network. Please wait a few minutes and try again.',
+  invalid_content: 'Your message looks unclear. Please add a short description of what you need.',
+  invalid_contact: 'Please check your phone number and email, then try again.',
+  spam_detected: 'Please take a moment to fill the form, then submit again.',
+  missing_token: 'Please complete the verification above, then submit again.',
+}
+
+export function friendlyEnquiryError(code) {
+  if (!code) return 'Something went wrong. Please try again or call us directly.'
+  return ENQUIRY_ERROR_MESSAGES[code] || code
+}
+
 export function useRenderedAt() {
   const ref = useRef(Date.now())
   return ref

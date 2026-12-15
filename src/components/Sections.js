@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Image from 'next/image'
 import { CASE_STUDIES, PROCESS_STEPS, TESTIMONIALS, CLIENTS, INDUSTRIES, TECH_STACK, FAQS, SITE, OFFICES } from '@/data/siteData'
-import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken } from '@/utils/formSpamProtection'
+import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken, friendlyEnquiryError } from '@/utils/formSpamProtection'
 
 /* ── CASE STUDIES ─────────────────────────────────────────────── */
 export function CaseStudies() {
@@ -596,7 +596,7 @@ export function FaqContact() {
       if (res.ok) {
         router.push('/thankyou');
       } else {
-        setError(data.error || 'Something went wrong. Please try again.');
+        setError(friendlyEnquiryError(data.error));
       }
     } catch {
       setError('Network error. Please try again.');

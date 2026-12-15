@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { SITE, OFFICES } from '@/data/siteData'
-import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken } from '@/utils/formSpamProtection'
+import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken, friendlyEnquiryError } from '@/utils/formSpamProtection'
 
 function Svg({ d, size = 16, color = 'currentColor', sw = 1.8 }) {
   return (
@@ -132,7 +132,7 @@ export default function ContactContent() {
       if (res.ok) {
         router.push('/thankyou');
       } else {
-        alert(data.error || 'Something went wrong. Please try again.');
+        alert(friendlyEnquiryError(data.error));
       }
     } catch {
       alert('Network error. Please try again.');

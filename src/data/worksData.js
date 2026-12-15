@@ -7,6 +7,9 @@
 
 export const WORKS = [
   // ── Website Development ──
+  { name: "Sanjeev Samudrajith", type: 'Corporate website', category: 'Website Development', industry: 'Maritime & Technology', tech: ['Next JS', 'CMS', 'SEO'], result: 'Top 3 Google ranking', resultColor: '#059669', logo: '/assets/samudrajith-logo.webp', url: 'https://sanjeevsamudrajit.com/'},
+  { name: 'Udugiri Samidh', type: 'Corporate Website', category: 'Website Development', industry: 'Corporate & B2B', tech: ['Next JS', 'CMS', 'SEO'], result: 'Page 1 Google in 90 days', resultColor: '#059669', logo: '/assets/udugiri-logo.jfif', url: 'https://www.udugirisamidh.com/' },
+  { name: "Beehaus", type: "Suites Booking Platform", category: 'Website Development', industry: 'Services', tech: ['Next JS', 'CMS', 'SEO'], result: '60% rise in booking enquiries', resultColor: '#059669', logo: '/assets/beehaus-logo.png', url: 'https://bhaus.in/' },
   { name: "House of Gnanrudh", type: 'E-commerce Website', category: 'Website Development', industry: 'E-commerce', tech: ['Next JS', 'CMS', 'SEO'], result: 'Page 1 Google in 90 days', resultColor: '#059669', logo: '/assets/hog-logo.png', url: 'https://houseofgnanrudh.com/' },
   { name: "Harborone", type: 'Book Keeping', category: 'Website Development', industry: 'Finance', tech: ['Next JS', 'CMS', 'SEO'], result: '2× more lead enquiries', resultColor: '#059669', logo: '', url: 'https://harborone.si/' },
   { name: "Techcultz Lab", type: 'Career Training Website', category: 'Website Development', industry: 'Education', tech: ['Next JS', 'CMS', 'SEO'], result: '3× more lead enquiries', resultColor: '#059669', logo: '', url: 'https://techcultzlab.com/' },
@@ -50,6 +53,7 @@ export const WORKS = [
   { name: 'Studio99', type: 'Creative Studio Website', category: 'Website Development', tech: ['Next JS', 'CMS', 'Animations'], result: 'Premium brand presence', resultColor: '#7C3AED', logo: '/assets/st99.webp', url: 'https://studio99rrnagar.com/' },
 
   // ── Mobile Apps ──
+  { name: 'Wishtick', type: 'Gifting Ecosystem', category: 'Mobile Apps', industry: 'Services', tech: ['Flutter', 'Node JS', 'Firebase'], result: '1,000+ active users', resultColor: '#059669', logo: '/assets/wishtick.webp', url: 'https://play.google.com/store/apps/details?id=com.wishtick.wishtick' },
   { name: 'Qresq', type: 'On-demand Service App', category: 'Mobile Apps', tech: ['Flutter', 'Node JS', 'Firebase'], result: '1,000+ service requests', resultColor: '#059669', logo: '', url: '' },
   { name: 'Dhoond', type: 'Energy Ecosystem App', category: 'Mobile Apps', tech: ['Flutter', 'Node JS', 'Maps API'], result: '500+ daily searches', resultColor: '#2563EB', logo: '/assets/dhoond-logo.jpeg', url: 'https://play.google.com/store/apps/details?id=com.ameccodex.dhoond.co' },
   { name: "3040 Property", type: 'Real Estate Service App', category: 'Mobile Apps', tech: ['React Native', 'Node JS', 'AWS'], result: '1,000+ property listings', resultColor: '#D97706', logo: '/assets/30-40logo.jpeg', url: 'https://play.google.com/store/apps/details?id=com.ororegencompanies.thirtyforty' },
@@ -65,6 +69,7 @@ export const WORKS = [
 
 
   // ── CRM & Web Apps ──
+  { name: 'Wishtick', type: 'Gifting Web App', category: 'CRM & Web Apps', industry: 'Services', tech: ['React JS', 'Node JS', 'Firebase'], result: '1,000+ active users', resultColor: '#059669', logo: '/assets/wishtick.webp' },
   { name: 'Smira Club', type: 'Membership based Travel Booking CRM', category: 'CRM & Web Apps', tech: ['React JS', 'Node JS', 'MySQL'], result: '3× repeat bookings', resultColor: '#059669', logo: '/assets/smira-logo.svg' },
   { name: 'Vijay Home Services', type: 'Service Booking CRM', category: 'CRM & Web Apps', tech: ['React JS', 'Node JS', 'MySQL'], result: '340% booking growth', resultColor: '#059669', logo: '/assets/vhs-logo.png' },
   { name: 'Think It', type: 'Project Management CRM', category: 'CRM & Web Apps', tech: ['React JS', 'Node JS', 'Firebase'], result: '10,000+ active users', resultColor: '#7C3AED', logo: '/assets/th-logo.png' },

@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { SITE } from '@/data/siteData'
-import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken } from '@/utils/formSpamProtection'
+import { Honeypot, useRenderedAt, TurnstileWidget, readTurnstileToken, friendlyEnquiryError } from '@/utils/formSpamProtection'
 
 const sc = () => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
 
@@ -337,7 +337,7 @@ export default function CityServiceContent({ slug, svc, city, hood, titleOverrid
       if (res.ok) {
         router.push('/thankyou');
       } else {
-        setError(data.error || 'Something went wrong. Please try again.');
+        setError(friendlyEnquiryError(data.error));
       }
     } catch {
       setError('Network error. Please try again.');
