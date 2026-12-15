@@ -306,7 +306,7 @@ export default function WhatsAppChat() {
         `Found Via: ${ans.referral || '-'}`,
         `Preferred Contact: ${ans.contact_pref || '-'}`,
       ].join('\n')
-      await fetch('/api/enquiry', {
+      const res = await fetch('/api/enquiry', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -321,7 +321,13 @@ export default function WhatsAppChat() {
           renderedAt: renderedAt.current,
         }),
       })
-    } catch { /* silent fail WhatsApp is the primary channel */ }
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}))
+        console.error(`[chatbot] enquiry failed (${res.status}):`, data.error || 'unknown')
+      }
+    } catch (err) {
+      console.error('[chatbot] enquiry network error:', err.message)
+    }
   }
 
   const fmtTime = (d) => d.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', hour12: true })

@@ -336,7 +336,7 @@ export default function ApplyModal() {
 
             {error && <p style={{ color: '#EF4444', fontSize: 13, marginTop: 10, marginBottom: 0 }}>{error}</p>}
 
-            <button type="submit"disabled={loading || Object.values(errors).some(e => e !== '')}
+            <button type="submit" disabled={loading || Object.values(errors).some(e => e !== '')}
               style={{ marginTop: 20, width: '100%', background: loading ? '#93C5FD' : '#2196F3', color: '#fff', border: 'none', borderRadius: 10, padding: '15px', fontSize: 15, fontWeight: 700, cursor: loading ? 'not-allowed' : 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, transition: 'background .2s' }}>
               {loading ? (
                 <>

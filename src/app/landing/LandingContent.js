@@ -188,6 +188,8 @@ export default function LandingContent({ page }) {
       }
     } catch {
       setStatus({ sending: false, ok: false, err: 'Could not send. Please call ' + LANDING_COMPANY.phone })
+    } finally {
+      setStatus((prev) => (prev.sending ? { ...prev, sending: false } : prev))
     }
   }
 
