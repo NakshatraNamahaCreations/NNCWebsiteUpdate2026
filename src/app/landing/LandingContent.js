@@ -343,7 +343,7 @@ export default function LandingContent({ page }) {
             </div>
           )}
           <div className="lp-work-grid">
-            {shownWork.map((w) => {
+            {shownWork.slice(0, 6).map((w) => {
               const inner = (
                 <>
                   <div className="lp-work-thumb" style={{ background: w.grad }}>
@@ -378,11 +378,14 @@ export default function LandingContent({ page }) {
               )
             })}
           </div>
+          <div style={{ textAlign: 'center', marginTop: '2.5rem' }}>
+            <a href="/our-works" className="lp-btn lp-btn-primary">View all work →</a>
+          </div>
         </div>
       </section>
 
       {/* ── TESTIMONIALS ── */}
-      <section className="lp-section lp-section-white">
+      {/* <section className="lp-section lp-section-white">
         <div className="lp-container">
           <div className="lp-eyebrow">Reviews</div>
           <h2 className="lp-h2">{`Rated ${LANDING_COMPANY.stats.googleRating} by ${LANDING_COMPANY.stats.reviewCount} clients on Google`}</h2>
@@ -403,7 +406,7 @@ export default function LandingContent({ page }) {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* ── FAQ ── */}
       <section className="lp-section lp-section-light">

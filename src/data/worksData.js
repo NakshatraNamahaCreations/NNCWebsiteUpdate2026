@@ -7,6 +7,7 @@
 
 export const WORKS = [
   // ── Website Development ──
+  { name: "Finesse Essentials", type: 'E-commerce Website', category: 'Website Development', industry: 'E-commerce', tech: ['Next JS', 'CMS', 'SEO'], result: 'Page 1 Google in 90 days', resultColor: '#059669', logo: '', url: 'https://finesseessentials.co/' },
   { name: "Sanjeev Samudrajith", type: 'Corporate website', category: 'Website Development', industry: 'Maritime & Technology', tech: ['Next JS', 'CMS', 'SEO'], result: 'Top 3 Google ranking', resultColor: '#059669', logo: '/assets/samudrajith-logo.webp', url: 'https://sanjeevsamudrajit.com/'},
   { name: 'Udugiri Samidh', type: 'Corporate Website', category: 'Website Development', industry: 'Corporate & B2B', tech: ['Next JS', 'CMS', 'SEO'], result: 'Page 1 Google in 90 days', resultColor: '#059669', logo: '/assets/udugiri-logo.jfif', url: 'https://www.udugirisamidh.com/' },
   { name: "Beehaus", type: "Suites Booking Platform", category: 'Website Development', industry: 'Services', tech: ['Next JS', 'CMS', 'SEO'], result: '60% rise in booking enquiries', resultColor: '#059669', logo: '/assets/beehaus-logo.png', url: 'https://bhaus.in/' },
